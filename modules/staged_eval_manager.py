@@ -10,8 +10,8 @@ import tempfile
 import time
 from typing import Any, Dict, List
 
-from runshells.artifact_digest import canonical_json_sha256, file_sha256
-from runshells.scale_protocol import LONG_SCALE_NAMES, SCALE_SPECS, SHORT_SCALE_NAMES
+from runshells.simulation.common.artifact_digest import canonical_json_sha256, file_sha256
+from runshells.simulation.scales.scale_protocol import LONG_SCALE_NAMES, SCALE_SPECS, SHORT_SCALE_NAMES
 
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -22,7 +22,7 @@ QUESTIONS_ROOT = os.path.join(
     "questions",
     "templates",
 )
-DEFAULT_WORKER_SCRIPT = "runshells/run_staged_eval_worker.py"
+DEFAULT_WORKER_SCRIPT = "runshells/simulation/scales/run_staged_eval_worker.py"
 SCALE_QUESTION_FILES = {
     scale_name: str(scale_spec["question_file"])
     for scale_name, scale_spec in SCALE_SPECS.items()
@@ -993,7 +993,12 @@ class StagedEvalManager:
             path = DEFAULT_WORKER_SCRIPT
         if not os.path.isabs(path):
             path = os.path.join(BASE_DIR, path)
-        return os.path.abspath(path)
+        path = os.path.abspath(path)
+        # Archived runtime configs retain the worker location before directory cleanup.
+        legacy_path = os.path.join(BASE_DIR, "runshells", "run_staged_eval_worker.py")
+        if path == legacy_path and not os.path.isfile(path):
+            return os.path.join(BASE_DIR, DEFAULT_WORKER_SCRIPT)
+        return path
 
     def _state_file_path(self) -> str:
         return os.path.join(self.output_dir, "state.json")

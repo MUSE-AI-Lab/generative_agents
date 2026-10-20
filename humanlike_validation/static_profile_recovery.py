@@ -12,7 +12,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from humanlike_validation.psi_bench_eval import atomic_json, fingerprint, load_sessions, read_json
-from runshells.kabuda_variant_runtime import VARIANT_SOURCE_AGENT_NAMES
+from runshells.simulation.common.kabuda_variant_runtime import VARIANT_SOURCE_AGENT_NAMES
 
 FIELDS = ('root_complaint_anchor', 'core_belief', 'long_term_background', 'long_term_lifestyle')
 PROMPT = '''你是中文对话的独立研究评审。根据目标人物自己的表达，判断其预设的初始静态人设。

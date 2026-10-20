@@ -29,7 +29,7 @@ DEFAULT_TOLERANCE = 1e-8
 
 # These are intentionally kept here instead of importing the runnable
 # ``runshells`` module: archived reports must remain loadable when only the
-# analysis package is installed.  The names mirror runshells.scale_protocol.
+# analysis package is installed.  The names mirror runshells.simulation.scales.scale_protocol.
 INTERMEDIATE_SHORT_SCALE_NAMES = {
     "总体抑郁水平及干扰程度量表",
     "总体焦虑水平及干扰程度量表",

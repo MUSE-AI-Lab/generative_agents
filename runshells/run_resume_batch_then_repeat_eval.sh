@@ -319,7 +319,7 @@ if [[ "$COUNSEL_ROOM" == true ]]; then
 fi
 
 condition_key_cmd=(
-  python runshells/cbt_experiment_config.py condition-key
+  python runshells/simulation/common/cbt_experiment_config.py condition-key
   --condition "$SIM_CONDITION"
   --cbt-controller "$CBT_CONTROLLER"
 )
@@ -453,7 +453,7 @@ run_or_resume_repeat_eval() {
   fi
 
   local -a eval_cmd=(
-    python runshells/run_archived_repeat_scale_eval.py
+    python runshells/simulation/scales/run_archived_repeat_scale_eval.py
     --archive-results-root "$EVAL_ARCHIVE_RESULTS_ROOT"
     --condition "$EVAL_CONDITION"
     --original-summary "$source_summary"
@@ -493,7 +493,7 @@ run_or_resume_repeat_eval() {
 refresh_model_routing() {
   local run_name="$1"
   local -a routing_cmd=(
-    python runshells/refresh_resume_model_routing.py
+    python runshells/simulation/recovery/refresh_resume_model_routing.py
     --run-name "$run_name"
     --routing-config "$ROUTING_CONFIG"
   )
@@ -510,7 +510,7 @@ quarantine_related_paths() {
   shift 2
   (( $# > 0 )) || return 0
   local -a quarantine_cmd=(
-    python runshells/prepare_sparse_checkpoint_resume.py
+    python runshells/simulation/recovery/prepare_sparse_checkpoint_resume.py
     --run-name "$run_name"
     --quarantine-only
     --quarantine-reason "$reason"
@@ -599,7 +599,7 @@ run_one_repeat() {
       local analysis_path="$STATUS_DIR/${repeat_index}.forced-llm-analysis.json"
       local repeat_condition_dir="results/experiment_data/repeat_scale_eval/${run_eval_name}/${EVAL_CONDITION}"
       local -a detector_cmd=(
-        python runshells/detect_forced_llm_rollback.py
+        python runshells/simulation/recovery/detect_forced_llm_rollback.py
         --checkpoint-dir "$checkpoint_dir"
         --repeat-eval-condition-dir "$repeat_condition_dir"
         --min-calls "$FORCED_LLM_MIN_CALLS"
@@ -643,7 +643,7 @@ run_one_repeat() {
         done
 
         local -a recovery_cmd=(
-          python runshells/prepare_sparse_checkpoint_resume.py
+          python runshells/simulation/recovery/prepare_sparse_checkpoint_resume.py
           --run-name "$run_name"
           --target-step "$SIM_TARGET_STEP"
           --anchor-snapshot "$detected_anchor_snapshot"
@@ -711,7 +711,7 @@ run_one_repeat() {
           echo "[INFO] 已按 forced_llm 检测结果准备恢复锚点。"
         elif [[ -e "${checkpoint_snapshots[0]}" ]]; then
           local -a recovery_cmd=(
-            python runshells/prepare_sparse_checkpoint_resume.py
+            python runshells/simulation/recovery/prepare_sparse_checkpoint_resume.py
             --run-name "$run_name"
             --target-step "$SIM_TARGET_STEP"
           )
@@ -739,7 +739,7 @@ run_one_repeat() {
     esac
 
     local -a batch_cmd=(
-      python runshells/run_batch_experiment.py
+      python runshells/simulation/run_batch_experiment.py
       --name "$batch_name"
       --condition "$SIM_CONDITION"
       --step "$SIM_TARGET_STEP"
@@ -810,7 +810,7 @@ run_one_repeat() {
       fi
     fi
     local -a followup_cmd=(
-      python runshells/run_post_sim_followup.py
+      python runshells/simulation/followup/run_post_sim_followup.py
       --source-summary "$run_summary"
       --source-label "$FOLLOWUP_SOURCE_LABEL"
       --name "$run_followup_name"

@@ -249,7 +249,7 @@ if [[ "$COUNSEL_ROOM" == true ]]; then
 fi
 
 condition_key_cmd=(
-  python runshells/cbt_experiment_config.py condition-key
+  python runshells/simulation/common/cbt_experiment_config.py condition-key
   --condition "$SIM_CONDITION"
   --cbt-controller "$CBT_CONTROLLER"
 )
@@ -327,7 +327,7 @@ run_repeat_eval() {
     echo " 评估源 summary: $source_summary"
   } > "$eval_log"
   local -a eval_cmd=(
-    python runshells/run_archived_repeat_scale_eval.py
+    python runshells/simulation/scales/run_archived_repeat_scale_eval.py
     --archive-results-root "$EVAL_ARCHIVE_RESULTS_ROOT"
     --condition "$EVAL_CONDITION"
     --original-summary "$source_summary"
@@ -365,7 +365,7 @@ run_one_repeat() {
   run_summary="results/experiment_data/reports/${run_sim_name}-${CONDITION_KEY}_summary.json"
 
   local -a batch_cmd=(
-    python runshells/run_batch_experiment.py
+    python runshells/simulation/run_batch_experiment.py
     --name "$run_sim_name"
     --condition "$SIM_CONDITION"
     --step "$SIM_TARGET_STEP"
@@ -400,17 +400,17 @@ run_one_repeat() {
     BATCH_EMBEDDING_BASE_URLS="$SIM_EMBEDDING_BASE_URLS" "${batch_cmd[@]}"
     if [[ "$FOLLOWUP_ENABLED" == true ]]; then
       echo "[DRY-RUN] 原仿真复评与 follow-up 将并行启动；回访复评等待 follow-up 完成。"
-      printf '  [parallel] python runshells/run_post_sim_followup.py --source-summary %q --source-label %q --name %q --steps %q --interval %q --max-parallel %q --dry-run\n' \
+      printf '  [parallel] python runshells/simulation/followup/run_post_sim_followup.py --source-summary %q --source-label %q --name %q --steps %q --interval %q --max-parallel %q --dry-run\n' \
         "$run_summary" "$FOLLOWUP_SOURCE_LABEL" "$run_followup_name" \
         "$FOLLOWUP_STEPS" "$FOLLOWUP_INTERVAL" "$FOLLOWUP_MAX_PARALLEL"
     fi
     echo "[DRY-RUN] 原仿真 repeat eval 将读取 generation summary/manifest，但本次不执行:"
-    printf '  [parallel] python runshells/run_archived_repeat_scale_eval.py --archive-results-root %q --condition %q --original-summary %q --labels %q --repeat %q --intermediate-scale-repeats %q --name %q --max-parallel %q --require-controller-manifest%s\n' \
+    printf '  [parallel] python runshells/simulation/scales/run_archived_repeat_scale_eval.py --archive-results-root %q --condition %q --original-summary %q --labels %q --repeat %q --intermediate-scale-repeats %q --name %q --max-parallel %q --require-controller-manifest%s\n' \
       "$EVAL_ARCHIVE_RESULTS_ROOT" "$EVAL_CONDITION" "$run_summary" "$EVAL_LABELS" \
       "$EVAL_REPEAT" "$EVAL_INTERMEDIATE_SCALE_REPEATS" "$run_eval_name" "$EVAL_MAX_PARALLEL" "$cleanup_option"
     if [[ "$FOLLOWUP_ENABLED" == true ]]; then
       echo "[DRY-RUN] follow-up 完成后将执行独立回访复评:"
-      printf '  python runshells/run_archived_repeat_scale_eval.py --archive-results-root %q --condition %q --original-summary %q --labels %q --repeat %q --intermediate-scale-repeats %q --name %q --max-parallel %q --require-controller-manifest%s\n' \
+      printf '  python runshells/simulation/scales/run_archived_repeat_scale_eval.py --archive-results-root %q --condition %q --original-summary %q --labels %q --repeat %q --intermediate-scale-repeats %q --name %q --max-parallel %q --require-controller-manifest%s\n' \
         "$EVAL_ARCHIVE_RESULTS_ROOT" "$EVAL_CONDITION" "$run_followup_summary" "$(followup_labels)" \
         "$EVAL_REPEAT" "$EVAL_INTERMEDIATE_SCALE_REPEATS" "$run_followup_eval_name" "$EVAL_MAX_PARALLEL" "$cleanup_option"
     fi
@@ -439,7 +439,7 @@ run_one_repeat() {
       echo " 源 summary: $run_summary"
     } >> "$run_sim_log"
     (
-      python runshells/run_post_sim_followup.py \
+      python runshells/simulation/followup/run_post_sim_followup.py \
         --source-summary "$run_summary" \
         --source-label "$FOLLOWUP_SOURCE_LABEL" \
         --name "$run_followup_name" \

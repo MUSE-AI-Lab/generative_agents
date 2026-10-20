@@ -565,7 +565,7 @@
     "t4_enabled": false,
     "t4_after_steps": 8,
     "auto_stop_after_t4_done": false,
-    "worker_script": "runshells/run_staged_eval_worker.py",
+    "worker_script": "runshells/simulation/scales/run_staged_eval_worker.py",
     "worker_timeout_seconds": 7200,
     "cleanup_tmp_storage": true,
     "scales": [

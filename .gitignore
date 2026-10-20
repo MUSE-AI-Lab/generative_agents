@@ -56,3 +56,10 @@ results/*
 
 customization/expert_checkpoint_chat/sessions
 customization/expert_checkpoint_chat/records
+
+# Selected scale source documents and reference provenance
+!/customization/depression_scale_agent/questions/scoring_prompts/总体抑郁水平及干扰程度量表评估提示词.md
+!/customization/depression_scale_agent/questions/scoring_prompts/总体焦虑水平及干扰程度量表评估提示词.md
+!/customization/depression_scale_agent/questions/templates/总体抑郁水平及干扰程度量表_文字版.md
+!/customization/depression_scale_agent/questions/templates/总体焦虑水平及干扰程度量表_文字版.md
+!/references/CARS_SOURCE_STATUS.md

@@ -15,7 +15,7 @@ from humanlike_validation.psi_bench_eval import atomic_json, fingerprint, load_s
 from humanlike_validation.static_profile_recovery import (
     assess_evidence, build_pool, prepare, parse_prediction,
 )
-from runshells.kabuda_variant_runtime import VARIANT_SOURCE_AGENT_NAMES
+from runshells.simulation.common.kabuda_variant_runtime import VARIANT_SOURCE_AGENT_NAMES
 
 RECOVERY_FIELDS = ('core_belief', 'root_complaint_anchor')
 CONDITIONS = ('G1', 'G4', 'G7')

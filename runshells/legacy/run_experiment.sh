@@ -3,7 +3,7 @@
 # Legacy G1/G2 抑郁症治疗遍历实验 — 后台运行脚本
 #
 # 仅供历史复现；会备份并替换共享配置。新建批量实验请使用
-# runshells/run_batch_then_repeat_eval.sh 或 runshells/run_batch_experiment.py。
+# runshells/run_batch_then_repeat_eval.sh 或 runshells/simulation/run_batch_experiment.py。
 #
 # 用法:
 #   ./runshells/legacy/run_experiment.sh                          # 完整遍历（后台）
@@ -161,7 +161,7 @@ run_foreground() {
     echo "  参数: $@"
     echo ""
 
-    python runshells/run_experiment.py "$@"
+    python runshells/legacy/run_experiment.py "$@"
 }
 
 # ============================================================
@@ -205,7 +205,7 @@ run_background() {
         "eval \"\$(conda shell.bash hook)\" && \
          conda activate $CONDA_ENV && \
          cd $PROJECT_DIR && \
-         python runshells/run_experiment.py $PY_ARGS 2>&1 | tee $LOG_FILE ; \
+         python runshells/legacy/run_experiment.py $PY_ARGS 2>&1 | tee $LOG_FILE ; \
          echo '' ; \
          echo '========================================' ; \
          echo ' 实验已完成。按 Enter 关闭会话。' ; \

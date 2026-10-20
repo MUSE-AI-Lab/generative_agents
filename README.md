@@ -1,6 +1,6 @@
 # 基于斯坦福小镇的抑郁症干预仿真系统 GenerativeAgentsCN
 
-> 更新时间：2026-10-07
+> 更新时间：2026-10-20
 
 ## 关键测试结果速查
 
@@ -8,26 +8,28 @@
 
 1. **Prompt使用情况（调用LLM时的Prompt可视化）**：`results/experiment_data/xxx/traces/forced_prompt_traces/`文件夹可以看到所有对话的所有Prompt使用情况，包括患者、判断LLM、医生、评估LLM的Prompt。
    - 作用：最直观观察患者状态变化、各种Prompt使用是否合理。
-   - 生成：使用 `runshells/run_one_experiment.py` 或 `runshells/run_batch_experiment.py` 运行仿真后自动收集；Legacy G1/G2 复现入口 `runshells/run_experiment.py` 也会收集。
+   - 生成：使用 `runshells/simulation/run_one_experiment.py` 或 `runshells/simulation/run_batch_experiment.py` 运行仿真后自动收集；Legacy G1/G2 复现入口 `runshells/legacy/run_experiment.py` 也会收集。
 2. **仿真内阶段评估（staged_eval）**：`results/checkpoints/xxx/staged_eval/`保存原始阶段评估结果；`results/experiment_data/xxx/scales/staged/`保存收集后的结果与评分文件。
    - 作用：在仿真过程中自动触发 PHQ-9 / BDI-II / SDS 评估，适合做基线、阶段点、结束后一段时间（T4）的纵向对比。
-   - 生成：`start.py` 在仿真过程中自动调用 `modules/staged_eval_manager.py` 生成；使用 `runshells/run_one_experiment.py` / `runshells/run_batch_experiment.py` 时会自动收集。
+   - 生成：`start.py` 在仿真过程中自动调用 `modules/staged_eval_manager.py` 生成；使用 `runshells/simulation/run_one_experiment.py` / `runshells/simulation/run_batch_experiment.py` 时会自动收集。
 3. app.py评估脚本：`results/experiment_data/xxx/scales`存放了app.py评估脚本的输出结果，包括量表回答、单量表评估和汇总（**scale_scores.json**）。
    - 作用：使用三种自评量表评估患者抑郁程度，包括SDS、BDI-II、PHQ-9。因为上次心理医生反馈说最好就使用自评量表，所以没使用联合量表。
-   - 生成：使用`runshells/run_one_experiment.py`运行仿真实验后自动生成
+   - 生成：使用`runshells/simulation/run_one_experiment.py`运行仿真实验后自动生成
 4. 医患对话、判断LLM、会后评估LLM：`results/experiment_data/xxx/traces/merge_consultation_dialogues.json`文件。
    - 作用：可视化所有医患干预对话，包括患者、判断LLM、医生、评估LLM的输出。适合给心理专业人员查看、分析。若 `consult_record.enabled=false`，这里不会额外附带 SOAP 咨询记录。
-   - 生成：使用`runshells/run_one_experiment.py`运行仿真实验后自动生成
+   - 生成：使用`runshells/simulation/run_one_experiment.py`运行仿真实验后自动生成
 5. 记忆可视化：`results/experiment_data/xxx/visualizations/agent_memory/memory_view_卡布达_xxx.csv`可以查看某角色的所有记忆
    - 作用：可视化某角色的所有记忆，可以筛选chat记忆查看对话情况、筛选thought记忆查看反思结果、筛选event记忆查看遇到的事件。
-   - 生成：使用`runshells/run_one_experiment.py`运行仿真实验后自动生成
+   - 生成：使用`runshells/simulation/run_one_experiment.py`运行仿真实验后自动生成
 6. 外置记忆系统存储情况：`results\external_memory_audit\xxx\report.html`文件。
    - 作用：可视化某存档的所有agent在外置记忆系统中的存储情况，包括记忆数量、记忆层级情况等。
-   - 生成：使用`runshells/run_one_experiment.py`运行仿真实验后自动生成
+   - 生成：使用`runshells/simulation/run_one_experiment.py`运行仿真实验后自动生成
 
 ## 更新日志（近期）
 
 以下为 README 内维护的近期更新摘要：
+
+- 2026-10-20：按用途整理运行脚本：实验编排、共享模块、量表、恢复与回访脚本归入对应子目录，离线类人验证入口按方法分类；同步导入、shell 调用、配置及旧 checkpoint worker 路径兼容，清理已被 experiment_eval 替代的 kbd_repeat，并补充指定量表和来源文档的 Git 跟踪。
 
 - 2026-10-07：新增 PatientSim 风格的纵向病例事实一致性评估：以患者陈述为原子样本，对照冻结病例事实及既往陈述，区分有依据、合理延伸、无依据和矛盾，并汇总跨会话、跨场景指标；配套 0929 林若宁八组 × 五次重复批处理、来源审计覆盖及事实目录。
 - 2026-10-07：新增静态人设恢复 v6 离线评估，覆盖林若宁 G1/G4/G7 的 5 次重复、每次 12 个完整会谈，聚焦核心信念与主诉根源锚点，并要求原文证据；另新增心理状态表达审计，核对 V3 会谈前状态是否在患者后续发言中得到表达，并验证引文与负向对照。
@@ -67,13 +69,13 @@
 - 2026-09-11：新增两套不接入仿真、只读已结束 checkpoint 的本地 think-LLM 离线评估，并提供 Python/Bash 入口、并发重试、逐项原子缓存和身份一致性续跑校验。`psi_bench_eval` 从完整会谈 transcript 的每条患者原话分别标注 PSI-Bench 风格 P/T/C/F 与 Plutchik 八情绪/neutral，严格隔离未来信息并输出轮次、会谈及分组汇总；`static_profile_recovery` 以静态人设资产中的 Root Complaint Anchor、Core Belief 为 GT，在匿名化的“四选一（GT + 三干扰项）”任务中要求患者原话证据，支持全疗程和单会谈两种口径及跨 run 汇总。`PSI-Bench/` 与 `patient-psi/` 仅作为已核对的方法参考，不构成运行时依赖。
 - 2026-09-10：统一官方 DeepSeek API 的运行时配置与计费口径：主仿真、量表/独立评分 worker、ExpertLLM 界面、模型工厂与诊断脚本均以工作区 `intervention.forced_llm` 为唯一权威，官方端点不再沿用归档快照、旧 CLI 参数或 `EXPERT_LLM_*` 环境变量中的模型设置；`enabled=false` 会拒绝创建官方客户端，第三方及本地端点保持原有配置。默认模型切换为 DeepSeek-V4.1-Flash（`deepseek-flash`），价格表新增其高低峰费率，并按 2026-09-10 生效的旧 Flash 名称重定向计费，既有调用仍保留旧费率。
 - 2026-09-10：根据 Progressive D forced prompt trace 收紧轮内控制：`terminate=true` 的代码门禁仅为动态终止检查已开启；Planner 的“准备收尾”保留为非强制节奏建议，并在第 50 轮后明显转向巩固、总结与安排下一步，第 55 轮起原则上建议收尾。未开启检查时 Judge Prompt 不再保留提前终止提示或 `true` 示例。Session Task Planner Prompt 同时明确只允许由患者最新回复触发 `none → partial/completed` 或 `partial → completed`，禁止重复输出同级状态和已完成目标。Progressive D 常规完成门迁入 `intervention.progressive_d.completion_threshold_ratio` 并设为 60%，由逐轮终止检查和会后 Session 推进共用；40 分钟时间门、3 场会谈 40% 兜底及整体架构不变。
-- 2026-09-10：`runshells/backfill_0908_session12_long_scales.py` 新增 `--max-condition-parallel`（默认 4），可在每个 condition 内既有量表任务并行之外并发补跑多个 condition；单项失败会汇总报错但不取消其他补跑，使用相同命令即可断点续跑。
-- 2026-09-09：统一 72-step 批次的阶段评估与量表边界协议：G2、G10–G12 的 step 间隔由 24 改为 12，使最终节点对齐 `session_12`；报告生成和归档复评均以实际首末 staged 节点为准，强制使用 PHQ-9 / BDI-II 长量表，中间节点保留短量表及“长量表 10 次／中间短量表 5 次”的完整复评口径，分析加载器同步识别双重复次数。新增 `runshells/backfill_0908_session12_long_scales.py`，可补跑 0908 批次的 `session_12` 长量表、重建报告，并仅在严格核验 step=72 最终冻结快照后将旧 G2 的 `session_6` 无损别名为 `session_12`；`docs/town_method/` 七篇文档同步更新。
+- 2026-09-10：`runshells/legacy/backfill_0908_session12_long_scales.py` 新增 `--max-condition-parallel`（默认 4），可在每个 condition 内既有量表任务并行之外并发补跑多个 condition；单项失败会汇总报错但不取消其他补跑，使用相同命令即可断点续跑。
+- 2026-09-09：统一 72-step 批次的阶段评估与量表边界协议：G2、G10–G12 的 step 间隔由 24 改为 12，使最终节点对齐 `session_12`；报告生成和归档复评均以实际首末 staged 节点为准，强制使用 PHQ-9 / BDI-II 长量表，中间节点保留短量表及“长量表 10 次／中间短量表 5 次”的完整复评口径，分析加载器同步识别双重复次数。新增 `runshells/legacy/backfill_0908_session12_long_scales.py`，可补跑 0908 批次的 `session_12` 长量表、重建报告，并仅在严格核验 step=72 最终冻结快照后将旧 G2 的 `session_6` 无损别名为 `session_12`；`docs/town_method/` 七篇文档同步更新。
 - 2026-09-08：调整 Progressive D 的会谈收尾控制：Planner 继续维护任务进度，Judge 独立判断临床闭环；仅当小目标完成度达到阈值或已到最早收尾检查时间（默认 40 分钟）时，才向 Judge 注入详细终止规则并要求输出 `terminate`。此前只输出 `turn_goal`，仅在明确需立即结束的异常情形允许额外输出 `terminate=true`；同时新增默认 60 分钟目标时长、最大轮数节奏信号及终止检查状态 trace，避免时间、轮数或 Planner 单一建议直接决定结束。
 - 2026-09-08：批处理续跑默认目标由 96 step 调整为 72 step，回访起点由 `session_16` 调整为 `session_12`，以匹配新的阶段性复评接力节点。
 - 2026-09-08：同步方法文档与续跑工作流的现行口径：`docs/town_method/` 七篇文档按 `b141add` 重新核对实验条件、动态人设、Progressive D 会谈控制与摘要、长短量表复评、DeepSeek 成本账本及结果解读边界；续跑脚本默认目标改为 96 step、回访起点改为 `session_16`，模型路由配置默认跟随 `--config`，并补齐新人设仅 MOD、G10–G12 仅 Legacy 的大小写无关校验；完成复评后默认清理 job、逐题 trace 和阶段快照副本，可用 `--keep-raw-artifacts` 保留，并新增回归测试覆盖上述行为。
 - 2026-09-08：在 Minimal/Progressive 的 Judge 后新增本地 vLLM `Response Strategy Selector`，将轮内决策拆为“Judge 仅输出 `turn_goal/terminate`”与“Selector 仅从 Router 候选中输出 `primary_strategy/micro_skill`”；Selector 结合患者最新回复、Tracker 观察状态、有界对话及 Progressive D 的 Planner `next_subgoal_id`，其路由固定为本地 `think_llm`、不新增 DeepSeek 调用。无效输出安全回退到受控候选，forced prompt trace 分别记录 Judge 与 Selector，并在主配置、资源路径校验、文档和回归测试中同步该契约。
-- 2026-09-08：新增临时运维脚本 `runshells/tmp_watch_0907_session12_then_repeat_eval.py`，监控 0907 三项指定仿真在 `session_12` 前各阶段快照完整后接力复评；默认只读扫描，`--execute` 才会精确终止对应 `start.py --name` 进程，并以长量表 10 次／中间短量表 5 次、控制器清单校验、断点续跑和默认清理策略运行归档复评。
+- 2026-09-08：新增临时运维脚本 `runshells/legacy/tmp_watch_0907_session12_then_repeat_eval.py`，监控 0907 三项指定仿真在 `session_12` 前各阶段快照完整后接力复评；默认只读扫描，`--execute` 才会精确终止对应 `start.py --name` 进程，并以长量表 10 次／中间短量表 5 次、控制器清单校验、断点续跑和默认清理策略运行归档复评。
 - 2026-09-07：加密阶段评估节点并优化短量表复评：两套主配置将会谈/虚拟会谈评估间隔由 4 调整为 2，G2 与 G10–G12 的步数触发标签同步对齐；即使实际治疗终点不落在间隔倍数上也会冻结末次长量表节点。归档重复复评默认按原始 summary 的实际 staged 节点自动选择，PHQ-9 / BDI-II 节点默认重复 10 次、中间短量表重复 5 次；短量表所有题目均有无歧义直接分数时跳过 ExpertLLM，否则以直接分数覆盖对应 LLM 条目评分并保留来源审计。
 - 2026-09-07：收紧 Progressive D 的常规会谈终止门槛，并增强负面居民聊天操控：除安全处置或患者明确要求停止外，Judge 只有在 Session Task Planner 输出“准备收尾”后才可评估 `terminate=true`，仍须满足完整治疗闭环；G11 负面支持提示改为更冷淡、失配、撤回投入的熟人回应，同时保留反辱骂、反自伤推动等安全边界。
 - 2026-09-07：将 Progressive D 的逐轮小目标管理从 Judge 最小拆分为本地 vLLM `Session Task Planner`：Planner 读取完整 Session Prompt、全部小目标状态、患者最新回复、较早摘要 + 近期原文和软时间信号，只输出本轮增量 `subgoal_updates` 与非强制 `next_subgoal_id`；小目标仍复用原单调持久化结构。Judge 改为四字段输出，只把 Planner 文字版建议与患者状态、临床推进/风险/终止规则综合使用；`"准备收尾"` 仅是节奏信号，最终 `terminate` 仍由 Judge 决定。
@@ -91,7 +93,7 @@
 - 2026-09-03：Progressive D 的会谈 judge 新增 `subgoal_updates`，可根据患者本轮新增材料对多个小目标写入 `partial/completed`；程序严格校验 ID、字段与状态，仅接受单调提升并记录 meeting ID，不增加会谈计数或直接推进固定治疗提纲，旧版四字段 judge 输出继续兼容。
 - 2026-09-03：重整 Progressive D judge 的小目标节奏：默认按配置顺序优先处理尚无进展项，但允许患者自然带出后续目标并行记录；`partial` 后可继续其他目标，避免反复深挖或因少数目标进展而过早结束会谈。小目标进度文本新增有序编号，相关输入/合并逻辑与回归测试同步更新。
 - 2026-09-03：补全阶段评估、POST/30Q、T0 重复评估和存档复评的 DeepSeek 成本归属：答题与评分 worker 共用同一 run、阶段、量表和 evaluation ID，上下文写入复评任务并在 worker 完成后重建汇总；成本汇总新增“存在评分但缺少强制量表答题调用”的完整性告警。
-- 2026-09-03：新增 `runshells/backfill_api_cost_from_logs.py`，可从保留 worker 日志中仅回填无账本标记的强制量表答题缓存记录；工具默认 dry-run，按源文件哈希和行号幂等去重，要求显式记录带时区的推断请求时间及峰/谷价假设，并在事件中保留“token 已记录、时间和价格档位为推断”的 provenance。
+- 2026-09-03：新增 `runshells/maintenance/backfill_api_cost_from_logs.py`，可从保留 worker 日志中仅回填无账本标记的强制量表答题缓存记录；工具默认 dry-run，按源文件哈希和行号幂等去重，要求显式记录带时区的推断请求时间及峰/谷价假设，并在事件中保留“token 已记录、时间和价格档位为推断”的 provenance。
 - 2026-09-02：新增林若宁、顾晨、陈屿、唐婉、周远航、苏晴岚、赵明远、许芳华八个中度抑郁人设及专属初始化压力记忆；批量/端到端入口支持 LRN/GC/CY/TW/ZYH/SQL/ZMY/XFH 选择器，并将角色配置、干预目标、阶段量表与后处理统一替换为人物真实姓名。新人设仅支持村庄模式和 MOD；`ALL` 仍只展开 KBD1–KBD9，避免旧命令无意扩大实验矩阵。
 - 2026-09-01：新增 DeepSeek 按独立实验归属的 API 成本账本：调用事件写入 `results/experiment_data/api_cost/<run>/calls.jsonl`，并生成按仿真/重复量表评估阶段、调用模块和量表单元汇总的 `summary.json`；基于版本化价目表区分工作日峰谷时段、缓存命中/未命中与输出 token 成本，并标记失败、缺失用量、未知价格和异常账本行。
 - 2026-09-01：仿真入口、阶段/POST 评分与存档复评统一传递运行名、模型端点及 `thinking`/`reasoning_effort`，评分子进程继承实际 `forced_llm` 配置；成功与失败的 DeepSeek 请求均纳入成本记录，复评结束时重建汇总，归档裁剪/备份同步保留对应账本。
@@ -160,10 +162,10 @@
 - 2026-08-06：扩展量表可靠性评估：`experiment_eval` 在既有总分 ICC 之外新增 PHQ-9/BDI-II 0–3 有序条目的 repeat-pair Weighted Cohen’s Kappa（quadratic 为主、linear 为敏感性分析），严格以 `snapshot_id × scale × item` 配对；输出可追溯条目长表、总体/分层/逐条目 CSV、统计说明和 Kappa 热图/forest 图，并在加载阶段校验各 repeat 的条目数一致。
 - 2026-08-06：新增解释性分析与 checkpoint 专家访谈工具：独立的 life-state、主诉评估节点与分层报告按条目将两量表归并为九类生活状态，只在精确评估节点读取 judge trace 的主诉阶段，并报告其与量表结局的对齐及重复测量一致性。`python customization/expert_checkpoint_chat/app.py` 提供专家治疗师访谈页面，只读加载存档 checkpoint，优先校验并复制严格快照，必要时按 node/time 上界作明确标记的回退；会话 JSONL 与沙箱存储分离至本地运行目录，`Game/create_game` 现可显式指定 `storage_root`。
 - 2026-08-05：增强实验归档与过程评估：`python -m experiment_eval.prune_archive` 新增非破坏 `backup` 模式，源存档不变而将评估所需内容复制至新目录；`--completed-only` 可只保留已有 complete repeat summary 的画图输入，`--include-run-prefix` 可进一步筛选如 `followup-` 回访 run，并拒绝拆分混合报告或覆盖/嵌套目标。已有 complete summary 会覆盖同 run 的旧 incomplete 记录。过程指标现区分“有 checkpoint”与“有 judge trace”，图表在跨人设时标出 KBD 并按人设聚合，避免同组不同人设混淆。
-- 2026-08-05：新增 `python runshells/watch_followup_then_repeat_eval.py`，可轮询严格完成的无干预回访并自动启动独立命名的 repeat eval；它校验回访 manifest、最终 full snapshot、所有相对步数 bundle、controller manifest 及可选的 completed batch_state，对完整报告跳过、失败延迟重试并使用文件锁避免重复执行。主跑与续跑流水线同步使回访复评使用独立报告/日志，默认复评内部并行数提高到 6；续跑默认目标恢复为 120 步并补回至 `session_20` 的评估标签。
+- 2026-08-05：新增 `python runshells/simulation/followup/watch_followup_then_repeat_eval.py`，可轮询严格完成的无干预回访并自动启动独立命名的 repeat eval；它校验回访 manifest、最终 full snapshot、所有相对步数 bundle、controller manifest 及可选的 completed batch_state，对完整报告跳过、失败延迟重试并使用文件锁避免重复执行。主跑与续跑流水线同步使回访复评使用独立报告/日志，默认复评内部并行数提高到 6；续跑默认目标恢复为 120 步并补回至 `session_20` 的评估标签。
 - 2026-08-02：checkpointing 默认启用 `rolling_resume`：每次完成新的会谈后，在 `results/checkpoints/<run>/recovery_checkpoint/latest/` 原子替换完整 runtime/conversation/storage 恢复包，staged-eval 快照仍独立保留。仿真会为该包确保写出完整 snapshot；稀疏恢复工具现同时校验滚动包和 staged bundle、优先选取最新一致锚点并记录 artifact kind，旧 checkpoint 恢复时补齐新的 checkpointing 默认项。新增原子替换及优先从滚动 session checkpoint 恢复的回归测试。
 - 2026-08-02：调整 Progressive D 强制会谈 Judge：Prompt 改为读取本场完整对话、会话开始前的小目标进度快照、患者状态与当前轮次，不再截取为最近对话或混入本场前的控制进展；终止规则明确在满足当前提纲 Exit Criteria、无高风险且无明确拒绝时，由医生下一句作不再提问的结束性总结，并把第 12 轮作为收束软提示。管理器仅在 Progressive D 注入完整对话和 `TURN_NO`，其余 controller 保持原有占位符契约；新增完整对话、进度快照与轮次注入回归测试。
-- 2026-08-02：新增仿真后无干预回访流水线 `python runshells/run_post_sim_followup.py`：仅接受通过严格 bundle 校验的 staged snapshot，源 checkpoint 保持只读，复制为独立分支后禁用会谈、居民聊天、医嘱、session prompt/judge/eval 与咨询历史，保留动态抑郁、记忆及既有历史；回访以源快照为锚点，按相对步数冻结 `followup_step_<N>` 节点并生成可供重复量表复评的 summary/manifest。`run_batch_then_repeat_eval.sh --followup` 可选串联该阶段（默认关闭；默认 120 步、每 30 步快照），批量汇总按数值顺序排列回访节点；新增严格来源、隔离分支、清理控制状态、幂等完成与节点一致性回归测试。
+- 2026-08-02：新增仿真后无干预回访流水线 `python runshells/simulation/followup/run_post_sim_followup.py`：仅接受通过严格 bundle 校验的 staged snapshot，源 checkpoint 保持只读，复制为独立分支后禁用会谈、居民聊天、医嘱、session prompt/judge/eval 与咨询历史，保留动态抑郁、记忆及既有历史；回访以源快照为锚点，按相对步数冻结 `followup_step_<N>` 节点并生成可供重复量表复评的 summary/manifest。`run_batch_then_repeat_eval.sh --followup` 可选串联该阶段（默认关闭；默认 120 步、每 30 步快照），批量汇总按数值顺序排列回访节点；新增严格来源、隔离分支、清理控制状态、幂等完成与节点一致性回归测试。
 - 2026-08-01：Progressive 新实验入口收口为 D-only，使用 `--cbt-controller progressive` 即自动选择 D；`--progressive-stage D` 只作为旧命令兼容参数，A/B/C 的入口、运行分支、配置键和专用 Prompt 已删除。Stage D 改用 `intervention.progressive_d` 原生 policy，不再把 A/B/C 旗标作为运行时门禁；新 condition manifest 升级为 schema v2 capabilities。0731 KBD2 G1/G4 的 schema v1 manifest、旧四旗标 D runtime config/checkpoint 继续只读解析和恢复，A/B/C 旧身份明确拒绝。
 - 2026-08-01：完成 legacy 清理：移除无调用的动态抑郁 runtime policy、会谈/聊天兼容 getter，以及 EC-Doll emotion/cognitive 旧 API；`data/config.json` 不再声明对应四个 `depr_*` 键，但旧 runtime config/checkpoint 仍可宽松解析并被忽略。实验评估输出升级为 `experiment_eval_metrics_v2`，移除 `temporal_sd`、`temporal_sd_deprecated` 和 `legacy_aliases`，统一使用 `trajectory_volatility`；弃用文档及兼容/移除回归测试同步更新，`context_analyzer` 仍保留观察。
 - 2026-08-01：`experiment_eval` 图表输出统一为默认 300 DPI PNG，不再自动生成 SVG/PDF；跨人设分析的 manifest、终端提示、图表索引和 `experiment_eval/README.md` 已同步改为 PNG 产物说明，集成测试覆盖仅生成 PNG 与 CSV 的行为。
@@ -184,7 +186,7 @@
 - 2026-07-27：完成 Progressive Stage A–D 渐进式控制链路：在既有固定会谈提纲之上增加静态阶段/子目标 shadow tracking、持久化压缩进度与 Judge 引导，并逐步启用受限的 `stay / advance_subgoal / side_step / advance_stage / soft_step_back / hold` 转换；Stage D 当时升级为 `progressive_d_v3_batch_control`：State Tracker 仅根据患者内部状态输出五字段控制状态，Judge 同时读取压缩内部材料和全部子目标进度，会后单次批量评估按固定顺序覆盖全部子目标并单调合并，且不再保存患者引文或发言编号。当时版本的固定提纲完成采用本地宽松审计（至少一个完成且进度分达 60%，或满 3 场且存在实质进展）；该规则已由 2026-07-28 的 v3.1 分级校准规则替代。高风险会阻止推进；`possible` 风险完成一次安全核对后可恢复常规 CBT 路由，而曾出现 `high` 风险会持续锁定安全优先。Stage D 使用专用三类 Prompt，入口会校验对应资源和控制器版本；会后控制仍是唯一推进来源并保持失败保守、checkpoint 兼容及重放幂等。
 - 2026-07-27（历史记录）：当时为批量实验、重复量表复评和稀疏 checkpoint 续跑补齐 controller-aware 入口，曾支持 Progressive A/B/C/D；自 2026-08-01 起 `--cbt-controller progressive` 自动表示唯一的 D，A/B/C 已移除。
 - 2026-07-24：实验脚本跳过POST评估
-- 2026-07-22：新增咨询室轻量仿真模式：`runshells/run_batch_experiment.py --counsel-room` 会加载 6×7 咨询室地图和“卡布达＋蜻蜓队长”双角色最小配置，支持 `Counsel-G4-MILD` 与 `Counsel-KBD2-G4-MOD`/`Counsel-ALL-G4-ALL` 等 KBD1–9 × 三种严重度选择器；变体保留原有人设和抑郁配置，同时叠加咨询室空间状态，非会诊步可跳过感知及自发对话以降低开销、会诊锁定期间仍走完整流程。批量汇总会按单一 G4 维度输出，`compress.py` 和单次流水线可从存档自动识别地图与角色花名册；目前回放前端仍仅有村庄底图模板。操作指南见 [`README_counsel_room.md`](README_counsel_room.md)。
+- 2026-07-22：新增咨询室轻量仿真模式：`runshells/simulation/run_batch_experiment.py --counsel-room` 会加载 6×7 咨询室地图和“卡布达＋蜻蜓队长”双角色最小配置，支持 `Counsel-G4-MILD` 与 `Counsel-KBD2-G4-MOD`/`Counsel-ALL-G4-ALL` 等 KBD1–9 × 三种严重度选择器；变体保留原有人设和抑郁配置，同时叠加咨询室空间状态，非会诊步可跳过感知及自发对话以降低开销、会诊锁定期间仍走完整流程。批量汇总会按单一 G4 维度输出，`compress.py` 和单次流水线可从存档自动识别地图与角色花名册；目前回放前端仍仅有村庄底图模板。操作指南见 [`README_counsel_room.md`](README_counsel_room.md)。
 - 2026-07-22：新增归档重复量表报告工具（现已迁入 `experiment_eval/`）：它会严格校验固定 K 次完整复评、聚合字段及重复编号，从重复量表 summary JSON 生成轨迹、终点变化、最佳改善/反弹和测量可靠性图，并输出 PNG/SVG/PDF、统计明细 CSV、条目统计、Markdown 报告、图表索引和批次清单。
 - 2026-07-22：增强实验后处理与恢复韧性：`run_one_experiment.py` 的治疗后量表回答与评分子进程失败时会最多重试 3 次并线性退避，压缩阶段会传入自动识别的资源目录；稀疏 checkpoint 恢复脚本新增 `--repeat-index` 以只处理指定外层重复，并在复评失败时保留退出码、写入明确错误日志和失败汇总。
 - 2026-07-19：新增稀疏 checkpoint 安全恢复流水线：通过精确 batch state 定位原 run，从最新通过 runtime/storage bundle、SHA-256、文件集合和 trace sidecar 校验的 staged-eval 时间点回退，恢复前检查活跃进程、LLM/embedding 服务与必需密钥，并将较新 live 产物备份到 `results/recovery_backups/`；批量续跑现按目标总步数扣除已完成步数，达标时直接跳过，且可用新脚本 dry-run、并行恢复多个重复实验，再衔接原 summary 后处理和支持断点续跑的存档重复量表复评。
@@ -195,7 +197,7 @@
 - 2026-07-18：新增严格的分阶段评估时间点快照：`staged_eval.execution_mode`默认改为`capture_only`，在 T0、session 等触发点冻结当时的完整本地 storage、runtime config 与对话上下文并生成带 SHA-256、文件数和大小校验的 snapshot bundle，不再在仿真过程中启动量表 worker；存档重复复评会校验 bundle 路径、清单、内容摘要及文件集合，拒绝损坏快照、外置记忆读取和默认复用最终 storage，旧存档仅可通过`--allow-legacy-final-storage`显式降级并在 JSON/Markdown 报告中标记为未验证，同时批量汇总会区分“仅快照”与“已执行评估”。
 - 2026-07-18：重构存档与即时重复量表复评：对每个 agent×评估点固定执行 K 次完整 PHQ-9 / BDI-II（默认 K=10），仅在 K 次结果齐全时生成主结果；每次评估区分“评分 LLM 自报总分”“LLM 条目分之和”和“患者明确且无歧义的 0-3 分回答覆盖冲突条目后的复核总分”，主分采用 K 次复核总分均值。评分 JSON 会严格拒绝非整数、重复、缺失、错序或错号条目；报告继续提供样本 SD、t 分布 95% CI、类别分布/翻转、首轮与中位数等敏感性分析以及 ICC(1,1)/ICC(1,K)，不恢复不稳定条目自适应补跑及投票重构主分逻辑。
 - 2026-07-16：新增 G9 积极居民聊天组：复用 G3 的随机居民聊天调度，新增非治疗性、低施压的积极支持前缀并限定只注入居民侧；批量实验 condition、流水线示例、项目文档与回归测试同步支持 `G9`，用于和 G3 中性聊天、G5 负面支持进行话语效价对照。
-- 2026-07-13：增强存档重复量表复评的断点续跑能力：`runshells/run_archived_repeat_scale_eval.py`默认启用`--resume-partial`，同一`--name`重跑时会校验并复用完整的 answered/scored，只补跑缺失或损坏阶段；损坏的 job/metadata 不会被误判为完成。只要任一 condition×评估点×量表缺少固定 K 次有效结果，就只写`*_incomplete.json/.md`诊断文件并以非零状态退出，不生成正式`*_summary.json/.md`。
+- 2026-07-13：增强存档重复量表复评的断点续跑能力：`runshells/simulation/scales/run_archived_repeat_scale_eval.py`默认启用`--resume-partial`，同一`--name`重跑时会校验并复用完整的 answered/scored，只补跑缺失或损坏阶段；损坏的 job/metadata 不会被误判为完成。只要任一 condition×评估点×量表缺少固定 K 次有效结果，就只写`*_incomplete.json/.md`诊断文件并以非零状态退出，不生成正式`*_summary.json/.md`。
 - 2026-07-12：优化强制医患对话的判断LLM提示词：改为围绕当前阶段唯一缺口进行“承接后最小推进”，明确防重复探索、阶段适配与约18个医生轮次的收束节奏；`advice`统一为包含当前缺口、承接、动作、提问意图和避免重复项的单行结构，并使终止判断与回复策略保持一致。
 - 2026-07-12：修正并强化居民聊天干预：`ResidentChatScheduler`默认将居民侧设为`prompt_target=doctor`，G3/G5组显式指定该目标并新增回归测试，确保中性社交和负面支持提示词只注入被选中居民；同时收紧中性聊天的安慰/实际帮助边界，规范负面支持的伤害强度、篇幅及快速收束方式。
 - 2026-07-12：`runshells/run_batch_then_repeat_eval.sh`支持通过`--repeat-count`和`--max-parallel`运行多轮独立的“批量仿真→重复量表复评”流水线；每轮自动使用`-01`、`-02`等独立名称、summary和日志，并提供进度、失败轮次汇总及中断时的子进程清理。
@@ -203,34 +205,34 @@
 - 2026-07-10：合并学长更新
 - 2026-07-08：增强 Docker 镜像对 Ollama/Clash 一体化运行的支持：`docker/Dockerfile.txt`默认镜像标签改为`generative-agents-cn-vllm-ollama`，支持 Linux host proxy 构建、Miniconda/conda 清华镜像下载、可选安装 Mihomo/Clash 和 Ollama，并新增`/workspace/ollama-models`、`/workspace/clash`、`.ollama/.clash`日志目录及`7890/9090/11434`端口暴露；`docker/Dockerfile-0708.txt`保留原vLLM镜像模板快照便于回退对照。
 - 2026-07-08：新增 Ollama 与 Clash/Mihomo 服务脚本：`runshells/services/ollama/ollama_services.sh`可从`data/config.json`读取chat/embedding模型和端口，支持`start/stop/restart/status/print-config`、GPU绑定、模型预加载和本地OpenAI兼容端点提示；`runshells/services/ollama/download_ollama_models.sh`可按配置拉取Ollama模型并支持`PROXY_URL`；`runshells/services/network/clash_services.sh`可启动代理、下载订阅配置、输出代理环境变量，并串联`download-ollama`下载模型。
-- 2026-07-08：新增未完成实验的即时重复量表复评入口：`runshells/run_immediate_repeat_scale_eval.py`可基于指定checkpoint的最新`simulate-*.json`和`storage/`即时生成`NOW`评估点，刷新runtime_config中的本地记忆索引，自动合成缺失的原始summary，并委托`run_archived_repeat_scale_eval.py`执行重复量表、稳定性补跑和报告汇总；支持`--labels auto`、`--include-now`、`--report-only`、`--reset-target-depression-state`、`--output-group`和`--use-vllm-models`。
+- 2026-07-08：新增未完成实验的即时重复量表复评入口：`runshells/simulation/scales/run_immediate_repeat_scale_eval.py`可基于指定checkpoint的最新`simulate-*.json`和`storage/`即时生成`NOW`评估点，刷新runtime_config中的本地记忆索引，自动合成缺失的原始summary，并委托`run_archived_repeat_scale_eval.py`执行重复量表、稳定性补跑和报告汇总；支持`--labels auto`、`--include-now`、`--report-only`、`--reset-target-depression-state`、`--output-group`和`--use-vllm-models`。
 - 2026-07-07：新增 CBT prompt 完成后的固定回访提示词会谈：`session_prompt_injection.post_treatment_followup` 默认启用并使用 `data/prompts/intervention/post_treatment_followup.txt`；这些会谈仍由强制医患咨询触发，只是不再推进新的 session prompt，因此属于治疗后固定提示词观察阶段，不是真正的无干预延迟随访。
 - 2026-07-07：补齐会谈完成计数状态：`modules/intervention_manager.py`新增`completed_meeting_state`，在强制医患会谈闭环时按医患pair记录完成次数、meeting_id和结束时间；`modules/staged_eval_manager.py`新增`intervention_completed_meeting`计数来源，使阶段评估在缺少咨询历史或跳过部分会后产物时仍能基于真实完成会谈数触发。
 - 2026-07-07：调整当前实验默认开关：`data/config.json`默认开启`intervention.order_extract`和`intervention.environment_model`，并在G1医生干预组启用环境模型；同时默认关闭`staged_eval.t4_enabled`和`auto_stop_after_t4_done`，避免T4完成后自动收尾影响后续回访/复评流程。
-- 2026-07-07：增强批量实验与复评流水线：`runshells/run_batch_experiment.py`会在`memory_write_control`屏蔽目标agent全部`event/thought/chat`本地记忆时跳过角色记忆可视化；新增`runshells/run_batch_then_repeat_eval.sh`串联“批量仿真 -> archived repeat scale eval”；`runshells/run_archived_repeat_scale_eval.py`对初始不稳定且无严格多数的条目会先等补跑轮次完成，再按定稿规则处理并更新稳定性提示文案。
+- 2026-07-07：增强批量实验与复评流水线：`runshells/simulation/run_batch_experiment.py`会在`memory_write_control`屏蔽目标agent全部`event/thought/chat`本地记忆时跳过角色记忆可视化；新增`runshells/run_batch_then_repeat_eval.sh`串联“批量仿真 -> archived repeat scale eval”；`runshells/simulation/scales/run_archived_repeat_scale_eval.py`对初始不稳定且无严格多数的条目会先等补跑轮次完成，再按定稿规则处理并更新稳定性提示文案。
 - 2026-07-06：接入“医生作业抽取 -> Environment Model -> 会后任务结果记忆”链路：`intervention.order_extract`改为只抽取医患双方已确认的`describe/date`任务，`intervention.environment_model`可通过`forced_llm`/`think_llm`/`custom_llm`生成作业落地结果，并经`MemoryInjectionManager.inject_many`写入患者及参与居民的`event`记忆；新增`data/prompts/intervention/environment_task_outcome.txt`、`environment_task_state.audit/reflected_batches`、`ENV_TASK_*`日志和任务结果后的可选反思触发，默认配置仍保持关闭。
 - 2026-07-06：新增可控反思触发策略：`data/config.json`的`agent.think.reflection_policy`支持旧`poignancy_max`阈值、每6步定期反思、会谈结束后条件反思和环境任务结果后的条件反思；`modules/agent.py`统一`reflect/trigger_reflection`入口并记录触发来源、会话上下文和反思去重状态，`modules/intervention_manager.py`按`meeting_kind`/`target_role`/`once_per_meeting`在医患会诊或居民聊天闭环后触发目标角色反思。
 - 2026-07-06：扩展强制会谈Prompt全链路追踪：`modules/agent.py`的`completion`支持显式`_forced_prompt_trace`参数，`modules/intervention_manager.py`可把`order_extract_llm`和`environment_model_llm`纳入`forced_prompt_trace_state`并在Markdown报告中统计对应调用次数，便于同时审查患者/医生发言、判断LLM、会后评估、医嘱抽取和环境模型输出。
 - 2026-07-06：收紧医嘱抽取、对话结束判断和普通居民聊天Prompt：`data/prompts/extract_doctor_order.txt`只保留双方已达成共识的会后任务，不再输出时间、地点、时长和置信度；`data/prompts/decide_chat_terminate.txt`明确普通居民聊天场景，并把道别、离开、去睡、让对方去忙、退缩式收束等纳入结束信号；中性/负面居民聊天Prompt限制治疗性安慰、情绪练习和行为激活式建议，`terminate_detection_tail_window_turns`从9扩到12。
-- 2026-07-06：新增G6支持性心理咨询实验组：`experiments/config/groups/g6_supportive_counseling.json`启用定期医患会谈但关闭CBT session prompt、判断LLM、会后评估和咨询记录，新增`data/prompts/intervention/supportive_counseling_doctor.txt`作为仅医生侧注入的支持性咨询提示词；`runshells/run_batch_experiment.py`同步把`g6`纳入批量condition选择。
+- 2026-07-06：新增G6支持性心理咨询实验组：`experiments/config/groups/g6_supportive_counseling.json`启用定期医患会谈但关闭CBT session prompt、判断LLM、会后评估和咨询记录，新增`data/prompts/intervention/supportive_counseling_doctor.txt`作为仅医生侧注入的支持性咨询提示词；`runshells/simulation/run_batch_experiment.py`同步把`g6`纳入批量condition选择。
 - 2026-07-06：新增G7记忆移除实验组与运行时记忆写入控制：`experiments/config/groups/g7_memory_removed.json`通过`agent.memory_write_control`屏蔽卡布达的`event`/`thought`/`chat`写入；`modules/agent.py`新增全局+角色局部配置合并、目标agent/节点类型匹配和`[MEMORY_WRITE_BLOCKED]`日志，默认配置在`data/config.json`中保持关闭，便于做“有干预但患者不形成新记忆”的消融对照。
 - 2026-07-06：扩展强制会谈Prompt注入粒度：`data/config.json`的`meeting_rules`新增`prompt_target`默认值`all`，`modules/intervention_manager.py`在排队会谈与规则触发时携带该字段，并支持`all`/`doctor`/`patient`三种注入目标，避免G6等条件把医生专用提示词误注入患者侧。
 - 2026-07-06：更新CBT与判断LLM提示词：`data/prompts/intervention_prompts.json`补齐并重写第三、第四阶段流程，突出“负面信念松动”“防失败行为实验”“未执行复盘”“心理急救包”和最终毕业会谈等低门槛推进策略；`data/prompts/intervention/dialog_judge.txt`进一步限制`advice`只输出医生下一句的回复策略/提问意图，禁止生成可直接照抄的完整医生话术
-- 2026-07-06：增强存档重复量表复评的定稿与报告逻辑：`runshells/run_archived_repeat_scale_eval.py`默认开启条目稳定性补跑，新增`--reset-target-depression-state`和`--output-group`，可把复评结果映射到新group并可重置目标患者动态抑郁状态；报告主分数改为“评分复核后的条目最终分之和”，无严格多数条目按最高票并列分中的最低分定稿，同时保留重复均值、低分定稿条目、来源condition/group和扩展后的Group×Severity矩阵。
+- 2026-07-06：增强存档重复量表复评的定稿与报告逻辑：`runshells/simulation/scales/run_archived_repeat_scale_eval.py`默认开启条目稳定性补跑，新增`--reset-target-depression-state`和`--output-group`，可把复评结果映射到新group并可重置目标患者动态抑郁状态；报告主分数改为“评分复核后的条目最终分之和”，无严格多数条目按最高票并列分中的最低分定稿，同时保留重复均值、低分定稿条目、来源condition/group和扩展后的Group×Severity矩阵。
 - 2026-07-06：调整本地运行与仓库引用默认项：`data/config.json`默认LLM/embedding从vLLM OpenAI兼容端点切回本机Ollama（`qwen3:8b-q4_K_M`、`bge-m3:latest`）
 - 2026-07-05：增强`staged_eval`触发能力：`modules/staged_eval_manager.py`新增`staged_eval.step_interval`步数间隔触发，可按固定step生成虚拟`session_N`评估点并保留触发元数据；`data/config.json`默认关闭该模式，`experiments/config/groups/g2_no_intervention.json`为无干预组开启每24步、虚拟4个session间隔的阶段评估，便于无会诊完成事件时仍可得到纵向量表点。
 - 2026-07-05：关闭并移除卡布达系列“会诊完成后注入正向/恢复记忆”规则：`data/config.json`将`session_completed_memory_rule_kbd.enabled`改为`false`，`data/intervention/memory_injections*.json`删除KBD1到KBD9的`session_completed_memory_rule_kbd`条目，避免会后额外正向事件/认知记忆影响干预组与对照组的结果可比性。
-- 2026-07-05：改进批量实验量表汇总：`runshells/run_batch_experiment.py`新增PHQ-9/BDI-II预期条目数和程度分级函数，汇总时优先使用条目分合计计算`total_score`与`severity`，同时保留LLM报告的`reported_total_score`和`score_source`，减少总分字段与条目分不一致造成的报告偏差。
-- 2026-07-05：大幅增强存档重复量表复评：`runshells/run_archived_repeat_scale_eval.py`新增脚本顶部可调参数、`session_16`默认评估点、缺失原始summary时从`batch_state`/checkpoint自动合成摘要、按condition筛选、条目稳定性分析、仅对不稳定条目自适应补跑、校正总分参考和Markdown“条目稳定性与补跑”报告。
-- 2026-07-05：支持量表条目级补跑链路：`runshells/run_staged_eval_worker.py`新增`scale_item_ids`参数，可只回答/评分指定量表条目；配合归档复评脚本用于不稳定条目的追加抽样，而不必整份量表全部重跑。
+- 2026-07-05：改进批量实验量表汇总：`runshells/simulation/run_batch_experiment.py`新增PHQ-9/BDI-II预期条目数和程度分级函数，汇总时优先使用条目分合计计算`total_score`与`severity`，同时保留LLM报告的`reported_total_score`和`score_source`，减少总分字段与条目分不一致造成的报告偏差。
+- 2026-07-05：大幅增强存档重复量表复评：`runshells/simulation/scales/run_archived_repeat_scale_eval.py`新增脚本顶部可调参数、`session_16`默认评估点、缺失原始summary时从`batch_state`/checkpoint自动合成摘要、按condition筛选、条目稳定性分析、仅对不稳定条目自适应补跑、校正总分参考和Markdown“条目稳定性与补跑”报告。
+- 2026-07-05：支持量表条目级补跑链路：`runshells/simulation/scales/run_staged_eval_worker.py`新增`scale_item_ids`参数，可只回答/评分指定量表条目；配合归档复评脚本用于不稳定条目的追加抽样，而不必整份量表全部重跑。
 - 2026-06-30：合并学长更新
-- 2026-06-30：增强T0重复量表评估报告：`runshells/run_t0_repeat_eval.py`新增`--report-only`和`--results-dir`，可只读取已有`t0-repeat-*`结果重建`t0_repeat_results.json`与`t0_repeat_report.md`；报告新增“评分结果校验附录”和“复核后对比附录”，对比条目分合计、LLM总分、回答文本中的明确0-3分线索，并输出复核后总分稳定性。
-- 2026-06-30：新增存档重复量表复评脚本：`runshells/run_archived_repeat_scale_eval.py`可在不覆盖原始存档的情况下，对已有实验的`T0`、`session_4`、`session_8`、`session_12`、`T4`、`POST`等评估点重复答题和评分；重复结果写入`experiment_data/repeat_scale_eval/<name>/`，并在`experiment_data/reports/`生成类batch summary报告，包含轨迹、最终变化、原报告差异和评分校验。
+- 2026-06-30：增强T0重复量表评估报告：`runshells/simulation/scales/run_t0_repeat_eval.py`新增`--report-only`和`--results-dir`，可只读取已有`t0-repeat-*`结果重建`t0_repeat_results.json`与`t0_repeat_report.md`；报告新增“评分结果校验附录”和“复核后对比附录”，对比条目分合计、LLM总分、回答文本中的明确0-3分线索，并输出复核后总分稳定性。
+- 2026-06-30：新增存档重复量表复评脚本：`runshells/simulation/scales/run_archived_repeat_scale_eval.py`可在不覆盖原始存档的情况下，对已有实验的`T0`、`session_4`、`session_8`、`session_12`、`T4`、`POST`等评估点重复答题和评分；重复结果写入`experiment_data/repeat_scale_eval/<name>/`，并在`experiment_data/reports/`生成类batch summary报告，包含轨迹、最终变化、原报告差异和评分校验。
 - 2026-06-30：调整G2无干预组配置：`experiments/config/groups/g2_no_intervention.json`将`intervention.forced_llm.enabled`改为`true`，其余会话队列、判断LLM、会后评估和咨询历史仍保持关闭，便于该组在保留动态抑郁、记忆注入和记忆策略时复用统一LLM通道。
 - 2026-06-30：扩展卡布达动态抑郁人设矩阵：新增`卡布达4`到`卡布达9`的完整角色资产与`agent.json`、默认/轻度/中度/重度`depression_config`，补齐`data/intervention/memory_injections_kabuda4.json`到`memory_injections_kabuda9.json`；同时同步调整`卡布达`、`卡布达2`、`卡布达3`已有动态抑郁配置，使压力源、躯体化细节、自动想法和短对话节奏更一致。
-- 2026-06-30：扩展卡布达 variant 运行时选择能力：`runshells/kabuda_variant_runtime.py`支持`KBD1`到`KBD9`/`KABUDA1`到`KABUDA9`别名、对应源角色目录和记忆注入文件；`runshells/run_batch_experiment.py`的条件示例同步更新到`Counsel-KBD9-ALL-MOD`等九人设批量实验格式。
-- 2026-06-30：增强批量实验汇总的量表评分复核：`runshells/run_batch_experiment.py`在summary payload和Markdown报告中新增“评分结果校验附录”，自动检查PHQ-9/BDI-II条目分合计与LLM总分差异，并从明确回答中抽取0-3分做条目级异常对比。
-- 2026-06-30：新增量表稳定性与评分结果校验工具：`runshells/run_t0_repeat_eval.py`可按卡布达变体×严重程度并行重复执行T0 PHQ-9/BDI-II评估并输出聚合报告；`runshells/validate_scale_score_results.py`可扫描结果目录，校验post评分文件、`scale_scores.json`聚合一致性、安全风险字段和回答文本中的显式分数线索。
+- 2026-06-30：扩展卡布达 variant 运行时选择能力：`runshells/simulation/common/kabuda_variant_runtime.py`支持`KBD1`到`KBD9`/`KABUDA1`到`KABUDA9`别名、对应源角色目录和记忆注入文件；`runshells/simulation/run_batch_experiment.py`的条件示例同步更新到`Counsel-KBD9-ALL-MOD`等九人设批量实验格式。
+- 2026-06-30：增强批量实验汇总的量表评分复核：`runshells/simulation/run_batch_experiment.py`在summary payload和Markdown报告中新增“评分结果校验附录”，自动检查PHQ-9/BDI-II条目分合计与LLM总分差异，并从明确回答中抽取0-3分做条目级异常对比。
+- 2026-06-30：新增量表稳定性与评分结果校验工具：`runshells/simulation/scales/run_t0_repeat_eval.py`可按卡布达变体×严重程度并行重复执行T0 PHQ-9/BDI-II评估并输出聚合报告；`runshells/simulation/scales/validate_scale_score_results.py`可扫描结果目录，校验post评分文件、`scale_scores.json`聚合一致性、安全风险字段和回答文本中的显式分数线索。
 - 2026-06-29：合并学长更新
 - 2026-06-28：将`data/prompts/intervention/dialog_judge.txt`纳入版本管理，并重写判断LLM提示词结构：显式区分“先判断医生下一句、再判断是否结束”，要求advice回应患者核心压力源，必要时用低门槛问题做压力源桥接；若不宜追问也必须说明治疗节奏原因，减少对话长期停留在泛低落/泛自责层面的情况。
 - 2026-06-28：优化对话Prompt基础人设注入：`generate_chat.txt`和`generate_chat_external_memory.txt`改用`${base_desc_block}`，`modules/prompt/scratch.py`仅在没有动态抑郁对话块时注入基础描述，避免基础人设与抑郁动态Prompt重复堆叠。
@@ -238,17 +240,17 @@
 - 2026-06-28：调整实验默认参数与压力源记忆：`data/config.json`把`poignancy_max`提高到50、医患历史读取条数降到2，并默认关闭`order_extract`；`data/intervention/memory_injections.json`强化卡布达“休学+试用期被辞退”压力链条及“我什么都做不好”的自动思维。
 - 2026-06-28：同步下调卡布达2/卡布达3运行时聊天轮数：`frontend/static/assets/village/agents/卡布达2/agent.json`和`卡布达3/agent.json`的`chat_iter`从18改为4，和当前较短对话实验节奏保持一致。
 - 2026-06-27：修复判断LLM读取“上次会话后评估结论”时跨阶段串用的问题：`modules/intervention_manager.py`会记录并校验`current_session`，只有同一阶段才复用历史评估结论；新阶段会显式注入“当前阶段刚开始/第一次对话”的状态说明，避免上一阶段结论被误判为当前阶段已完成步骤。
-- 2026-06-27：调整批量实验收尾逻辑：`runshells/run_batch_experiment.py`默认并行数改回1；`POST`评估排序固定放到最后；外置记忆审计失败时不再中断整个condition，而是记录`external_memory_audit_optional_failed`状态并继续保留前面实验结果。
+- 2026-06-27：调整批量实验收尾逻辑：`runshells/simulation/run_batch_experiment.py`默认并行数改回1；`POST`评估排序固定放到最后；外置记忆审计失败时不再中断整个condition，而是记录`external_memory_audit_optional_failed`状态并继续保留前面实验结果。
 - 2026-06-27：更新容器/数据盘同步脚本：`runshells/maintenance/sync_project_from_disk.sh`默认不删除目标目录额外文件，只有设置`PROJECT_SYNC_DELETE=1`才做严格镜像；新增`runshells/maintenance/sync_results_to_disk_loop.sh`，可按固定间隔把容器内`results/`持续同步到数据盘，支持`RESULTS_SYNC_INTERVAL`、`RESULTS_SYNC_ONCE`、`RESULTS_SYNC_DRY_RUN`和`RESULTS_SYNC_DELETE`。
 - 2026-06-27：调整vLLM默认资源配置：`runshells/services/vllm/vllm_services.sh`默认将embedding服务放到GPU 1，Qwen和embedding的显存利用率默认均为0.90，并将Qwen默认上下文长度提升到32768；同时新增`data/prompts/intervention/dialog_judge-0627备份.txt`保存判断LLM提示词备份。
-- 2026-06-22：新增卡布达 variant 批量替换能力：`runshells/run_batch_experiment.py`的condition扩展为`Counsel-KBD1/KBD2/KBD3-Gx-SEV`格式，并支持`Counsel-ALL-G1-MILD`等通配选择；新增`runshells/kabuda_variant_runtime.py`按condition生成归一化运行时人设文件，运行时目标名仍保持`卡布达`，同时新增`memory_injections_kabuda2.json`和`memory_injections_kabuda3.json`匹配“被比较”“社交误会”两套压力源，并修复resume/post-scale读取checkpoint时覆盖自定义`config_path`的问题。
+- 2026-06-22：新增卡布达 variant 批量替换能力：`runshells/simulation/run_batch_experiment.py`的condition扩展为`Counsel-KBD1/KBD2/KBD3-Gx-SEV`格式，并支持`Counsel-ALL-G1-MILD`等通配选择；新增`runshells/simulation/common/kabuda_variant_runtime.py`按condition生成归一化运行时人设文件，运行时目标名仍保持`卡布达`，同时新增`memory_injections_kabuda2.json`和`memory_injections_kabuda3.json`匹配“被比较”“社交误会”两套压力源，并修复resume/post-scale读取checkpoint时覆盖自定义`config_path`的问题。
 - 2026-06-22：调整实验默认节奏与检索开销：`data/config.json`中将`chat_iter`降为3，chat记忆检索改为`direct`模式且`similarity_top_k`降为3，医患历史读取和focus检索数量下调；定期医患对话间隔从14步改为6步、单次持续时间改为2881分钟，普通居民聊天最小间隔改为2880分钟。
 - 2026-06-22：同步调整随机居民聊天实验组配置：`g3_random_resident_chat.json`和`g5_negative_resident_chat.json`的触发间隔从14步改为6步，便于在较短实验步数内完成更多对话触发与阶段评估观察。
-- 2026-06-22：增强批量实验脚本`runshells/run_batch_experiment.py`：默认仿真步数改为120，`--condition`支持重复传入并自动去重，可配合`--max-parallel`并行运行多个实验条件；新增`BATCH_EMBEDDING_BASE_URLS`配置，运行时按并行槽位把不同condition的embedding请求分流到多个BGE endpoint。
+- 2026-06-22：增强批量实验脚本`runshells/simulation/run_batch_experiment.py`：默认仿真步数改为120，`--condition`支持重复传入并自动去重，可配合`--max-parallel`并行运行多个实验条件；新增`BATCH_EMBEDDING_BASE_URLS`配置，运行时按并行槽位把不同condition的embedding请求分流到多个BGE endpoint。
 - 2026-06-22：升级分阶段vLLM启动脚本`runshells/services/vllm/vllm_services_staged.sh`：默认将Qwen部署在GPU 0-1，将两个BGE-M3 embedding endpoint分别部署在GPU 2和GPU 3，新增`EMBED2_*`、`ENABLE_SECOND_EMBED`等配置，并补齐双embedding服务的启动、等待、状态、日志和停止逻辑。
 - 2026-06-22：优化本地记忆检索与对话控制：`modules/memory/associate.py`在无event/thought节点时直接返回，并按`retrieve_max`限制候选召回规模，避免每次全量检索；`modules/agent.py`修复聊天反思证据收集未记录已处理对象的问题，并让强制对话轮数预算至少为1，减少异常配置造成的轮数边界问题。
 - 2026-06-17：合并学长关于动态抑郁人设的更新
-- 2026-06-17：新增`runshells/recover_staged_eval_scores.py`脚本，作用是给中断实验的staged_eval补上score评分以及report，避免之前的实验浪费。
+- 2026-06-17：新增`runshells/simulation/scales/recover_staged_eval_scores.py`脚本，作用是给中断实验的staged_eval补上score评分以及report，避免之前的实验浪费。
 - 2026-06-17：调整vllm启动参数和config.json相关参数，避免超出上下文限制
 - 2026-06-16：新建Dockerfile相关文件，vllm启动脚本新增多卡模式
 - 2026-06-15：改造本地医患对话记忆检索：聊天时用对方最近发言作为`retrieve_focus`和历史对话检索query，无对方发言时回退到`other.name + relation`；`retrieve_chats`新增`query`、`prefer_forced`、`force_direct`参数，间隔判断保持对象过滤+近期排序，prompt历史注入先限定对话对象再语义检索并优先召回forced chat；本地chat metadata新增`forced`、`meeting_id`、`expire_days`、`retrieval_scope`，并将`forced_chat_expire_days`设为`-1`以保留完整实验周期的医患咨询记忆。
@@ -258,9 +260,9 @@
 - 2026-06-11：拉大step值（60->560）、把每4step/定期对话改成每28step/定期对话，模拟现实频率。治疗结束前只保留某些json快照，避免太多了不好审查。
 - 2026-06-10：把staged_eval从串行改成并发、把`run_batch_experiment.py`的所有条件实验从串行改成并发
 - 2026-06-09：合并学长更新的动态抑郁人设
-- 2026-06-09：新增实验脚本`runshells/run_batch_experiment.py`功能：显示运行时间和防磁盘空间不足。修改`config.json`的"max_completed_sessions"配置值，避免staged_eval只有3个的情况。
+- 2026-06-09：新增实验脚本`runshells/simulation/run_batch_experiment.py`功能：显示运行时间和防磁盘空间不足。修改`config.json`的"max_completed_sessions"配置值，避免staged_eval只有3个的情况。
 - 2026-06-08：修复`staged_eval`在G1组触发失败的bug，触发原因是0603的判断条件修改
-- 2026-06-07：优化`experiments/config/groups`配置、修复`runshells/run_batch_experiment.py`中断时可能导致`config.json`文件错乱问题
+- 2026-06-07：优化`experiments/config/groups`配置、修复`runshells/simulation/run_batch_experiment.py`中断时可能导致`config.json`文件错乱问题
 - 2026-06-07：新增vllm部署相关脚本，使用`bash runshells/services/vllm/vllm_services.sh start`命令启动vllm，使用`bash runshells/services/vllm/stop_vllm_services.sh`命令关闭vllm，同时修改了`config.json`和相关llm调用函数，新增`test/live_vllm_preflight.py`运行前vllm健康检查脚本
 - 2026-06-05：新增运行前ollama健康检查脚本`test/live_ollama_preflight.py`。新增embedding请求超时机制，之前只设置了chat-llm请求超时。
 - 2026-06-04：修改`staged_eval`的实施逻辑，从仿真内改成外挂子进程，避免影响仿真实验的内部状态
@@ -272,7 +274,7 @@
 - 2026-06-01：优化llm请求机制、实验脚本增加重试机制，当ollama请求卡住时间过长时中断并重新运行。
 - 2026-05-31：新增正常/负面聊天提示词前缀（`data/prompts/intervention/resident_chat_neutral_social.txt`和`data/prompts/intervention/resident_chat_negative_support.txt`），结合“定期随机居民聊天”模块使用。
 - 2026-05-31：新增定期随机居民聊天功能，复用“定期医患对话”相关功能实现，作为对照组。具体逻辑在`modules/resident_chat_scheduler.py`里。
-- 2026-05-30：新增`runshells/run_batch_experiment.py`脚本，用于批量实验。新增`experiment`文件夹存放不同实验组的配置文件。
+- 2026-05-30：新增`runshells/simulation/run_batch_experiment.py`脚本，用于批量实验。新增`experiment`文件夹存放不同实验组的配置文件。
 - 2026-05-30：仿真过程中增加评估环节（与app.py同功能），为了方便实现计划中的“阶段评估”，不需要人工打断再resume。具体逻辑在`modules/staged_eval_manager.py`里
 - 2026-05-29：改善聊天没聊到“压力源”问题：新增卡布达初始化记忆注入条数，修改session1的Prompt，删除session_loop配置，给judge-llm总结患者状态时的Prompt中增加压力源约束，给judge-llm提示词增加软约束，**调整患者提示词**`data/prompts/depression/dynamic_prompt_layers.txt`
   - 关于`dynamic_prompt_layers.txt`改造：如果想再收干净一点，下一步可以把 modules/depression/prompt_builder.py:129-163 这段 chain_window_section 的构建也裁掉，但这不是必须项。
@@ -282,7 +284,7 @@
 - 2026-05-26：新增可视化，把“医患对话历史调用模块”中gate_llm和summary_llm输出融进Prompt可视化里
 - 2026-05-25：外置记忆服务中，拉长ingest后立马升级L2/里程碑的重试时间，避免服务解析时间太长而超时
 - 2026-05-25：修复chat记忆和某些thought记忆重复写入的问题。
-- 2026-05-23：修复对比脚本`runshells/run_extra_scale_compare.py`不兼容问题，现在可以指定2个存档的`scales/scale_scores.json`进行量表差异分析对比。
+- 2026-05-23：修复对比脚本`runshells/simulation/scales/run_extra_scale_compare.py`不兼容问题，现在可以指定2个存档的`scales/scale_scores.json`进行量表差异分析对比。
 - 2026-05-22：新增医患对话历史调用模块，功能主要是：1. 每次医患对话结束时都会把完整对话记录存到【医患历史对话记忆库】里，并把node方式的chat_summary作为检索向量。2. 医生/患者发言前由gate-llm判断是否需要检索该记忆库，若需要则检索并返回若干个相关的完整对话记录。3. 若需要检索并返回成功，则调用llm进行总结，形成“记忆摘要”。
 - 2026-05-22：修复抑郁主诉链只有4个的问题，主要触因是主诉链更新Prompt以及一致性检查函数去除未知id。实验后发现有一些问题，做了二次改造，主要是允许新增多个后续主诉节点（next_chain）的树形结构而非只有1个的线性结构。
 - 2026-05-20：修复合并失误的问题，`modules/depression`的代码没问题，但是之前的`agent.py`里没有完全合并学长分支内容。
@@ -290,13 +292,13 @@
 - 2026-05-18：修复`merge_consultation_dialogues.py`脚本依赖`consult_record`配置开启的问题
 - 2026-05-17：`config.json`新增配置`agent.associate.recent_dedup_limit`，用于控制event/chat记忆描述相似去重的最近条数范围，设为0时不去重。修复chat记忆的`poignancy`值异常不计入累加而导致thought触发频率下降的问题
 - 2026-05-17：根据记忆服务更新，新增2个脚本并优化`visualize_external_memory_audit.py`。新脚本`recheck_memory_embedding_service.py`作用是“调用外置记忆服务的 embedding 重探活接口”，检索服务重启时使用。`inspect_memory_user_stats_by_save.py`作用是查看某存档所有角色记忆总体情况，目前看下来所有记忆在运行期间都是"raw_fallback"状态，后续问问怎么回事。
-- 2026-05-16：仿真实验脚本`runshells/run_one_experiment.py`新增可视化本地记忆、外置记忆系统的环节（相当于自动执行`visualize_agent_memory.py`和`visualize_external_memory_audit.py`）
+- 2026-05-16：仿真实验脚本`runshells/simulation/run_one_experiment.py`新增可视化本地记忆、外置记忆系统的环节（相当于自动执行`visualize_agent_memory.py`和`visualize_external_memory_audit.py`）
 - 2026-05-16：完整删除旧人设系统，现在只有学长的动态抑郁人设
 - 2026-05-15：`config.json`新增配置"reflect_focus_topk"和"reflect_insights_topk"，用于控制反思输出数量。同时降低"poignancy_max"数值，避免反思触发间隔太大
-- 2026-05-15：新增仿真后量表批量测试、重复测试脚本`runshells/run_extra_scale_eval.py`。设置好量表以及重复次数后运行，在`results/experiment_data/xxx/scales`可以看到单独以及汇总结果。
+- 2026-05-15：新增仿真后量表批量测试、重复测试脚本`runshells/simulation/scales/run_extra_scale_eval.py`。设置好量表以及重复次数后运行，在`results/experiment_data/xxx/scales`可以看到单独以及汇总结果。
 - 2026-05-15：合并学长更新的动态抑郁人设，并且修复人设读取不成功的潜在问题。
 - 2026-05-14：新增测试脚本`test/live_external_memory_retrieve_dump.py`，用于测试外置记忆系统的记忆召回功能。发现问题：无论`query`是什么，外置记忆系统召回的内容完全一样，准备反馈给那边的同学。
-- 2026-05-14：合并欧博的脚本功能，并修正为适用于本工作区的版本。另外参照欧博脚本新增了自动化跑一次实验并评估的脚本`runshells/run_one_experiment.py`。（**特殊作用**：可以单独跑一个`step = 1`的结果，用与评估初始化状态的抑郁程度）
+- 2026-05-14：合并欧博的脚本功能，并修正为适用于本工作区的版本。另外参照欧博脚本新增了自动化跑一次实验并评估的脚本`runshells/simulation/run_one_experiment.py`。（**特殊作用**：可以单独跑一个`step = 1`的结果，用与评估初始化状态的抑郁程度）
 - 2026-05-13：重组实验结果目录结构。experiment_data 条件目录增加 configs/traces/scales 子目录；questions/ 拆分为 templates/scoring_prompts/adhoc；experiment_logs 合并到 experiment_data/logs。详见 `counsel_context/实验结果目录重组说明.md`。（来自欧博）
 - 2026-05-13：在`readme.md`第五章增加流程图，方便理解流程
 - 2026-05-13：新增功能：使用think.llm压缩患者状态信息后再注入给judge-llm，避免信息冗余
@@ -528,7 +530,7 @@ python -u customization/depression_scale_agent/app.py
 
 ## 3.6 批量实验与仿真内自动评估
 
-### `runshells/run_batch_experiment.py` 在做什么
+### `runshells/simulation/run_batch_experiment.py` 在做什么
 
 这个脚本面向“按实验组批量跑仿真并自动汇总评估结果”的场景，主流程是：
 
@@ -541,23 +543,23 @@ python -u customization/depression_scale_agent/app.py
 直接运行：
 
 ```bash
-python3 runshells/run_batch_experiment.py
+python3 runshells/simulation/run_batch_experiment.py
 ```
 
 常见筛选方式：
 
 ```bash
-python3 runshells/run_batch_experiment.py --condition Counsel-G1-MILD
-python3 runshells/run_batch_experiment.py --condition Counsel-G1-ALL
-python3 runshells/run_batch_experiment.py --condition Counsel-ALL-MOD
+python3 runshells/simulation/run_batch_experiment.py --condition Counsel-G1-MILD
+python3 runshells/simulation/run_batch_experiment.py --condition Counsel-G1-ALL
+python3 runshells/simulation/run_batch_experiment.py --condition Counsel-ALL-MOD
 ```
 
 常用控制参数：
 
 ```bash
-python3 runshells/run_batch_experiment.py --max-parallel 2
-python3 runshells/run_batch_experiment.py --name my-batch --resume-batch
-python3 runshells/run_batch_experiment.py --name my-batch --resume-condition Counsel-G1-MILD
+python3 runshells/simulation/run_batch_experiment.py --max-parallel 2
+python3 runshells/simulation/run_batch_experiment.py --name my-batch --resume-batch
+python3 runshells/simulation/run_batch_experiment.py --name my-batch --resume-condition Counsel-G1-MILD
 ```
 
 批量状态会写到：
@@ -607,7 +609,7 @@ start.py 直接输出的仿真数据：
 
 ### results/experiment_data/（实验分析产物）
 
-由 `runshells/run_one_experiment.py` / `runshells/run_batch_experiment.py` 收集和分析；Legacy G1/G2 复现时也可由 `runshells/run_experiment.py` 生成：
+由 `runshells/simulation/run_one_experiment.py` / `runshells/simulation/run_batch_experiment.py` 收集和分析；Legacy G1/G2 复现时也可由 `runshells/legacy/run_experiment.py` 生成：
 
 - `results/experiment_data/<name>/configs/`：实验输入配置（`original_agent.json`、`original_config.json`、`original_depression_config.json`）
 - `results/experiment_data/<name>/traces/`：仿真后处理产物
@@ -870,11 +872,11 @@ flowchart TD
 - 历史 checkpoint 可在不重新仿真的情况下先 dry-run、再回填：
 
 ```bash
-python runshells/backfill_judge_complaint_graph.py \
+python runshells/maintenance/backfill_judge_complaint_graph.py \
   results/checkpoints/<name> \
   --dry-run
 
-python runshells/backfill_judge_complaint_graph.py \
+python runshells/maintenance/backfill_judge_complaint_graph.py \
   results/checkpoints/<name> \
   --write
 ```
