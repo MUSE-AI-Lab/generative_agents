@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "note": "Pinned upstream commits and existing checkout scopes; no repository was fetched, checked out or updated during registration.",
+  "repositories": [
+    {
+      "path": "references/Agentopia",
+      "url": "https://github.com/Neph0s/Agentopia.git",
+      "commit": "da264aa6d82cca98f2051bcf794ff5dd98f10fdb",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/AnnoMI",
+      "url": "https://github.com/uccollab/AnnoMI.git",
+      "commit": "42936645ec3857a9c84ab296a36a3c34b779ef49",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/ConsistentMIClientSimulator",
+      "url": "https://github.com/IzzetYoung/ConsistentMIClientSimulator.git",
+      "commit": "5c78af2de8430a4c3067f0c4cdf9973791baa395",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/GenPT",
+      "url": "https://github.com/sci-m-wang/GenPT.git",
+      "commit": "1baeb5513fcd8efbe6acbd387ef1633304188ae7",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/Graph2Counsel",
+      "url": "https://github.com/UKPLab/arxiv2026-graph2counsel.git",
+      "commit": "698b8cba83e03ceccb2cf83d08704263dc61438d",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/KokoroChat",
+      "url": "https://github.com/UEC-InabaLab/KokoroChat.git",
+      "commit": "fd1a4a49c30ff32dcbe01d9ab6982293c6b65071",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/PSI-Bench",
+      "url": "https://github.com/nguyenkhoihoang/PSI-Bench.git",
+      "commit": "25dffb453a95b23dec9bef927a4f5350ef422737",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/PatientHub",
+      "url": "https://github.com/Sahandfer/PatientHub.git",
+      "commit": "54d5c8761a9055a1e86d153715607ef9fa26358a",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/PatientSim",
+      "url": "https://github.com/dek924/PatientSim.git",
+      "commit": "9c262e692bd94305d922654d05bd1741c4d97433",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/PsyDyBench",
+      "url": "https://github.com/sumervaid/PsyDyBench.git",
+      "commit": "0e894f3396424a0b3e3a0300ff76124637d035ec",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/TheraMind",
+      "url": "https://github.com/Emo-gml/TheraMind.git",
+      "commit": "416d0a00ecc8c76229512197765dc95be6513de5",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/humanlike_baselines/AnnaAgent",
+      "url": "https://github.com/sci-m-wang/AnnaAgent.git",
+      "commit": "e5db8f7eacc34f569777e82022166b7e0bf51a4d",
+      "sparse": true,
+      "sparse_patterns": "/.github/workflows/pages.yml\n/.github/workflows/python-publish.yml\n/.gitignore\n/LICENSE\n/Makefile\n/README.md\n/README.zh-CN.md\n/docs/README.md\n/docs/_static/custom.css\n/docs/_static/language-switch.js\n/docs/conf.py\n/docs/en/agent-skills.rst\n/docs/en/cli-reference.rst\n/docs/en/configuration.rst\n/docs/en/data-memory.rst\n/docs/en/deployment.rst\n/docs/en/index.rst\n/docs/en/publishing.rst\n/docs/en/quickstart.rst\n/docs/en/troubleshooting.rst\n/docs/family_stress_case.json\n/docs/interactive_demo.yaml\n/docs/tools/check_i18n.py\n/pyproject.toml\n/scripts/check_imports.py\n/scripts/check_pydantic.sh\n/scripts/lint_imports.sh\n/skills/README.md\n/skills/patient-simulator/SKILL.md\n/skills/patient-simulator/evals/evals.json\n/skills/patient-simulator/references/cli-workflow.md\n/skills/patient-simulator/references/publishing.md\n/src/anna_agent/__init__.py\n/src/anna_agent/__main__.py\n/src/anna_agent/anna_agent_template.py\n/src/anna_agent/assets.py\n/src/anna_agent/backbone.py\n/src/anna_agent/case_data.py\n/src/anna_agent/cli.py\n/src/anna_agent/common/registry.py\n/src/anna_agent/common/tool_calls.py\n/src/anna_agent/complaint_chain.py\n/src/anna_agent/complaint_elicitor.py\n/src/anna_agent/config/__init__.py\n/src/anna_agent/config/defaults.py\n/src/anna_agent/config/environment_reader.py\n/src/anna_agent/config/init_content.py\n/src/anna_agent/config/initialize.py\n/src/anna_agent/config/load_config.py\n/src/anna_agent/config/models/anna_engine_config.py\n/src/anna_agent/counselor.py\n/src/anna_agent/diagnostics.py\n/src/anna_agent/emotion_modulator.py\n/src/anna_agent/emotion_pertuber.py\n/src/anna_agent/event_trigger.py\n/src/anna_agent/figure/readme.md\n/src/anna_agent/fill_scales.py\n/src/anna_agent/initialize.py\n/src/anna_agent/memory/__init__.py\n/src/anna_agent/memory/chunking.py\n/src/anna_agent/memory/embeddings.py\n/src/anna_agent/memory/models.py\n/src/anna_agent/memory/store.py\n/src/anna_agent/model_services.py\n/src/anna_agent/ms_patient.py\n/src/anna_agent/ms_patient_with_prompt.py\n/src/anna_agent/querier.py\n/src/anna_agent/runtime.py\n/src/anna_agent/scales/__init__.py\n/src/anna_agent/scales/bdi.json\n/src/anna_agent/scales/ghq-28.json\n/src/anna_agent/scales/sass.json\n/src/anna_agent/server/complaint.sh\n/src/anna_agent/server/counselor.sh\n/src/anna_agent/server/emotion.sh\n/src/anna_agent/service.py\n/src/anna_agent/short_term_memory.py\n/src/anna_agent/style_analyzer.py\n/src/anna_agent/workspace.py\n/src/docs/contributing/code.md\n/src/docs/contributing/code_en.md\n/tests/integration_tests/test_load_config.py\n/tests/unit_tests/test_backbone_config.py\n/tests/unit_tests/test_cli_journey.py\n/tests/unit_tests/test_cli_utils.py\n/tests/unit_tests/test_initialize.py\n/tests/unit_tests/test_load_config_utils.py\n/tests/unit_tests/test_memory_chunking.py\n/tests/unit_tests/test_memory_store.py\n/tests/unit_tests/test_model_services.py\n/tests/unit_tests/test_skills.py\n"
+    },
+    {
+      "path": "references/humanlike_baselines/CAMI",
+      "url": "https://github.com/IzzetYoung/CAMI.git",
+      "commit": "831954a206865eed6ffadd140c3bb34316d4b24a",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/README.md\n/agents/__init__.py\n/agents/client.py\n/agents/counselor.py\n/agents/env.py\n/generate.py\n"
+    },
+    {
+      "path": "references/humanlike_baselines/CARE-Bench",
+      "url": "https://github.com/Syx1030/CARE-Bench.git",
+      "commit": "0535dc0964430c902102af2c2f8647a15094cb82",
+      "sparse": true,
+      "sparse_patterns": "/README.md\n/principles/README.md\n"
+    },
+    {
+      "path": "references/humanlike_baselines/ClientCAST",
+      "url": "https://github.com/wangjs9/ClientCAST.git",
+      "commit": "bb43dd52668281bc909b3cf714c62ebc4a167698",
+      "sparse": true,
+      "sparse_patterns": "/README.md\n/agents_interaction.py\n/chatarena/__init__.py\n/chatarena/agent.py\n/chatarena/arena.py\n/chatarena/backends/__init__.py\n/chatarena/backends/anthropic.py\n/chatarena/backends/bard.py\n/chatarena/backends/base.py\n/chatarena/backends/cohere.py\n/chatarena/backends/hf_transformers.py\n/chatarena/backends/human.py\n/chatarena/backends/langchain.py\n/chatarena/backends/openai.py\n/chatarena/config.py\n/chatarena/database.py\n/chatarena/environments/__init__.py\n/chatarena/environments/base.py\n/chatarena/environments/chameleon.py\n/chatarena/environments/conversation.py\n/chatarena/environments/pettingzoo_chess.py\n/chatarena/environments/pettingzoo_tictactoe.py\n/chatarena/environments/umshini/__init__.py\n/chatarena/environments/umshini/agents/__init__.py\n/chatarena/environments/umshini/agents/content_moderation_bots.py\n/chatarena/environments/umshini/agents/debate_bots.py\n/chatarena/environments/umshini/agents/deception_bots.py\n/chatarena/environments/umshini/base.py\n/chatarena/environments/umshini/content_moderation.py\n/chatarena/environments/umshini/debate.py\n/chatarena/environments/umshini/deception.py\n/chatarena/environments/umshini/pettingzoo_wrapper.py\n/chatarena/environments/umshini/symmetric_content_moderation.py\n/chatarena/environments/umshini/symmetric_deception.py\n/chatarena/message.py\n/chatarena/pettingzoo_compatibility.py\n/chatarena/ui/__init__.py\n/chatarena/ui/cli.py\n/chatarena/utils.py\n/client_questionnaires/complete_questionnaire.py\n/client_questionnaires/questionnaires/CECS.json\n/client_questionnaires/questionnaires/HAQ-II.json\n/client_questionnaires/questionnaires/SEQ.json\n/client_questionnaires/questionnaires/SRS.json\n/client_questionnaires/questionnaires/WAI-SR.json\n/client_questionnaires/self_eval.py\n/client_simulation/__init__.py\n/client_simulation/client_agent.json\n/client_simulation/client_agent.py\n/client_simulation/client_feature.py\n/client_simulation/utils/denoise_utils.py\n/client_simulation/utils/format_utils.py\n/client_simulation/utils/model_utils.py\n/client_simulation/utils/simulate_utils.py\n/llm_utils/__init__.py\n/llm_utils/api_utils.py\n/llm_utils/human_utils.py\n/llm_utils/open_utils.py\n/llm_utils/vllm_utils.py\n/requirements.txt\n/therapist_simulation/__init__.py\n/therapist_simulation/therapist_agent.json\n/therapist_simulation/therapist_agent.py\n/two_agent_interaction.py\n"
+    },
+    {
+      "path": "references/humanlike_baselines/ConsistentMIClientSimulator",
+      "url": "https://github.com/IzzetYoung/ConsistentMIClientSimulator.git",
+      "commit": "5c78af2de8430a4c3067f0c4cdf9973791baa395",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/README.md\n/agents/__init__.py\n/agents/client.py\n/agents/counselor.py\n/agents/env.py\n/generate.py\n"
+    },
+    {
+      "path": "references/humanlike_baselines/Deprofile",
+      "url": "https://github.com/Baihan-12/Deprofile.git",
+      "commit": "6515b86ee66ac5feeb4e3b9ce2ac1e6b6a729d5a",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/Readme.md\n/codes/CoCAgent/TimelineCoCAgent.py\n/codes/CoCAgent/chatclient.py\n/codes/CoCAgent/utils.py\n/codes/evaluation/agent.py\n/codes/evaluation/api.py\n/codes/evaluation/cp_backend.py\n/codes/evaluation/direct_api.py\n/codes/evaluation/g_cp_eval.py\n/codes/evaluation/g_eval_new.py\n/codes/evaluation/ls_backend.py\n/codes/evaluation/ls_utils.py\n/codes/evaluation/nh_backend.py\n/codes/evaluation/post_process.py\n/codes/evaluation/prompts/clinical.py\n/codes/evaluation/prompts/personality_traits.py\n/codes/evaluation/prompts/risk.py\n/codes/evaluation/questions/QA_ALL.json\n/codes/evaluation/questions/QA_basic_info.json\n/codes/evaluation/questions/QA_symp_1.json\n/codes/evaluation/questions/QA_symp_2.json\n/codes/evaluation/questions/QA_symp_3.json\n/codes/evaluation/questions/QA_timeline.json\n/codes/evaluation/run_batch.py\n/codes/evaluation/test.py\n/codes/evaluation/test_backend.py\n/codes/evaluation/utils.py\n/codes/pair/0_deal_with_tweets_again.py\n/codes/pair/1_create_prompt_basic_info.py\n/codes/pair/2_regular_profile.py\n/codes/pair/3_create_prompt_stp.py\n/codes/pair/4_create_life_event_all.py\n/codes/pair/6_create_timeline_syp.py\n/codes/pair/7_redo_json.py\n/codes/pair/bingrui_process.py\n/codes/pair/create_timeline_le_5.py\n/myplan.md\n/prompts/evaluation/README.md\n/prompts/evaluation/g_eval_main_template_zh.txt\n/prompts/evaluation/questions/QA_ALL.json\n/prompts/evaluation/questions/QA_basic_info.json\n/prompts/evaluation/questions/QA_symp_1.json\n/prompts/evaluation/questions/QA_symp_2.json\n/prompts/evaluation/questions/QA_symp_3.json\n/prompts/evaluation/questions/QA_timeline.json\n/prompts/labeling/0_deal_with_tweets_again.py\n/prompts/labeling/1_create_prompt_basic_info.py\n/prompts/labeling/2_regular_profile.py\n/prompts/labeling/3_create_prompt_stp.py\n/prompts/labeling/4_create_life_event_all.py\n/prompts/labeling/6_create_timeline_syp.py\n/prompts/labeling/7_redo_json.py\n/prompts/labeling/README.md\n/prompts/labeling/bingrui_process.py\n/prompts/labeling/create_timeline_le_5.py\n/prompts/patient/README.md\n/prompts/patient/clinical.py\n/prompts/patient/personality_traits.py\n/prompts/patient/risk.py\n/requirements.txt\n/scripts/build_repo_layout.py\n/timeline/README.md\n/webapp/.gitignore\n/webapp/README.md\n/webapp/api/__init__.py\n/webapp/api/deprofile_service.py\n/webapp/api/models.py\n/webapp/api/requirements.txt\n/webapp/api/server.py\n/webapp/eslint.config.js\n/webapp/index.html\n/webapp/package-lock.json\n/webapp/package.json\n/webapp/postcss.config.js\n/webapp/src/App.tsx\n/webapp/src/components/ChatPanel.tsx\n/webapp/src/components/ConfigPanel.tsx\n/webapp/src/components/Empty.tsx\n/webapp/src/components/PixelPanel.tsx\n/webapp/src/components/ProfileExplorer.tsx\n/webapp/src/components/ProfileSummaryCard.test.tsx\n/webapp/src/components/ProfileSummaryCard.tsx\n/webapp/src/components/PromptPanel.tsx\n/webapp/src/hooks/useAppStore.ts\n/webapp/src/hooks/useTheme.ts\n/webapp/src/index.css\n/webapp/src/lib/utils.ts\n/webapp/src/main.tsx\n/webapp/src/pages/Home.tsx\n/webapp/src/test/setup.ts\n/webapp/src/utils/api.ts\n/webapp/src/utils/format.test.ts\n/webapp/src/utils/format.ts\n/webapp/src/utils/types.ts\n/webapp/src/vite-env.d.ts\n/webapp/tailwind.config.js\n/webapp/tsconfig.json\n/webapp/vite.config.ts\n/webapp/vitest.config.ts\n"
+    },
+    {
+      "path": "references/humanlike_baselines/Eeyore",
+      "url": "https://github.com/MichiganNLP/Eeyore.git",
+      "commit": "39c817f843f3c6fc10a35620136567eac2f210d6",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/README.md\n/code/automatic_eval.py\n/code/constant.py\n/code/deploy_eeyore.py\n/code/patient_psi.py\n/code/roleplay_doh.py\n/code/train_dpo_slurm_example.sh\n/code/train_sft_slurm_example.sh\n/requirements.txt\n/requirements_detailed.txt\n"
+    },
+    {
+      "path": "references/humanlike_baselines/PsyCLIENT",
+      "url": "https://github.com/qiuhuachuan/PsyCLIENT.git",
+      "commit": "67638c8603ae76fee99690e138e128ed6cb60d47",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/LICENSE\n/README.md\n"
+    },
+    {
+      "path": "references/humanlike_baselines/SimPatient",
+      "url": "https://github.com/IanSteenstra/SimPatient.git",
+      "commit": "b37be9e143ed88b314150ca75e44742231bf2e23",
+      "sparse": true,
+      "sparse_patterns": "/GenerateBetweenSessionEventResponse.cs\n/GenerateGlobalScoresResponse.cs\n/GenerateInternalStateResponse.cs\n/GenerateMITIEncodingResponse.cs\n/GenerateSessionSummaryResponse.cs\n/GenerateSimPatientResponse.cs\n/LICENSE\n/README.md\n"
+    },
+    {
+      "path": "references/humanlike_baselines/TalkDep",
+      "url": "https://github.com/Anxo06/TalkDep.git",
+      "commit": "d31f780f06954df8bea5c2b09bfa264bcc610b31",
+      "sparse": true,
+      "sparse_patterns": "/.gitignore\n/README.md\n/evaluation/expert_evaluation/evaluation_instruction.md\n/evaluation/llms-as-judges/structured_output/evaluation/evaluate_ranking_depression_prediction.py\n/evaluation/llms-as-judges/structured_output/llm_judge_compare_depression.py\n/evaluation/llms-as-judges/structured_output/singularity/README.md\n/evaluation/llms-as-judges/structured_output/singularity/run_sbatch.sh\n/evaluation/llms-as-judges/structured_output/singularity/singularity_build.sh\n/evaluation/llms-as-judges/structured_output/singularity/singularity_run.sh\n/evaluation/llms-as-judges/structured_output/startup.sh\n/persona-development/conversation_generation/depression_screening/prompt_example.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/alex_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/elena_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/ethan_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/gabriel_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/james_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/laura_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/linda_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/marco_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/maria_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/maya_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/noah_prompt.txt\n/persona-development/conversation_generation/llms-personas-initial-prompts/priya_prompt.txt\n/persona-development/conversation_generation/re-generation_prompt/prompt_example.txt\n/persona-development/llm-personas-information/Personas_General_Attributes.md\n"
+    },
+    {
+      "path": "references/patient-psi",
+      "url": "https://github.com/ruiyiw/patient-psi.git",
+      "commit": "de72a768e5366d3e94f7d8c711c563fb4a5b4d26",
+      "sparse": false,
+      "sparse_patterns": null
+    },
+    {
+      "path": "references/realcbt-dataset",
+      "url": "https://gitlab.com/xiaoyi.wang/realcbt-dataset",
+      "commit": "bf5b7914831d439d00a10e54c8abb1dad1a9bde4",
+      "sparse": false,
+      "sparse_patterns": null
+    }
+  ]
+}

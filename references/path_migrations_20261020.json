@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-20",
+  "operation": "directory relocation only",
+  "preserved": "repository Git metadata, HEAD, local status and file bytes; raw APES/IMCS archive bytes",
+  "moves": {
+    "third_party/AnnoMI": "references/AnnoMI",
+    "third_party/KokoroChat": "references/KokoroChat",
+    "third_party/ConsistentMIClientSimulator": "references/ConsistentMIClientSimulator",
+    "third_party/GenPT": "references/GenPT",
+    "third_party/Graph2Counsel": "references/Graph2Counsel",
+    "third_party/PsyDyBench": "references/PsyDyBench",
+    "third_party/realcbt-dataset": "references/realcbt-dataset",
+    "third_party/APES_IMCS_review_20261019": "docs/04_参考资料/APES_IMCS/原始资料_20261019"
+  },
+  "repository_heads": {
+    "third_party/AnnoMI": "42936645ec3857a9c84ab296a36a3c34b779ef49",
+    "third_party/KokoroChat": "fd1a4a49c30ff32dcbe01d9ab6982293c6b65071",
+    "third_party/ConsistentMIClientSimulator": "5c78af2de8430a4c3067f0c4cdf9973791baa395",
+    "third_party/GenPT": "1baeb5513fcd8efbe6acbd387ef1633304188ae7",
+    "third_party/Graph2Counsel": "698b8cba83e03ceccb2cf83d08704263dc61438d",
+    "third_party/PsyDyBench": "0e894f3396424a0b3e3a0300ff76124637d035ec",
+    "third_party/realcbt-dataset": "bf5b7914831d439d00a10e54c8abb1dad1a9bde4"
+  },
+  "consistent_mi": {
+    "canonical_full_checkout": "references/ConsistentMIClientSimulator",
+    "preserved_sparse_archive": "references/humanlike_baselines/ConsistentMIClientSimulator",
+    "note": "same upstream commit; distinct checkout scopes and Git metadata are both retained"
+  },
+  "historical_outputs": "Frozen manifests, source copies and outputs retain original paths; resolve with this map."
+}

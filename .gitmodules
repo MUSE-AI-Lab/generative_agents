@@ -1,0 +1,69 @@
+[submodule "references/Agentopia"]
+	path = references/Agentopia
+	url = https://github.com/Neph0s/Agentopia.git
+[submodule "references/AnnoMI"]
+	path = references/AnnoMI
+	url = https://github.com/uccollab/AnnoMI.git
+[submodule "references/ConsistentMIClientSimulator"]
+	path = references/ConsistentMIClientSimulator
+	url = https://github.com/IzzetYoung/ConsistentMIClientSimulator.git
+[submodule "references/GenPT"]
+	path = references/GenPT
+	url = https://github.com/sci-m-wang/GenPT.git
+[submodule "references/Graph2Counsel"]
+	path = references/Graph2Counsel
+	url = https://github.com/UKPLab/arxiv2026-graph2counsel.git
+[submodule "references/KokoroChat"]
+	path = references/KokoroChat
+	url = https://github.com/UEC-InabaLab/KokoroChat.git
+[submodule "references/PSI-Bench"]
+	path = references/PSI-Bench
+	url = https://github.com/nguyenkhoihoang/PSI-Bench.git
+[submodule "references/PatientHub"]
+	path = references/PatientHub
+	url = https://github.com/Sahandfer/PatientHub.git
+[submodule "references/PatientSim"]
+	path = references/PatientSim
+	url = https://github.com/dek924/PatientSim.git
+[submodule "references/PsyDyBench"]
+	path = references/PsyDyBench
+	url = https://github.com/sumervaid/PsyDyBench.git
+[submodule "references/TheraMind"]
+	path = references/TheraMind
+	url = https://github.com/Emo-gml/TheraMind.git
+[submodule "references/humanlike_baselines/AnnaAgent"]
+	path = references/humanlike_baselines/AnnaAgent
+	url = https://github.com/sci-m-wang/AnnaAgent.git
+[submodule "references/humanlike_baselines/CAMI"]
+	path = references/humanlike_baselines/CAMI
+	url = https://github.com/IzzetYoung/CAMI.git
+[submodule "references/humanlike_baselines/CARE-Bench"]
+	path = references/humanlike_baselines/CARE-Bench
+	url = https://github.com/Syx1030/CARE-Bench.git
+[submodule "references/humanlike_baselines/ClientCAST"]
+	path = references/humanlike_baselines/ClientCAST
+	url = https://github.com/wangjs9/ClientCAST.git
+[submodule "references/humanlike_baselines/ConsistentMIClientSimulator"]
+	path = references/humanlike_baselines/ConsistentMIClientSimulator
+	url = https://github.com/IzzetYoung/ConsistentMIClientSimulator.git
+[submodule "references/humanlike_baselines/Deprofile"]
+	path = references/humanlike_baselines/Deprofile
+	url = https://github.com/Baihan-12/Deprofile.git
+[submodule "references/humanlike_baselines/Eeyore"]
+	path = references/humanlike_baselines/Eeyore
+	url = https://github.com/MichiganNLP/Eeyore.git
+[submodule "references/humanlike_baselines/PsyCLIENT"]
+	path = references/humanlike_baselines/PsyCLIENT
+	url = https://github.com/qiuhuachuan/PsyCLIENT.git
+[submodule "references/humanlike_baselines/SimPatient"]
+	path = references/humanlike_baselines/SimPatient
+	url = https://github.com/IanSteenstra/SimPatient.git
+[submodule "references/humanlike_baselines/TalkDep"]
+	path = references/humanlike_baselines/TalkDep
+	url = https://github.com/Anxo06/TalkDep.git
+[submodule "references/patient-psi"]
+	path = references/patient-psi
+	url = https://github.com/ruiyiw/patient-psi.git
+[submodule "references/realcbt-dataset"]
+	path = references/realcbt-dataset
+	url = https://gitlab.com/xiaoyi.wang/realcbt-dataset
