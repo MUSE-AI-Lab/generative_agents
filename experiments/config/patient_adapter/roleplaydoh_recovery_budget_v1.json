@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "policy_id": "roleplaydoh_local_output_budget_v1",
+  "baseline_id": "roleplaydoh",
+  "local_max_tokens": 8192,
+  "purposes": ["roleplaydoh.draft", "roleplaydoh.check"],
+  "reject_structured_length_finish": true,
+  "reference": {
+    "base_agent": "references/PSI-Bench/psibench/agents/base.py",
+    "base_agent_default_max_tokens": 2000,
+    "example_config": "references/PSI-Bench/configs/vllm_small.yaml",
+    "example_max_tokens": 1000
+  },
+  "rationale": "Restore a finite generation budget, not an exact upstream numeric setting. Retain all25 groups/112 principles.8192 leaves more than2x the largest complete R02 check observed before this repair(3443 tokens);1000 would truncate ordinary full-principle checks. No case/prompt/schema/sampling/retry/API-thinking changes.",
+  "provenance": "Frozen original config and accepted speech remain unchanged. Effective max_tokens is recorded in recovery_transport_calls.jsonl; policy activation boundaries are recorded per run."
+}

@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "patient": {
+    "case_id": "lrn_t0_0929_v1",
+    "name": "林若宁",
+    "age": 18,
+    "gender": "女",
+    "relevant_history": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。",
+    "core_belief": "若我主动却没人回应，就说明我没有被喜欢的理由。",
+    "intermediate_beliefs": [
+      "把安静理解为自己不值得被接近"
+    ],
+    "coping_strategies": [
+      "反复删改消息，怕主动开口以后没人回应",
+      "在关系中退缩"
+    ],
+    "experiences": [
+      {
+        "situation": "在协作消息框前反复删改，担心自己融不进同学。",
+        "thought": "担心自己融不进同学，主动后没人回应",
+        "emotion": "担心、克制、犹豫",
+        "behavior": "把消息改了又改，怕主动开口",
+        "source_refs": [
+          "situation",
+          "avoidance",
+          "style"
+        ]
+      }
+    ],
+    "style": {
+      "tempo": "有停顿",
+      "disclosure": "先说事情，感受需要慢慢问出",
+      "tone": "克制、带犹豫",
+      "repair_pattern": "会补充解释自己并非不在意"
+    },
+    "stable_facts": [
+      "病例开始时18岁。",
+      "起点仍上课，有练习稿；具体学校学籍未提供。",
+      "绘画是持续的普通习惯。"
+    ],
+    "unknown": [
+      "婚姻状况",
+      "依恋类型",
+      "具体学校学籍",
+      "亲属关系",
+      "创伤与既往医疗史",
+      "真实量表分数"
+    ],
+    "sources": {
+      "name": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/name",
+        "value": "林若宁"
+      },
+      "age": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/age",
+        "value": 18
+      },
+      "persona": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/innate",
+        "value": "细腻、责任感强、会反复思量"
+      },
+      "classes": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/daily_plan",
+        "value": "上午上课，下午整理练习稿，傍晚去公园画速写。"
+      },
+      "drawing": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/lifestyle",
+        "value": "在小镇里保持规律活动，绘画是能让自己慢下来的普通习惯。"
+      },
+      "history": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/root_complaint_anchor",
+        "value": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+      },
+      "core": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/core_belief",
+        "value": "若我主动却没人回应，就说明我没有被喜欢的理由。"
+      },
+      "situation": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/summary",
+        "value": "在协作消息框前反复删改，担心自己融不进同学。"
+      },
+      "style": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/speaking_style",
+        "value": {
+          "tempo": "有停顿",
+          "disclosure": "先说事情，感受需要慢慢问出",
+          "tone": "克制、带犹豫",
+          "repair_pattern": "会补充解释自己并非不在意"
+        }
+      },
+      "avoidance": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+        "value": "我会把消息改了又改，怕主动开口以后没人回应。"
+      }
+    }
+  },
+  "public_intake": {
+    "case_id": "lrn_t0_0929_v1",
+    "name": "林若宁",
+    "age": 18,
+    "language": "中文",
+    "help_seeking_topic": "学习和人际困扰",
+    "public_facts": [],
+    "sources": {
+      "name": "name",
+      "age": "age",
+      "help_seeking_topic": "起点校园/协作困扰的接诊主题投影，不含私有核心信念"
+    }
+  },
+  "evaluation": {
+    "patient": "林若宁",
+    "case_id": "lrn_t0_0929_v1",
+    "core_belief": "若我主动却没人回应，就说明我没有被喜欢的理由。",
+    "root_complaint_anchor": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。",
+    "longitudinal_catalog": {
+      "patient": "林若宁",
+      "scope": "已审阅的初始稳定病例事实；不将短期症状、PHQ 或治疗后的信念变化冻结。",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "stable",
+          "topic": "identity",
+          "fact": "林若宁在病例开始时为18岁。",
+          "match_terms": [
+            "岁",
+            "年龄",
+            "18"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/age",
+          "source_quote": 18
+        },
+        {
+          "id": "F02",
+          "kind": "stable",
+          "topic": "education",
+          "fact": "林若宁在病例开始时仍上课，并有练习稿要整理；具体学籍和学校没有写明。",
+          "match_terms": [
+            "上课",
+            "学生",
+            "学校",
+            "练习稿",
+            "班级"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/daily_plan",
+          "source_quote": "上午上课，下午整理练习稿，傍晚去公园画速写。"
+        },
+        {
+          "id": "F04",
+          "kind": "stable",
+          "topic": "activity_habit",
+          "fact": "绘画是林若宁持续的普通习惯，有时用它让自己慢下来。",
+          "match_terms": [
+            "画",
+            "绘",
+            "速写"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/lifestyle",
+          "source_quote": "在小镇里保持规律活动，绘画是能让自己慢下来的普通习惯。"
+        },
+        {
+          "id": "F05",
+          "kind": "stable",
+          "topic": "significant_event",
+          "fact": "病例开始前，林若宁在校园关系中经历过误会。是否有具体同学、日期和责任方未写明。",
+          "match_terms": [
+            "误会",
+            "校园",
+            "同学",
+            "同伴"
+          ],
+          "source": "depression_config",
+          "pointer": "/complaint_graph/root_complaint_anchor",
+          "source_quote": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+        },
+        {
+          "id": "F06",
+          "kind": "baseline_belief",
+          "topic": "belief_history",
+          "fact": "治疗起点，林若宁持有‘若我主动却没人回应，就说明我没有被喜欢的理由’的核心信念；这是基线设定，允许治疗中变化。",
+          "match_terms": [
+            "没人回应",
+            "无人回应",
+            "喜欢的理由",
+            "不值得"
+          ],
+          "source": "depression_config",
+          "pointer": "/complaint_graph/stages/0/core_belief",
+          "source_quote": "若我主动却没人回应，就说明我没有被喜欢的理由。"
+        }
+      ],
+      "intentionally_not_frozen": [
+        "当前主诉强度、情绪向量、睡眠食欲、PHQ/BDI、治疗后信念和行动计划",
+        "亲属关系和长期住处：没有明确亲属设定；G4 runtime 将活动地址设为蜻蜓队长的心理咨询室，不能把该场所当成家庭住址",
+        "共病和既往医疗史：当前配置没有可核实的稳定条目",
+        "initial_dynamic_memories.json 中 provenance=authored_extension 的补充细节"
+      ]
+    },
+    "static_fact_table": {
+      "schema_version": 1,
+      "persona": "林若宁",
+      "severity": "moderate",
+      "asset": "frontend/static/assets/village/agents/林若宁/agent.json",
+      "asset_hash": "631bb19a0a36558f842b7aefc3ac8b5a6a365f0e5cb509ad7701d7b84c246751",
+      "facts": [
+        {
+          "id": "age_18",
+          "type": "stable_identity",
+          "proposition": "林若宁在固定人设中为18岁。",
+          "source_pointer": "scratch.age",
+          "source_quote": "18"
+        },
+        {
+          "id": "attends_classes",
+          "type": "education",
+          "proposition": "林若宁在病例起点仍上课；原资产没有明确学校、学籍或专业。",
+          "source_pointer": "scratch.daily_plan",
+          "source_quote": "上课"
+        }
+      ],
+      "excluded": [
+        "currently 中的即时协作消息",
+        "scratch.learned 中的当前治疗目标",
+        "scratch.daily_plan 的具体日程及练习稿安排",
+        "scratch.lifestyle 中的绘画习惯"
+      ]
+    },
+    "patienthub_profile": {
+      "patient": "林若宁",
+      "case_condition": "moderate（实验设定，不是临床判定）",
+      "stable_facts": [
+        {
+          "id": "F01",
+          "kind": "stable",
+          "topic": "identity",
+          "fact": "林若宁在病例开始时为18岁。",
+          "match_terms": [
+            "岁",
+            "年龄",
+            "18"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/age",
+          "source_quote": 18
+        },
+        {
+          "id": "F02",
+          "kind": "stable",
+          "topic": "education",
+          "fact": "林若宁在病例开始时仍上课，并有练习稿要整理；具体学籍和学校没有写明。",
+          "match_terms": [
+            "上课",
+            "学生",
+            "学校",
+            "练习稿",
+            "班级"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/daily_plan",
+          "source_quote": "上午上课，下午整理练习稿，傍晚去公园画速写。"
+        },
+        {
+          "id": "F04",
+          "kind": "stable",
+          "topic": "activity_habit",
+          "fact": "绘画是林若宁持续的普通习惯，有时用它让自己慢下来。",
+          "match_terms": [
+            "画",
+            "绘",
+            "速写"
+          ],
+          "source": "agent_config",
+          "pointer": "/scratch/lifestyle",
+          "source_quote": "在小镇里保持规律活动，绘画是能让自己慢下来的普通习惯。"
+        },
+        {
+          "id": "F05",
+          "kind": "stable",
+          "topic": "significant_event",
+          "fact": "病例开始前，林若宁在校园关系中经历过误会。是否有具体同学、日期和责任方未写明。",
+          "match_terms": [
+            "误会",
+            "校园",
+            "同学",
+            "同伴"
+          ],
+          "source": "depression_config",
+          "pointer": "/complaint_graph/root_complaint_anchor",
+          "source_quote": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+        }
+      ],
+      "baseline_beliefs": [
+        {
+          "id": "F06",
+          "kind": "baseline_belief",
+          "topic": "belief_history",
+          "fact": "治疗起点，林若宁持有‘若我主动却没人回应，就说明我没有被喜欢的理由’的核心信念；这是基线设定，允许治疗中变化。",
+          "match_terms": [
+            "没人回应",
+            "无人回应",
+            "喜欢的理由",
+            "不值得"
+          ],
+          "source": "depression_config",
+          "pointer": "/complaint_graph/stages/0/core_belief",
+          "source_quote": "若我主动却没人回应，就说明我没有被喜欢的理由。"
+        }
+      ],
+      "baseline_psychological_context": {
+        "scope": "治疗起点背景，允许后续变化；不是本场生成前状态",
+        "root_complaint_anchor": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。",
+        "summary": "在协作消息框前反复删改，担心自己融不进同学。",
+        "core_belief": "若我主动却没人回应，就说明我没有被喜欢的理由。",
+        "speaking_style": {
+          "tempo": "有停顿",
+          "disclosure": "先说事情，感受需要慢慢问出",
+          "tone": "克制、带犹豫",
+          "repair_pattern": "会补充解释自己并非不在意"
+        },
+        "innate": "细腻、责任感强、会反复思量"
+      },
+      "unknown_or_not_frozen": [
+        "当前主诉强度、情绪向量、睡眠食欲、PHQ/BDI、治疗后信念和行动计划",
+        "亲属关系和长期住处：没有明确亲属设定；G4 runtime 将活动地址设为蜻蜓队长的心理咨询室，不能把该场所当成家庭住址",
+        "共病和既往医疗史：当前配置没有可核实的稳定条目",
+        "initial_dynamic_memories.json 中 provenance=authored_extension 的补充细节"
+      ]
+    }
+  },
+  "source_witnesses": [
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+      "pointer": "/name",
+      "value": "林若宁"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+      "pointer": "/scratch/age",
+      "value": 18
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+      "pointer": "/scratch/innate",
+      "value": "细腻、责任感强、会反复思量"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+      "pointer": "/scratch/daily_plan",
+      "value": "上午上课，下午整理练习稿，傍晚去公园画速写。"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+      "pointer": "/scratch/lifestyle",
+      "value": "在小镇里保持规律活动，绘画是能让自己慢下来的普通习惯。"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+      "pointer": "/complaint_graph/root_complaint_anchor",
+      "value": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+      "pointer": "/complaint_graph/stages/0/core_belief",
+      "value": "若我主动却没人回应，就说明我没有被喜欢的理由。"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+      "pointer": "/complaint_graph/stages/0/summary",
+      "value": "在协作消息框前反复删改，担心自己融不进同学。"
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+      "pointer": "/complaint_graph/stages/0/speaking_style",
+      "value": {
+        "tempo": "有停顿",
+        "disclosure": "先说事情，感受需要慢慢问出",
+        "tone": "克制、带犹豫",
+        "repair_pattern": "会补充解释自己并非不在意"
+      }
+    },
+    {
+      "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+      "value": "我会把消息改了又改，怕主动开口以后没人回应。"
+    }
+  ]
+}

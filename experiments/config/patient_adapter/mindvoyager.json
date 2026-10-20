@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "adapter_version": "patient_adapter_v2",
+  "baseline_id": "mindvoyager",
+  "variant_id": "native_lifecycle_hybrid_cost_v1",
+  "seed": 42,
+  "llm": {
+    "routing_profile": "hybrid_cost_v1",
+    "purpose_routes": {
+      "mindvoyager.response": "api",
+      "mindvoyager.OpennessAssessment": "local",
+      "mindvoyager.QuestionFacilitationAssessment": "local"
+    },
+    "routes": {
+      "api": {
+        "provider": "openai",
+        "model": "deepseek-flash",
+        "base_url": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "temperature": 0.5,
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "retry": 5,
+        "timeout_seconds": 120,
+        "structured_transport": "json",
+        "max_tokens": null
+      },
+      "local": {
+        "provider": "openai",
+        "model": "qwen3-8b-vllm",
+        "base_url": "http://127.0.0.1:18000/v1",
+        "api_key": "EMPTY",
+        "temperature": 0.5,
+        "enable_thinking": false,
+        "retry": 3,
+        "timeout_seconds": 120,
+        "structured_transport": "json_schema",
+        "max_tokens": null,
+        "load_balancing": {
+          "enabled": true,
+          "ports": [
+            18000,
+            18002,
+            18004,
+            18006
+          ]
+        }
+      }
+    }
+  },
+  "preset_level": "hard"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "generation": {
+    "experiment_id": "baseline_r02_formal5_20261018",
+    "repeat": 1,
+    "repeats": 5,
+    "max_meetings": 12,
+    "parallel": 15,
+    "qwen_replicas": 3,
+    "seed": 42,
+    "doctor_config": "experiments/config/doctor_adapter/progressive_d_0929_observable.json",
+    "case": "experiments/config/patient_adapter/common_case_lrn_0929_v1.json"
+  }
+}

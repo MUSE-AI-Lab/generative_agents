@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "backend": "deepseek_official_chat_completions",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "thinking": {
+    "type": "disabled"
+  },
+  "temperature": 0,
+  "max_tokens": 8192,
+  "transport_attempts": 2,
+  "timeout_seconds": 180,
+  "pricing_file": "data/deepseek_pricing.v1.json",
+  "pricing_checked_at": "2026-10-15",
+  "reference_inputs": "humanlike_outputs/deepseek_judge/frozen_esc_inputs_v1",
+  "blocked_experiments": [
+    "baseline_first_round_20261014"
+  ],
+  "r02": {
+    "experiment_id": "baseline_r02_20261015",
+    "repeat": 2,
+    "repeats": 1,
+    "max_meetings": 12,
+    "parallel": 5,
+    "seed": 42,
+    "doctor_config": "experiments/config/doctor_adapter/progressive_d_0929_observable.json",
+    "case": "experiments/config/patient_adapter/common_case_lrn_0929_v1.json"
+  },
+  "esc_reference": {
+    "sessions": 52,
+    "patient_turns": 416,
+    "sessions_sha256": "1132f1e10c47400522283922e2eaa6841e028546356c630b7b697ee9739e70d8",
+    "frozen_rows_sha256": "e736533a413fe6585e8ad294952f4cf6420d84c07fba3b24c2c6eb19c500247c",
+    "source_parquet_sha256": "a121cbdcc7b7488b727c70a40b459f9484b3188e781e3b16fe2347fde72cba8b"
+  }
+}

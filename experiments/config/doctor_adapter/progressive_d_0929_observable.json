@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "adapter_version": "progressive_d_0929_observable_v2",
+  "source_controller_version": "progressive_d_v3_1_calibrated_batch_control",
+  "source_revision": "46946aa6b679c940675bade92923fef5b6836a39",
+  "historical_manifest_revision": "b9b20b796a292afb3f818bc63546dd3067391b25 (dirty)",
+  "doctor": {
+    "name": "蜻蜓队长",
+    "age": 41,
+    "innate": "沉稳、专业、温和",
+    "learned": "擅长短程心理干预和行为激活技术。",
+    "lifestyle": "以专业、温和的方式提供心理咨询。",
+    "daily_plan": "本次与患者进行 CBT 会谈。",
+    "currently": "正在开展当前心理咨询会谈。",
+    "consultation_setting": "线上心理咨询"
+  },
+  "session_protocol": {
+    "order": [
+      "session1",
+      "session2.1",
+      "session2.2",
+      "session2.3",
+      "session3.1",
+      "session3.2",
+      "session3.3-A",
+      "session3.3-B",
+      "session4.1",
+      "session4.2",
+      "session4.3",
+      "session4.4"
+    ],
+    "max_loops": 60,
+    "min_loops": 2,
+    "max_meetings": 12,
+    "interval_days": 3
+  },
+  "controller": {
+    "planner_enabled": true,
+    "selector_enabled": true,
+    "control_eval_enabled": false,
+    "completion_threshold_ratio": 0.6,
+    "tracker_retry": 3,
+    "planner_retry": 3,
+    "judge_retry": 3,
+    "selector_retry": 3,
+    "soft_step_back_predecessors": {}
+  },
+  "context": {
+    "recent_exchange_count": 3,
+    "summary_retry": 2,
+    "summary_max_chars": 600
+  },
+  "consultation_time": {
+    "chars_per_minute": 180,
+    "target_duration_minutes": 60,
+    "earliest_closing_check_minutes": 40
+  },
+  "consultation_summary": {
+    "max_chars": 1000,
+    "retry": 3
+  },
+  "history": {
+    "enabled": true,
+    "backend": "vector",
+    "retrieve_top_k": 3,
+    "gate_retry": 2,
+    "summary_retry": 2,
+    "hit_transcript_max_chars": 1200,
+    "summary_max_chars": 800
+  },
+  "llm": {
+    "think": {
+      "provider": "openai",
+      "model": "qwen3-8b-vllm",
+      "base_url": "http://127.0.0.1:18000/v1",
+      "api_key": "EMPTY",
+      "retry": 3,
+      "request_timeout_seconds": 120,
+      "load_balancing": {
+        "enabled": true,
+        "ports": [
+          18000,
+          18002,
+          18004,
+          18006
+        ]
+      },
+      "temperature": 0.5
+    },
+    "forced": {
+      "provider": "openai",
+      "model": "deepseek-flash",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "retry": 5,
+      "temperature": 0.5,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "high",
+      "caller_overrides": {
+        "decide_chat_terminate_forced": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "consult_record_generate": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "environment_task_outcome": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "consult_history_summary_forced_llm": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "current_session_context_summary": {
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      }
+    },
+    "embedding": {
+      "provider": "openai",
+      "model": "bge-m3-vllm",
+      "base_url": "http://127.0.0.1:18001/v1",
+      "api_key": "EMPTY",
+      "load_balancing": {
+        "enabled": true,
+        "ports": [
+          18001,
+          18003,
+          18005,
+          18007
+        ]
+      }
+    }
+  },
+  "assets": {
+    "sessions": "data/prompts/intervention_prompts.json",
+    "subgoals": "data/intervention/cbt_stage_subgoals.json",
+    "strategies": "data/intervention/cbt_strategy_map.json",
+    "glossary": "data/intervention/cbt_term_glossary.json",
+    "planner": "data/prompts/intervention/session_task_planner_progressive_d.txt",
+    "judge": "data/prompts/intervention/dialog_judge_progressive_d.txt",
+    "termination": "data/prompts/intervention/dialog_judge_termination_rules_progressive_d.txt",
+    "selector": "data/prompts/intervention/response_strategy_selector.txt",
+    "observable_tracker": "data/prompts/doctor_adapter/state_tracker_progressive_d_observable.txt",
+    "context_summary": "data/prompts/intervention/current_session_context_summary.txt",
+    "history_gate": "data/prompts/intervention/consult_history_gate.txt",
+    "history_summary": "data/prompts/intervention/consult_history_summary.txt",
+    "consultation_summary": "data/prompts/intervention/consultation_memory_summary.txt",
+    "generate_chat": "data/prompts/generate_chat.txt",
+    "base_desc": "data/prompts/base_desc.txt"
+  },
+  "output": {
+    "output_root": "humanlike_outputs/doctor_adapter"
+  },
+  "pinned_source_sha256": {
+    "modules/cbt_minimal_controller.py": "4926d1739509287e91c7d9370de93bef7abfb518d04c78dd2dd5eaa0805a2e24",
+    "modules/session_prompt_injection_manager.py": "53e8b374136c32b24802c0cd26408a25d1bb8ad7314edac36abebf6bce2d4f0b",
+    "modules/intervention_consult_record.py": "88d73d3614262727e54672da7ca09363764f15026328a64a4cd6b642ee193f1b",
+    "modules/model/llm_model.py": "f76594cf1a3f19002b75fdd6b50ddf716275e8e6cb731516f8e0e8e2e0d4facd",
+    "modules/model/endpoint_pool.py": "b212dfa3df5c633a646297a12b23e6208d48a6fe44b2da18471d1508b1c9b756",
+    "modules/storage/index.py": "6dcde179befa94f75c2a8316cacc96476009643ff3e3acbbb3c5d5c4f32190e0"
+  }
+}

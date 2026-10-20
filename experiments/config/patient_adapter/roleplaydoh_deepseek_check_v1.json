@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "policy_id": "roleplaydoh_deepseek_nothink_check_v1",
+  "purpose": "roleplaydoh.check",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "thinking": {"type": "disabled"},
+  "temperature": 0.5,
+  "max_tokens": 8192,
+  "retry": 3,
+  "timeout_seconds": 120,
+  "provenance": "Explicit patient-internal check backend revision after bounded probe; retain original full principles, native prompt/schema, two pipeline attempts, draft/refine routes and all accepted speech. Not an offline humanlikeness Judge."
+}

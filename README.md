@@ -29,6 +29,14 @@
 
 以下为 README 内维护的近期更新摘要：
 
+- 2026-10-20：提交独立医生／患者适配器及五方法 baseline 生成链路：补齐共同病例公开视图、原生会谈生命周期、模型路由、调用费用与状态恢复；纳入独立配置、提示词、来源移植映射和生成服务编排，并修正共享日志器的告警级别过滤。类人评价代码另行提交。
+- 2026-10-19：完善独立医生/患者 baseline 协议与实验恢复：Doctor v2 尊重患者停止意愿并严格校验结构化输出；恢复 RoleplayDoh 完整原则、固定 check 专用后端，补齐 PatientAct 行为/信任规则与敏感内容隔离。新增多端点轮询、独立进程并行与计时、JSON 传输纠正和真实回执审计；支持 R01、R02 及正式五重复批次按原生状态与已接受话语精确接续，托管服务仅回收自有资源。正式批次独立配置记录 15 个并行任务、3 个 Qwen 副本。
+- 2026-10-14：新增五种患者 baseline 独立适配：Patient-Ψ、RoleplayDoh、AnnaAgent-base、PatientAct 和 MindVoyager；按各自方法保留生成步骤与会谈生命周期，固定来源/移植版本校验及独立配置，并以共同病例公开视图隔离患者私有状态、医生控制信息和评价真值。
+- 2026-10-14：新增多会谈 baseline 实验驱动器和运行入口，支持独立 baseline/repeat 进程、12 场会谈、医生与患者边界恢复，以及 scripted、live 和 patient-live-smoke 模式；增加共享病例映射、患者会谈状态持久化和可复现运行清单。
+- 2026-10-14：扩展 Doctor Adapter 并新增患者/医生共用的逐请求费用账本，记录调用用途、路由、模型、usage 与估算费用；显式重试和解析失败仍保留已发生费用，缺失 usage 标记为未知，并按事件 ID 汇总避免重复计费。新增路由、边界、多会谈、恢复、评价输入及费用账本测试。
+- 2026-10-13：新增独立 Progressive D 医生适配器 `modules/doctor_adapter/`，复用既有控制器流程运行 0929 可观察状态协议；医生仅接收许可公开的接诊信息、真实会谈和可观察患者表达，通过患者插件交互，不读取患者私有状态、主诉图或评价真值。支持多会谈阶段推进、历史检索、状态追踪、断点恢复、完整 trace 与 API 调用账本；独立配置和运行入口不改现有仿真入口及运行模块。
+- 2026-10-13：为 Doctor Adapter 增加 scripted 演示模式、Progressive D 配置与状态追踪提示，并补充边界、调用流程及多会谈恢复测试；文档说明 demo 不调用模型，不能作为正式患者模拟或临床验证结果。
+
 - 2026-10-20：按用途整理运行脚本：实验编排、共享模块、量表、恢复与回访脚本归入对应子目录，离线类人验证入口按方法分类；同步导入、shell 调用、配置及旧 checkpoint worker 路径兼容，清理已被 experiment_eval 替代的 kbd_repeat，并补充指定量表和来源文档的 Git 跟踪。
 
 - 2026-10-07：新增 PatientSim 风格的纵向病例事实一致性评估：以患者陈述为原子样本，对照冻结病例事实及既往陈述，区分有依据、合理延伸、无依据和矛盾，并汇总跨会话、跨场景指标；配套 0929 林若宁八组 × 五次重复批处理、来源审计覆盖及事实目录。
@@ -66,7 +74,7 @@
 - 2026-09-15：将动态抑郁主诉图升级为 v3 证据账本与版本化 claim 链：仅实际被聊天循环接受的非空原话才会先原子登记，再触发图推进；每条消息、会话、事件和生成快照以稳定 ID 关联，拒绝/重复生成不再污染状态。患者报告被归为带来源证据的类型化 claim，以修订与 `supersedes` 解析当前有效事实；待提交事件支持幂等恢复，checkpoint 恢复会校验证据、会话引用、快照与图结构，拒绝不完整或不一致的 v3 边界。
 - 2026-09-15：新增患者生成/情绪/记忆的纯事实投影层：提示词只使用当前有效 claim、必要的初始化病例背景与当前关系表达，隔离显示标题、候选分支、审计字段、已被替代事实和未访问未来节点；Emotion Inferencer 不再由图推进或理解变化推断症状改善。默认运行链同时停用旧的数值 domain reducer，保留其显式兼容接口；补充 accepted-utterance、证据账本、generation view 与稀疏 checkpoint 续跑回归测试。
 - 2026-09-13：新增 Qwen3.5 部署前快测工具链：`benchmark_qwen35.sh` 在单张空闲 4090 上以同一 vLLM 版本顺序部署 Qwen3-8B 与 Qwen3.5-9B，测量固定短负载的并发 1/4 吞吐，并用项目实际 prompt/think 清理函数校验 JSON 输出与关闭思考；工具仅清理自己创建的进程。另提供已有 LLM 服务的三请求接入检查，以及三副本 embedding 的批量、向量空间一致性和检索冒烟检查；均不改写业务配置、模型服务或既有索引，完整下载、运行和恢复说明已补入 RUNBOOK。
-- 2026-09-11：新增两套不接入仿真、只读已结束 checkpoint 的本地 think-LLM 离线评估，并提供 Python/Bash 入口、并发重试、逐项原子缓存和身份一致性续跑校验。`psi_bench_eval` 从完整会谈 transcript 的每条患者原话分别标注 PSI-Bench 风格 P/T/C/F 与 Plutchik 八情绪/neutral，严格隔离未来信息并输出轮次、会谈及分组汇总；`static_profile_recovery` 以静态人设资产中的 Root Complaint Anchor、Core Belief 为 GT，在匿名化的“四选一（GT + 三干扰项）”任务中要求患者原话证据，支持全疗程和单会谈两种口径及跨 run 汇总。`PSI-Bench/` 与 `patient-psi/` 仅作为已核对的方法参考，不构成运行时依赖。
+- 2026-09-11：新增两套不接入仿真、只读已结束 checkpoint 的本地 think-LLM 离线评估，并提供 Python/Bash 入口、并发重试、逐项原子缓存和身份一致性续跑校验。`psi_bench_eval` 从完整会谈 transcript 的每条患者原话分别标注 PSI-Bench 风格 P/T/C/F 与 Plutchik 八情绪/neutral，严格隔离未来信息并输出轮次、会谈及分组汇总；`static_profile_recovery` 以静态人设资产中的 Root Complaint Anchor、Core Belief 为 GT，在匿名化的“四选一（GT + 三干扰项）”任务中要求患者原话证据，支持全疗程和单会谈两种口径及跨 run 汇总。`references/PSI-Bench/` 与 `references/patient-psi/` 仅作为已核对的方法参考，不构成运行时依赖。
 - 2026-09-10：统一官方 DeepSeek API 的运行时配置与计费口径：主仿真、量表/独立评分 worker、ExpertLLM 界面、模型工厂与诊断脚本均以工作区 `intervention.forced_llm` 为唯一权威，官方端点不再沿用归档快照、旧 CLI 参数或 `EXPERT_LLM_*` 环境变量中的模型设置；`enabled=false` 会拒绝创建官方客户端，第三方及本地端点保持原有配置。默认模型切换为 DeepSeek-V4.1-Flash（`deepseek-flash`），价格表新增其高低峰费率，并按 2026-09-10 生效的旧 Flash 名称重定向计费，既有调用仍保留旧费率。
 - 2026-09-10：根据 Progressive D forced prompt trace 收紧轮内控制：`terminate=true` 的代码门禁仅为动态终止检查已开启；Planner 的“准备收尾”保留为非强制节奏建议，并在第 50 轮后明显转向巩固、总结与安排下一步，第 55 轮起原则上建议收尾。未开启检查时 Judge Prompt 不再保留提前终止提示或 `true` 示例。Session Task Planner Prompt 同时明确只允许由患者最新回复触发 `none → partial/completed` 或 `partial → completed`，禁止重复输出同级状态和已完成目标。Progressive D 常规完成门迁入 `intervention.progressive_d.completion_threshold_ratio` 并设为 60%，由逐轮终止检查和会后 Session 推进共用；40 分钟时间门、3 场会谈 40% 兜底及整体架构不变。
 - 2026-09-10：`runshells/legacy/backfill_0908_session12_long_scales.py` 新增 `--max-condition-parallel`（默认 4），可在每个 condition 内既有量表任务并行之外并发补跑多个 condition；单项失败会汇总报错但不取消其他补跑，使用相同命令即可断点续跑。
@@ -430,17 +438,18 @@ data/config.json
 
 ## 2. 代码目录结构
 
-| 路径           | 说明                                                              |
-| -------------- | ----------------------------------------------------------------- |
-| `start.py`     | 仿真主入口（按 step 推进，写 checkpoint 与对话日志）              |
-| `compress.py`  | 将 checkpoint 压缩为回放数据（`movement.json`、`simulation.md`）  |
-| `replay.py`    | 回放 Web 服务入口（Flask）                                        |
-| `runshells/`   | 单次实验、批量实验、量表补跑与结果后处理脚本                      |
-| `experiments/` | 分组实验 overlay 配置（如 g1/g2/g3/g5/g6/g7/g9/g10/g11/g12）      |
-| `modules/`     | 核心逻辑模块（agent、intervention、memory、depression 等）        |
-| `data/`        | 配置与提示词（`data/config.json`、`data/prompts/...`）            |
-| `frontend/`    | 回放前端资源与静态资产、动态抑郁人设`depression_config.json`      |
-| `results/`     | 仿真输出目录（`checkpoints/`、`experiment_data/`、`compressed/`） |
+| 路径                                  | 说明                                                              |
+| ------------------------------------- | ----------------------------------------------------------------- |
+| `start.py`                            | 仿真主入口（按 step 推进，写 checkpoint 与对话日志）              |
+| `compress.py`                         | 将 checkpoint 压缩为回放数据（`movement.json`、`simulation.md`）  |
+| `replay.py`                           | 回放 Web 服务入口（Flask）                                        |
+| `runshells/`                          | 单次实验、批量实验、量表补跑与结果后处理脚本                      |
+| `experiments/`                        | 分组实验 overlay 配置（如 g1/g2/g3/g5/g6/g7/g9/g10/g11/g12）      |
+| `modules/`                            | 核心逻辑模块（agent、intervention、memory、depression 等）        |
+| `data/`                               | 配置与提示词（`data/config.json`、`data/prompts/...`）            |
+| `frontend/`                           | 回放前端资源与静态资产、动态抑郁人设`depression_config.json`      |
+| [`references/`](references/README.md) | 外部开源参考仓库，保留各自 Git 元数据、依赖和配置                 |
+| `results/`                            | 仿真输出目录（`checkpoints/`、`experiment_data/`、`compressed/`） |
 
 ## 3. 快速使用说明
 

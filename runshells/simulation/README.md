@@ -5,6 +5,11 @@
 | 位置 | 入口与用途 |
 | --- | --- |
 | `run_one_experiment.py`、`run_batch_experiment.py` | 单次/批量小镇实验及后处理 |
+| `run_patient_baseline_study.py`、`run_doctor_adapter.py` | 独立患者 baseline 与医生适配器 |
+| `run_baseline_first_round.py`、`monitor_baseline_first_round.py`、`resume_baseline_first_round.py` | R01 五方法实验、资源监控和精确恢复 |
+| `run_baseline_r02.py`、`run_baseline_r02_services.py` | R02 预览/生成与自有服务托管；继续遵守各入口原有执行边界 |
+| `recover_baseline_r02_services.py`、`resume_baseline_r02.py` | 仅恢复已有 R02；核对冻结 identity、保留已完成会谈，按真实 trace/回执恢复活动会谈；不启动评价 |
+| `baseline_recovery_transport.py` | R02恢复专用客户端：JSON流式接收/usage、空API JSON格式纠正、显式RoleplayDoh本地8192输出预算、截断拒绝及wire审计；原方法/schema/retry保持 |
 | `common/` | `cbt_experiment_config.py`、`kabuda_variant_runtime.py`、`artifact_digest.py` 共享模块 |
 | `scales/` | 量表评估及 worker，见下表 |
 | `recovery/` | `prepare_sparse_checkpoint_resume.py`、`detect_forced_llm_rollback.py`、`refresh_resume_model_routing.py` |
@@ -31,3 +36,5 @@ python runshells/simulation/recovery/prepare_sparse_checkpoint_resume.py --help
 ```
 
 跨目录导入使用完整包名，如 `runshells.simulation.common.cbt_experiment_config`。独立 CLI 在直接执行时添加仓库根目录，因此也支持从其他工作目录以绝对路径调用。两个当前批量 shell 入口留在上级目录，见 [运行脚本索引](../README.md)。
+
+RoleplayDoh check的有界后端验证用`probe_roleplay_check_backend.py`（默认preview，显式`--execute`最多6次／¥1，不是类人Judge）。`roleplay_check_backend.py`提供独立版本的DeepSeek no-think check、原schema验证与实际API计费。用户授权的R02接续显式传`recover_baseline_r02_services.py --check-backend-policy experiments/config/patient_adapter/roleplaydoh_deepseek_check_v1.json`；fresh单法通过`run_patient_baseline_study.py --roleplay-check-backend-policy`选择，同样不影响Doctor/draft/refine。实际激活prefix见run内`effective_check_backend_policy.json`，本轮混合后端只能作为pilot披露。

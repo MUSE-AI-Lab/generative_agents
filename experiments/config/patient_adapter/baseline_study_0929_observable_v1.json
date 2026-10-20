@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "case": "experiments/config/patient_adapter/common_case_lrn_0929_v1.json",
+  "doctor_config": "experiments/config/doctor_adapter/progressive_d_0929_observable.json",
+  "baselines": [
+    "patient_psi",
+    "roleplaydoh",
+    "anna_base",
+    "patientact",
+    "mindvoyager"
+  ],
+  "repeats": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "max_meetings": 12,
+  "start_at": "2026-06-14T09:30:00+08:00",
+  "output_root": "humanlike_outputs/doctor_adapter",
+  "variant_id": "native_lifecycle_hybrid_cost_v1",
+  "patient_routing_profile": "hybrid_cost_v1"
+}

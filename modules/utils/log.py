@@ -57,7 +57,7 @@ class IOLogger(object):
             self._safe_emit("green", "[DEBUG]{}: {}".format(self._prefix(), msg))
 
     def warning(self, msg):
-        if self._level >= logging.WARN:
+        if self._level <= logging.WARN:
             self._safe_emit("yellow", "[WARNING]{}: {}".format(self._prefix(), msg))
 
     def error(self, msg):
