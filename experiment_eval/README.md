@@ -295,6 +295,13 @@ plot_figure2(
 
 ## 新增图表必须遵守的代码规则
 
+首轮患者 baseline 的紧凑类人比较图位于 `charts/humanlike/baseline_comparison/`：
+`plot_baseline_comparison(rows, out_dir)` 读取已汇总的 PTC/Emotion JS distance、
+Static 两字段正确率、Longitudinal 矛盾/覆盖、State–Expression 条件分/覆盖，
+导出 `baseline_humanlike_comparison.png`。各 panel 保留独立量纲；历史 0929 使用淡色，
+缺失指标留空，无可画指标时不出空图。运行入口为
+`runshells/humanlike_validation/baseline/report_baseline_first_round.py`；不扩展 by_repeat 或总分图。
+
 1. 一图一目录：新图必须建立 `charts/<family>/<chart_id>/`，至少包含 `__init__.py` 和 `plot.py`。不要把实现追加到 `visualization/` 或 `compat/`。
 2. 单一职责：`plot.py` 只负责把已经整理好的 records/rows/DataFrame 画成一张图或一个定义明确的多 panel figure；不扫描 `results/`，不解析 checkpoint，不计算复杂模型。
 3. 数据与统计分离：文件发现、schema 校验放 loader/data 模块；CI、效应量、模型和网络估计放 statistics/model 模块。多个图共用时放稳定公共层，不复制。
@@ -361,6 +368,8 @@ from experiment_eval.charts.outcomes.change_ci import plot_change_ci_comparison
 ## 存档精简（非绘图入口）
 
 `prune_archive.py` 是与 `experiment_eval` 校验逻辑耦合的存档整理入口，不是画图入口。默认只做 dry-run；`backup` 不修改源目录，`prune --apply` 会替换源存档。默认分析型策略保留 reports、所有普通 simulation checkpoints、manifest、conversation/events、咨询与 prompt trace、staged scale 的答案/评分/metadata、每个 run 的 `visualizations/` 与 `merge_consultation_dialogues.json`，并保留每个纳入 run 的完整 `storage/` 和 dynamic LLM 审计 trace；省略 `_tmp`、`snapshot_storage`、内嵌 snapshot 的 `job.json` 和重复的大型量表 trace。可用 `--no-include-merged-consultation-dialogues` 或 `--no-include-dynamic-llm-traces` 关闭两类 trace；确需全部量表 trace 时显式传 `--include-raw-scale-traces`。旧参数 `--include-one-dynamic-llm-trace` 作为兼容别名保留，但现在同样表示保留每个纳入 run 的 dynamic trace。
+
+共享 loader 默认仅接收每个快照至少两次量表复评的完整报告。Python 调用可显式使用 `load_records(..., allow_single_repeat=True)` 读取 K=1 历史或测试报告；当前归档 CLI 仍采用默认严格校验，该兼容选项不用于重复测量可靠性分析。
 
 ```bash
 python -m experiment_eval.prune_archive --help

@@ -1,0 +1,88 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "ok",
+        "insufficient"
+      ]
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pattern_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "original_position": {
+            "type": "string"
+          },
+          "maintaining_behaviors": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "exception_criterion": {
+            "type": "string"
+          },
+          "non_exception_caution": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "session_id": {
+                  "type": "string"
+                },
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "session_id",
+                "message_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "pattern_id",
+          "description",
+          "original_position",
+          "maintaining_behaviors",
+          "impact",
+          "exception_criterion",
+          "non_exception_caution",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "outcome_blind_definition_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "rationale",
+    "patterns",
+    "outcome_blind_definition_note"
+  ],
+  "additionalProperties": false
+}

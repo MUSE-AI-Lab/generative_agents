@@ -6,7 +6,7 @@
 | --- | --- |
 | `run_one_experiment.py`、`run_batch_experiment.py` | 单次/批量小镇实验及后处理 |
 | `run_patient_baseline_study.py`、`run_doctor_adapter.py` | 独立患者 baseline 与医生适配器 |
-| `run_baseline_first_round.py`、`monitor_baseline_first_round.py`、`resume_baseline_first_round.py` | R01 五方法实验、资源监控和精确恢复 |
+| `*baseline_first_round*.py` | R01 五方法实验、资源监控和精确恢复 |
 | `run_baseline_r02.py`、`run_baseline_r02_services.py` | R02 预览/生成与自有服务托管；继续遵守各入口原有执行边界 |
 | `recover_baseline_r02_services.py`、`resume_baseline_r02.py` | 仅恢复已有 R02；核对冻结 identity、保留已完成会谈，按真实 trace/回执恢复活动会谈；不启动评价 |
 | `baseline_recovery_transport.py` | R02恢复专用客户端：JSON流式接收/usage、空API JSON格式纠正、显式RoleplayDoh本地8192输出预算、截断拒绝及wire审计；原方法/schema/retry保持 |

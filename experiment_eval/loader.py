@@ -281,7 +281,12 @@ def _explicit_pairing(payload: dict[str, Any]) -> tuple[bool, str]:
     return False, "No explicit metadata declaration of cross-timepoint pairing"
 
 
-def _require_protocol(payload: dict[str, Any], path: Path) -> tuple[int, int | None, bool, str]:
+def _require_protocol(
+    payload: dict[str, Any],
+    path: Path,
+    *,
+    allow_single_repeat: bool = False,
+) -> tuple[int, int | None, bool, str]:
     version = str(payload.get("aggregation_method_version") or "")
     if version != EXPECTED_AGGREGATION_METHOD_VERSION:
         raise ValueError(
@@ -292,14 +297,25 @@ def _require_protocol(payload: dict[str, Any], path: Path) -> tuple[int, int | N
     if not isinstance(protocol, dict):
         raise ValueError(f"{path}: missing evaluation_protocol object")
     expected = protocol.get("expected_repeats")
-    if not isinstance(expected, int) or expected < 2:
-        raise ValueError(f"{path}: evaluation_protocol.expected_repeats must be an integer >= 2")
-    intermediate_expected = protocol.get("intermediate_scale_repeats")
-    if intermediate_expected is not None and (
-        not isinstance(intermediate_expected, int) or intermediate_expected < 2
+    minimum_repeats = 1 if allow_single_repeat else 2
+    if (
+        not isinstance(expected, int)
+        or isinstance(expected, bool)
+        or expected < minimum_repeats
     ):
         raise ValueError(
-            f"{path}: evaluation_protocol.intermediate_scale_repeats must be an integer >= 2"
+            f"{path}: evaluation_protocol.expected_repeats must be an integer >= "
+            f"{minimum_repeats}"
+        )
+    intermediate_expected = protocol.get("intermediate_scale_repeats")
+    if intermediate_expected is not None and (
+        not isinstance(intermediate_expected, int)
+        or isinstance(intermediate_expected, bool)
+        or intermediate_expected < minimum_repeats
+    ):
+        raise ValueError(
+            f"{path}: evaluation_protocol.intermediate_scale_repeats must be an integer >= "
+            f"{minimum_repeats}"
         )
     if protocol.get("strict_complete_k") is not True:
         raise ValueError(f"{path}: evaluation_protocol.strict_complete_k must be true")
@@ -427,7 +443,12 @@ def _summarize_scale(
         "stddev": recomputed["sample_sd"],
         "ci95_lower": recomputed["ci95"]["lower"],
         "ci95_upper": recomputed["ci95"]["upper"],
-        "ci95_width": recomputed["ci95"]["upper"] - recomputed["ci95"]["lower"],
+        "ci95_width": (
+            recomputed["ci95"]["upper"] - recomputed["ci95"]["lower"]
+            if recomputed["ci95"]["upper"] is not None
+            and recomputed["ci95"]["lower"] is not None
+            else None
+        ),
         "ci95_method": "student_t",
         "median": recomputed["median"],
         "q1": recomputed["q1"],
@@ -460,6 +481,7 @@ def load_records(
     *,
     repeat_aliases: list[tuple[str, str]] | None = None,
     tolerance: float = DEFAULT_TOLERANCE,
+    allow_single_repeat: bool = False,
 ) -> tuple[list[ExperimentRecord], list[str], list[str]]:
     records: list[ExperimentRecord] = []
     discovered_labels: list[str] = []
@@ -468,7 +490,11 @@ def load_records(
 
     for path in paths:
         payload = read_json(path)
-        protocol_expected, intermediate_protocol_expected, paired, pairing_evidence = _require_protocol(payload, path)
+        protocol_expected, intermediate_protocol_expected, paired, pairing_evidence = _require_protocol(
+            payload,
+            path,
+            allow_single_repeat=allow_single_repeat,
+        )
         batch_name = str(payload.get("batch_name") or path.stem.removesuffix("_summary"))
         if batch_name in seen_batch_paths and seen_batch_paths[batch_name] != path:
             raise ValueError(

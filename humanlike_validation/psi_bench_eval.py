@@ -405,7 +405,19 @@ def make_prompt(kind, messages, index, history_limit):
             + json.dumps(data, ensure_ascii=False))
 
 
-def classify(call, kind, prompt):
+def classify(call, kind, prompt, retries=3):
+    attempts = []
+    current = prompt
+    for attempt in range(max(1, retries)):
+        result = _classify_once(call, kind, current)
+        attempts.append({"raw": result["raw"], "error": result["error"]})
+        if result["status"] == "ok":
+            return {**result, "attempts": attempts}
+        current = prompt + '\n上次输出不合规范。仅输出 {"label":合法类别}，不得新增或映射类别。合法值：' + ', '.join(LABELS[kind])
+    return {**result, "attempts": attempts}
+
+
+def _classify_once(call, kind, prompt):
     raw = None
     try:
         raw = call(prompt, kind)
@@ -551,14 +563,18 @@ def _run_evaluation(run_dir, call, output, ptc_history, emotion_history, metadat
         if saved and (saved['status'] == 'ok' or not retry_errors):
             result = saved
         else:
+            current = prompt
             for attempt in range(attempts):
-                result = classify(call, kind, prompt)
+                # This archive runner already owns a bounded retry loop. Avoid
+                # multiplying it by classify()'s standalone/baseline retries.
+                result = _classify_once(call, kind, current)
                 history.append(dict(result))
                 result = dict(result, attempts=history)
                 # Persist each independent classifier immediately, even if the other is interrupted.
                 atomic_json(path, result)
                 if result['status'] == 'ok':
                     break
+                current = prompt + '\n上次输出不合规范。仅输出 {"label":合法类别}；合法值：' + ', '.join(LABELS[kind])
                 if attempt + 1 < attempts:
                     time.sleep(min(60, retry_delay * 2 ** attempt))
         return row, kind, result

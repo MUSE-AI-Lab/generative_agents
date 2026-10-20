@@ -241,7 +241,11 @@ def operationalize(rows, output, call, workers=6):
             summary = row["stage_summary"]
             # Initial boilerplate is frequently copied verbatim into later stages.
             # A later "患者开始" clause is the stage-specific semantic focus.
-            if "患者开始" in summary:
+            if "psychological_focus" in row:
+                # Standardized native pre-state is already selected by its
+                # adapter. Do not strip its only sentence as V3 boilerplate.
+                focus = row["psychological_focus"]
+            elif "患者开始" in summary:
                 focus = summary[summary.rfind("患者开始"):]
             elif "。" in summary:
                 focus = summary.split("。", 1)[1].strip()

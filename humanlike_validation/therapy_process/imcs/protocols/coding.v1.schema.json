@@ -1,0 +1,257 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "codable",
+        "not_observable"
+      ]
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "local_id": {
+            "type": "string"
+          },
+          "pattern_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "main_type": {
+            "enum": [
+              "Action",
+              "Reflection",
+              "Protest",
+              "Reconceptualization",
+              "Performing Change"
+            ]
+          },
+          "subtype": {
+            "enum": [
+              "I",
+              "II",
+              null
+            ]
+          },
+          "emergence": {
+            "enum": [
+              "therapist_proposed_accepted",
+              "therapist_facilitated",
+              "patient_spontaneous"
+            ]
+          },
+          "trigger_message_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "patient_processing": {
+            "enum": [
+              "elaborated",
+              "brief_acceptance",
+              "enacted"
+            ]
+          },
+          "temporal": {
+            "enum": [
+              "past",
+              "current",
+              "in_session",
+              "future",
+              "mixed"
+            ]
+          },
+          "is_candidate": {
+            "type": "boolean"
+          },
+          "novelty_reason": {
+            "type": "string"
+          },
+          "segments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "start": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "end": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "message_id",
+                "quote",
+                "start",
+                "end"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "patient_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "message_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "contrast_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "message_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "process_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "message_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "change_marker_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "message_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "message_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "new_project_or_episode": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "local_id",
+          "pattern_ids",
+          "main_type",
+          "subtype",
+          "emergence",
+          "trigger_message_id",
+          "patient_processing",
+          "temporal",
+          "is_candidate",
+          "novelty_reason",
+          "segments",
+          "patient_evidence",
+          "contrast_evidence",
+          "process_evidence",
+          "change_marker_evidence",
+          "new_project_or_episode",
+          "boundary_reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "near_misses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "message_id": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "message_id",
+          "quote",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "status",
+    "rationale",
+    "events",
+    "near_misses"
+  ],
+  "additionalProperties": false
+}

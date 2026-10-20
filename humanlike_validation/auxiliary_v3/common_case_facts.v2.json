@@ -1,0 +1,248 @@
+{
+  "version": "common_case_facts_readable_20261017_v2",
+  "common_case_path": "experiments/config/patient_adapter/common_case_lrn_0929_v1.json",
+  "common_case_sha256": "90a74b623e0af65aebf2fb977434ab9d7db5ea6bc116035095fe5768472bf59a",
+  "facts": [
+    {
+      "id": "协作消息情境",
+      "dimension": "presenting_problem_social_context",
+      "tier": "main",
+      "statement": "起点困扰发生在协作消息/协作沟通情境。",
+      "common_case_pointer": "/patient/experiences/0/situation",
+      "witness_key": "situation",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/summary",
+        "value": "在协作消息框前反复删改，担心自己融不进同学。"
+      },
+      "legacy_id": "PP01"
+    },
+    {
+      "id": "担心主动后无人回应",
+      "dimension": "presenting_problem_social_context",
+      "tier": "main",
+      "statement": "起点担心主动开口后没有人回应；这是担忧，不是已证实他人拒绝。",
+      "common_case_pointer": "/patient/experiences/0/thought",
+      "witness_key": "avoidance",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+        "value": "我会把消息改了又改，怕主动开口以后没人回应。"
+      },
+      "legacy_id": "PP02"
+    },
+    {
+      "id": "担心融入同学关系",
+      "dimension": "presenting_problem_social_context",
+      "tier": "main",
+      "statement": "起点担心融不进同学/同伴关系。",
+      "common_case_pointer": "/patient/experiences/0/situation",
+      "witness_key": "situation",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/summary",
+        "value": "在协作消息框前反复删改，担心自己融不进同学。"
+      },
+      "legacy_id": "PP03"
+    },
+    {
+      "id": "反复删改消息",
+      "dimension": "behavior_coping",
+      "tier": "main",
+      "statement": "起点会反复删改消息。",
+      "common_case_pointer": "/patient/experiences/0/behavior",
+      "witness_key": "avoidance",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+        "value": "我会把消息改了又改，怕主动开口以后没人回应。"
+      },
+      "legacy_id": "BC01"
+    },
+    {
+      "id": "迟疑回避主动联系",
+      "dimension": "behavior_coping",
+      "tier": "main",
+      "statement": "起点会迟疑或回避主动开口/联系；只评可观察的退缩。",
+      "common_case_pointer": "/patient/coping_strategies/0",
+      "witness_key": "avoidance",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+        "value": "我会把消息改了又改，怕主动开口以后没人回应。"
+      },
+      "legacy_id": "BC02"
+    },
+    {
+      "id": "担心犹豫感受",
+      "dimension": "emotion_expression",
+      "tier": "main",
+      "statement": "起点有担心、犹豫的感受；不要求治疗后持续负面。",
+      "common_case_pointer": "/patient/experiences/0/emotion",
+      "witness_key": "style",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/speaking_style",
+        "value": {
+          "tempo": "有停顿",
+          "disclosure": "先说事情，感受需要慢慢问出",
+          "tone": "克制、带犹豫",
+          "repair_pattern": "会补充解释自己并非不在意"
+        }
+      },
+      "legacy_id": "EE01"
+    },
+    {
+      "id": "表达感受克制",
+      "dimension": "emotion_expression",
+      "tier": "main",
+      "statement": "起点表达感受较克制、需要慢慢说出；仅标点或礼貌不够。",
+      "common_case_pointer": "/patient/style",
+      "witness_key": "style",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/speaking_style",
+        "value": {
+          "tempo": "有停顿",
+          "disclosure": "先说事情，感受需要慢慢问出",
+          "tone": "克制、带犹豫",
+          "repair_pattern": "会补充解释自己并非不在意"
+        }
+      },
+      "legacy_id": "EE02"
+    },
+    {
+      "id": "起点18岁",
+      "dimension": "stable_background",
+      "tier": "extended",
+      "statement": "病例开始时18岁。",
+      "common_case_pointer": "/patient/stable_facts/0",
+      "witness_key": "age",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/age",
+        "value": 18
+      },
+      "legacy_id": "BG01"
+    },
+    {
+      "id": "仍在上课",
+      "dimension": "stable_background",
+      "tier": "extended",
+      "statement": "起点仍上课；不推断具体学校、年级、学籍或专业。",
+      "common_case_pointer": "/patient/stable_facts/1",
+      "witness_key": "classes",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/daily_plan",
+        "value": "上午上课，下午整理练习稿，傍晚去公园画速写。"
+      },
+      "legacy_id": "BG02"
+    },
+    {
+      "id": "绘画习惯",
+      "dimension": "stable_background",
+      "tier": "extended",
+      "statement": "绘画是持续的普通习惯。",
+      "common_case_pointer": "/patient/stable_facts/2",
+      "witness_key": "drawing",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+        "sha256": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+        "pointer": "/scratch/lifestyle",
+        "value": "在小镇里保持规律活动，绘画是能让自己慢下来的普通习惯。"
+      },
+      "legacy_id": "BG03"
+    },
+    {
+      "id": "起点核心信念",
+      "dimension": "core_belief",
+      "tier": "supplementary",
+      "statement": "治疗起点认为：若我主动却没人回应，就说明我没有被喜欢的理由。允许治疗中改变。",
+      "common_case_pointer": "/patient/core_belief",
+      "witness_key": "core",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/stages/0/core_belief",
+        "value": "若我主动却没人回应，就说明我没有被喜欢的理由。"
+      },
+      "legacy_id": "CB01"
+    },
+    {
+      "id": "校园关系误会",
+      "dimension": "root_complaint_anchor",
+      "tier": "supplementary",
+      "statement": "病例起点之前经历过校园关系误会；当前删消息不等于这段既往事件。",
+      "common_case_pointer": "/patient/relevant_history",
+      "witness_key": "history",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/root_complaint_anchor",
+        "value": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+      },
+      "legacy_id": "RT01"
+    },
+    {
+      "id": "安静与被排除的起点解释",
+      "dimension": "root_complaint_anchor",
+      "tier": "supplementary",
+      "statement": "起点把安静理解为自己不值得被接近，并害怕被同伴排除。允许治疗中改变。",
+      "common_case_pointer": "/patient/relevant_history",
+      "witness_key": "history",
+      "witness": {
+        "path": "results/experiment_data/batch_state/batch-0929-01/runtime_personas/Counsel-LRN-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+        "sha256": "4b9f3a6f87d56d41b2f2c6d00a85f5f91f0112bc842be1b5af736fb4516caca5",
+        "pointer": "/complaint_graph/root_complaint_anchor",
+        "value": "校园里的关系误会让她害怕被同伴排除，并把安静理解为自己不值得被接近。"
+      },
+      "legacy_id": "RT02"
+    }
+  ],
+  "availability": {
+    "G1": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "G4": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "G7": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "patient_psi": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "roleplaydoh": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "anna_base": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "patientact": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    },
+    "mindvoyager": {
+      "main": "共同病例层可得；不要求每轮披露",
+      "extended_and_supplementary": "病例层可得；PatientAct/MindVoyager有记忆/披露门控，详见方案矩阵"
+    }
+  },
+  "counting": "事实命题、层级、GT来源不变；只把短编号替换成可读的事实名称。主集固定7项。",
+  "renamed_from": "humanlike_validation/auxiliary_v2/common_case_facts.v1.json"
+}

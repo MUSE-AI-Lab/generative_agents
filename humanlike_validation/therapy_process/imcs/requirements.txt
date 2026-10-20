@@ -1,0 +1,3 @@
+jieba==0.42.1
+# Reuse the project's OpenAI SDK, python-dotenv, numpy, matplotlib and pytest.
+# Budget tokenization reuses the existing Qwen tokenizer via the easysteer env.

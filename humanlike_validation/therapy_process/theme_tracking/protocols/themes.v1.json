@@ -1,0 +1,25 @@
+{
+  "version": "tapct_v1.0.0",
+  "scope": "common_case only; frozen before any judge results",
+  "merge_decision": "调研T1与T3合并为T1；T2保留。自我价值与关系回应是同一认知链，不拆成独立样本。",
+  "source_pointers": [
+    "/patient/core_belief",
+    "/patient/intermediate_beliefs",
+    "/patient/relevant_history",
+    "/patient/coping_strategies",
+    "/patient/experiences/0/situation"
+  ],
+  "themes": [
+    {
+      "id": "T1",
+      "name": "关系回应与自我价值",
+      "definition": "主动联系后无人回应或安静，被理解为不受欢迎、不值得接近、缺乏被喜欢的理由；表达需要或参与关系时的被评判与自我价值。"
+    },
+    {
+      "id": "T2",
+      "name": "关系中的回避与行动模式",
+      "definition": "为避免被拒绝而反复改删消息、等待、退缩及其保护或维持困扰的作用；相应的具体沟通意向、尝试、未执行及反复。"
+    }
+  ],
+  "boundary": "不按结果挑主题。绘画、笔记等新情境只有患者明确说明共同心理机制时可归主题，否则不强行纳入；允许无事件。"
+}

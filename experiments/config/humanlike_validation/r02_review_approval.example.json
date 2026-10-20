@@ -1,0 +1,7 @@
+{
+  "experiment_manifest_sha256": "填写已完成且经过审查的 R02 experiment_manifest.json 的 SHA256",
+  "doctor": "pending",
+  "baseline_fidelity": "pending",
+  "memory": "pending",
+  "review_notes": "Doctor终止/合法schema、五方法原生机制与实际memory注入审查通过后，分别改为pass；不可在生成前签署"
+}
