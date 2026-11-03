@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-26T04:47:05.918179+00:00",
+  "study_id": "zyh_1024_formal5_20261025",
+  "status": "complete_with_errors",
+  "runtime_report": "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/BASELINE_RUNTIME_REPORT.md",
+  "humanlikeness_report": "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+  "figures": 8,
+  "protocol_violations": 0,
+  "label_terminal_errors": 0,
+  "patienthub_terminal_errors": 13,
+  "patienthub_na": 119,
+  "new_generation_calls": 0,
+  "source_hash_checks": "passed"
+}

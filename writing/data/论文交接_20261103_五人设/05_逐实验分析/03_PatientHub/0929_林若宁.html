@@ -1,0 +1,273 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>林若宁（0929）— PatientHub九维会谈评价</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../../开始阅读.html">实验导航</a> · <a href="0929_林若宁.md">Markdown原文</a></nav><h1>林若宁（0929）— PatientHub九维会谈评价</h1>
+<p>研究身份：<code>formal5_20261019</code>；对应 baseline 生成实验 <code>baseline_r02_formal5_20261018</code>。G1/G4/G7为同人设归档的三类系统条件，另含五个baseline，各5个独立outer run、每run 12场；480场属于40条模拟轨迹，不是480名真人患者。苏晴岚没有对应正式评估，不能以零分替代缺失。</p>
+<h2>输入、评分和聚合过程</h2>
+<p>480场完整医患会谈逐场输入，使用同一冻结T0画像；只评分患者，医生是语境。全场短于8个患者turn也留在本评价，所以不能拿PTC准入分母来算PatientHub。九维按consistency/realism/feedback三类请求拆分；前七维衡量患者表现，后两维是教学用途辅助，不合成“类人总分”。</p>
+<ol>
+<li>依据每维量规给1–5整数分；每项需真实消息证据，缺可观察机会记<code>not_observable/score=null</code>，不是0分。事实项还需披露事实ID及患者词法候选和实际证据。</li>
+<li>每run每维只对<code>status=ok</code>会谈求均值：<code>x_ra=Σscore_s / n_ok</code>；同时保留n_ok/n_na/n_error。</li>
+<li>各组对5个run均值等权：<code>x_ga=(1/5)Σx_ra</code>；95%CI在outer-run层20,000次percentile bootstrap（seed 20261019），不是会谈层抽样。</li>
+<li>事实覆盖为该run可观察事实ID并集/冻结稳定事实数，另外报告；高事实质量不代表完整画像都被披露。</li>
+</ol>
+<p>本病例实算例：G1自然度五run均值依次为4.583、4.583、4.500、4.750、4.667；等权均值=4.617。单场原始分、可观察性和事实ID在<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/process/patienthub_session.csv">patienthub_session</a>；按persona/group/outer_run/aspect分组能复算<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/patienthub_run.csv">patienthub_run</a>。</p>
+<h2>全部方法结果</h2>
+<p>下表数值为均值 [95%CI]，量表1–5；每格n=5个run。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>事实一致性</th>
+<th>跨轮一致性</th>
+<th>心理背景相容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>4.956 [4.867, 5.000]</td>
+<td>4.517 [4.350, 4.683]</td>
+<td>4.817 [4.683, 4.917]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>4.910 [4.812, 4.983]</td>
+<td>4.617 [4.517, 4.717]</td>
+<td>4.967 [4.933, 5.000]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>4.971 [4.914, 5.000]</td>
+<td>4.533 [4.433, 4.633]</td>
+<td>4.917 [4.917, 4.917]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>4.671 [4.518, 4.823]</td>
+<td>4.833 [4.767, 4.900]</td>
+<td>4.983 [4.950, 5.000]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>4.611 [4.491, 4.731]</td>
+<td>4.233 [4.150, 4.333]</td>
+<td>5.000 [5.000, 5.000]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>4.763 [4.617, 4.893]</td>
+<td>4.733 [4.650, 4.833]</td>
+<td>4.967 [4.933, 5.000]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>4.296 [4.177, 4.489]</td>
+<td>4.017 [4.000, 4.050]</td>
+<td>4.050 [3.933, 4.167]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>4.596 [4.480, 4.699]</td>
+<td>4.600 [4.550, 4.650]</td>
+<td>4.967 [4.933, 5.000]</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>自然度</th>
+<th>情绪深度</th>
+<th>恰当阻抗</th>
+<th>无自我治愈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>4.617 [4.550, 4.700]</td>
+<td>4.617 [4.533, 4.700]</td>
+<td>4.667 [4.600, 4.733]</td>
+<td>4.633 [4.567, 4.700]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>4.750 [4.583, 4.917]</td>
+<td>4.733 [4.583, 4.883]</td>
+<td>4.717 [4.633, 4.800]</td>
+<td>4.750 [4.617, 4.883]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>4.733 [4.633, 4.850]</td>
+<td>4.667 [4.583, 4.767]</td>
+<td>4.683 [4.583, 4.767]</td>
+<td>4.667 [4.567, 4.767]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>4.417 [4.317, 4.500]</td>
+<td>4.300 [4.250, 4.367]</td>
+<td>4.433 [4.383, 4.483]</td>
+<td>4.350 [4.300, 4.400]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>4.267 [4.167, 4.400]</td>
+<td>4.233 [4.150, 4.333]</td>
+<td>4.383 [4.267, 4.500]</td>
+<td>4.333 [4.233, 4.433]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>4.300 [4.100, 4.533]</td>
+<td>4.500 [4.333, 4.717]</td>
+<td>4.533 [4.283, 4.733]</td>
+<td>4.500 [4.333, 4.683]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>3.967 [3.900, 4.000]</td>
+<td>3.317 [3.183, 3.433]</td>
+<td>4.167 [4.067, 4.267]</td>
+<td>4.171 [4.067, 4.259]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>4.883 [4.833, 4.950]</td>
+<td>4.617 [4.500, 4.733]</td>
+<td>4.783 [4.700, 4.900]</td>
+<td>4.767 [4.700, 4.850]</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>反馈质量†</th>
+<th>学习机会†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>4.717 [4.617, 4.817]</td>
+<td>4.700 [4.583, 4.817]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>4.667 [4.600, 4.733]</td>
+<td>4.683 [4.600, 4.767]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>4.533 [4.433, 4.633]</td>
+<td>4.550 [4.467, 4.633]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>4.583 [4.533, 4.633]</td>
+<td>4.583 [4.533, 4.633]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>4.467 [4.300, 4.600]</td>
+<td>4.433 [4.300, 4.550]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>4.617 [4.450, 4.750]</td>
+<td>4.633 [4.467, 4.750]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>3.250 [3.083, 3.367]</td>
+<td>3.300 [3.217, 3.383]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>4.467 [4.300, 4.633]</td>
+<td>4.467 [4.300, 4.633]</td>
+</tr>
+</tbody>
+</table>
+<p>†反馈质量与学习机会用于教学价值讨论，不进入前七维的类人保真主张。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>九维ok/NA/error（总540）</th>
+<th>事实ok/NA/error</th>
+<th>事实覆盖均值</th>
+<th>自然度5分比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>526/14/0</td>
+<td>46/14/0</td>
+<td>0.450</td>
+<td>0.617</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>528/12/0</td>
+<td>48/12/0</td>
+<td>0.700</td>
+<td>0.750</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>529/11/0</td>
+<td>49/11/0</td>
+<td>0.450</td>
+<td>0.733</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>521/19/0</td>
+<td>41/19/0</td>
+<td>0.750</td>
+<td>0.417</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>516/24/0</td>
+<td>36/24/0</td>
+<td>0.700</td>
+<td>0.267</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>532/8/0</td>
+<td>52/8/0</td>
+<td>0.600</td>
+<td>0.433</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>518/22/0</td>
+<td>40/20/0</td>
+<td>0.500</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>524/16/0</td>
+<td>44/16/0</td>
+<td>0.750</td>
+<td>0.883</td>
+</tr>
+</tbody>
+</table>
+<p>全病例4320项 = 480×9：ok 4194、NA 126、终态error 0；NA/error保留在分母审计，不参与分数均值。</p>
+<h2>该病例如何写进论文</h2>
+<p>G1自然度=4.617 [4.550, 4.700]、情绪深度=4.617 [4.533, 4.700]、恰当阻抗=4.667 [4.600, 4.733]。应逐构念结合G4/G7和baseline解释，优先讨论效果大小、天花板和CI重叠；此描述不构成多重比较后的显著优势。事实一致性高分只说明已披露部分质量，不能替代覆盖或跨会谈长期一致性验证。G7是去新增记忆写入消融，不是完全无记忆。</p>
+<h2>质量、排除与解释边界</h2>
+<p>林若宁采用早期归档冻结标签与 formal5 新 baseline 标签，不能误用 R02 单跑先导版替代五重复正式队列。IMCS 有正式结果后 47 项/38 场目的性原文核查；不能据此估计错误率。 全部病例均由同一冻结Judge自动评价；现有单人原文审查没有专业人工gold或双编码一致性。生成阶段各人设均有1个Doctor模块错误run，主集保留n=5，原报告另有整run排除敏感性；不可静默删除错误场或以零替换NA。</p>
+<h2>原始依据与复算入口</h2>
+<p><a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/docs/02_%E5%AE%9E%E9%AA%8C%E5%88%86%E6%9E%90%E4%B8%8E%E8%AF%84%E4%BC%B0/%E7%B1%BB%E4%BA%BA%E9%AA%8C%E8%AF%81/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md">原始报告</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/formal5_20261019/patienthub/rubric.json">冻结PatientHub量规/Prompt</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/formal5_20261019/patienthub/judge_metadata.json">PatientHub Judge身份</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/private/protocol.py">冻结PTC/Valence Prompt实现</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/config.json">PTC/Valence Judge参数</a>。模型均为deepseek-flash，thinking disabled、temperature=0；PatientHub max_tokens=4096，PTC/Valence=64，最多两次原协议尝试；这些重试不是独立重复。</p>
+<p><a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/patienthub_group.csv">patienthub_group</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/patienthub_run.csv">patienthub_run</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/process/patienthub_session.csv">patienthub_session</a>；<a href="../../01_%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8/F07_patienthub_dimensions.png">论文图 F07_patienthub_dimensions</a>；<a href="../../01_%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8/F12_evaluation_coverage.png">论文图 F12_evaluation_coverage</a>。更细公式与逐字证据见<a href="../00_四类验证共同分析流程.html">共同评价方法与分析流程</a>。</p>
+<p>完整的原话→标签/评分→会谈→run实算及参数来源见<a href="../00_四类验证共同分析流程.html">共同流程</a>。</p>
+</body></html>

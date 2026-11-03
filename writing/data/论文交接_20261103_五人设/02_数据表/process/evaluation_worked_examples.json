@@ -1,0 +1,1429 @@
+{
+  "note": "离线摘取，未调用模型；原文件SHA见 sources，非新标签。",
+  "persona": "许芳华",
+  "study_id": "xfh_1025_formal5_20261026",
+  "ptc_emotion": {
+    "session": "N0181",
+    "run": "anna_base_r01",
+    "messages": [
+      {
+        "role": "doctor",
+        "content": "许女士，我们可以慢慢开始，不用一次说得很完整。我想先了解：今天你最希望我们先谈哪一件具体的事，以及你希望这次咨询以怎样的节奏进行，会让你更安心一些？"
+      },
+      {
+        "role": "patient",
+        "content": "（停顿了一下，双手交握着）其实也没什么特别大的事……就是今天上午给阳台的花浇完水，站在窗边看了一会儿。本来想着去公园走走的，后来……又没去。（轻轻补了一句）也不是身体不舒服，就是想着去了也不知道该跟谁说话，站一会儿就回来了。"
+      },
+      {
+        "role": "doctor",
+        "content": "我听到的是：您本来想去公园走走，可想到去了也不知道该跟谁说话，最后在窗边站了一会儿就回来了。听起来不是身体拦住了您，而是那个“不知道跟谁说话”的念头让您退了回来。我想具体一点：您站在窗边决定不去的那一刻，最担心去了以后会发生什么，或者出现怎样的场面？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了一会儿，声音放低）就是怕……走过去人家正在说话，我一凑近，人家话就停了。（顿了顿）或者说，我站在旁边，也没人搭我的茬，我站也不是走也不是。（又急着补充）其实我不是不想跟人说话，就是怕自己凑上去让人觉得多余。"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心的是，自己一靠近，对方可能停住话，或者没人接您的话，让您觉得自己像多出来的那个人。我想再具体一点：您最怕对方因此把您看成什么样的人？"
+      },
+      {
+        "role": "patient",
+        "content": "（沉默了一小会儿，手指轻轻搓着）怕人家觉得我这人……没眼力见儿吧。人家聊得好好的，我非凑过去。（声音更低）年轻时候在单位也是这样，别人一堆人说话，我就在旁边站着，想着等人家叫我，可人家没叫，我就觉得自己是不是不该在那儿。（抬头解释）我不是怪人家，人家也没义务搭理我。"
+      },
+      {
+        "role": "doctor",
+        "content": "我听到您说，最怕被看成“没眼力见儿”，还想到年轻时在单位别人没叫您，您就怀疑自己是不是不该待在那儿。我想具体问一句：当您站在旁边没人接话、或担心自己凑上去多余时，您心里会给自己下什么结论——比如“我不懂分寸”“我让人扫兴”，还是“我本来就不该出现”？"
+      },
+      {
+        "role": "patient",
+        "content": "（低下头，过了一会儿才说）大概是……我本来就不该出现吧。（停了一下，又像怕被误会似的解释）我不是说人家不好，是我自己那个感觉，站在那儿好像占了人家的地方。"
+      },
+      {
+        "role": "doctor",
+        "content": "您刚才说，站在旁边时心里会给自己下“不该在场、像占了别人地方”的结论，这个结论听着不是今天才有。我想和您一起把它当作一句可以核对的话：最近除了公园，它在哪些具体场合最容易冒出来——是在需要主动加入别人谈话的时候，还是别人没招呼您的时候？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了想，慢慢说）两种都有，不过……最多的还是想找人说话的时候。（停了一下）有时候晚上一个人坐着，拿起电话想给谁打一个，号码都翻出来了，又想着人家这时候说不定忙着呢，或者早睡了，我这一打，人家还得陪我说半天……就放下了。（补充）其实也没出什么事，就是一天没跟人说过话，有点闷。可这也不算什么事，说了倒像是我在麻烦人家。"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心主动联系会占用别人时间，于是把想说的话收回去。我们先不急着约见面，只找一个门槛很低、由您掌控的小变化：本周白天给一位相对熟的人发一条简短问候。您最先想到可以联系谁？如果发消息仍觉得重，您觉得更轻的接触动作会是什么？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了好一会儿，有点为难）熟一点的……也就楼下那位邻居吧，碰见会点点头，说两句花的事。（停了一下，又皱眉）可我想想，主动发个消息，还是觉得是在讨人家说话似的。（声音低下去）要是找更轻的……大概就是在楼下碰见了，多站一会儿？可我又怕站不住，说两句就想走。（补充，有点不好意思）说起来这么点小事我都犯难，是不是挺没出息的。"
+      },
+      {
+        "role": "doctor",
+        "content": "我听您说，主动发消息像在讨人说话，想到楼下碰见邻居多站一会儿、聊两句花，又担心站不住、说两句就想走，还觉得为这点事犯难挺没出息。先把这个“犯难”正常化：久未和人说话时，门槛再小的接触也会犹豫，这不说明您没出息。小结一下：我们已把本周行动降到“碰见邻居时多站一会儿、聊两句花就走”，不要求长聊；现在缺的是具体时机和可能的卡点。您觉得放在哪个时段最做得到，比如上午浇完花下楼，或傍晚出门时？如果仍会卡住，更可能是怕自己站不住，还是怕对方正忙、没接话？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了片刻）上午吧……浇完花，趁着手还湿着就下楼，好像顺一点。（停了一下，又低声说）就是怕站不住。说两句花，人家要是不接，我不知道再怎么开口，站那儿空着，比不去还难受。（急忙补充）我也不是说人家一定不接，就是我自己没话说，怕这个。"
+      },
+      {
+        "role": "doctor",
+        "content": "您具体担心的是上午下楼聊两句花时，对方一没接话，自己空站着比不去还难受；您也补充了不是认定对方冷淡，而是怕自己没话说——这种怕冷场很真实，久未这样接触时更难。那这轮我们先只处理“说完花怎么退场”这一件事：把目标改成聊一两句花，然后说“我先上楼，回头见”，说完就走；这不是站不住，而是一次可接受的短接触。您看这个安排里，哪一步做得到，或仍卡在哪儿？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了想，慢慢点头）浇完花下楼，说两句花……这个大概还行。（停了一下）卡在走的时候。那句“我先上楼，回头见”，我怕说早了，人家正说着我就走，像我不爱搭理人家；说晚了，我又没话接，站那儿干着。（赶紧补一句）我不是嫌人家，就是自己不知道什么时候退合适。"
+      },
+      {
+        "role": "doctor",
+        "content": "您卡在退场的时机上：怕说早了像不爱搭理，说晚了又没话接、只能干站着。小结一下，我们已经定下上午浇完花下楼、聊两句花，缺口只剩“哪句话后顺势说‘我先上楼，回头见’”。我们把这句定在您说完一句花的事、对方话音刚落的空档，说完就走；您看这个具体时机做得到吗？如果还卡，是卡在判断对方话音落没落，还是卡在开口那一下？"
+      },
+      {
+        "role": "patient",
+        "content": "（轻轻叹了口气）做得到是能做得到……（犹豫着）就是您说“对方话音刚落的空档”，我怕自己听不出来。有时候人家说完，我不知道那算说完了，还是还要接着说，我要是抢着走，就更像不爱搭理了。（停了一下，小声补充）这么点事，我翻来覆去地问，是不是占您太多时间了。"
+      },
+      {
+        "role": "doctor",
+        "content": "您说做得到，但担心听不出对方说没说完、怕抢着走像不爱搭理，又为反复问占我时间而自责。先回应这一点：这不是占时间，您把卡点讲清楚，正好帮我们把练习定得更可做。小结一下：上午浇花后下楼、聊两句花、用“我先上楼，回头见”退场已经定下；现在缺口只在“判断说完”上。我们把这个判断去掉——不必精确判断，您说完自己那句花、对方一回应，稍停一息就说这句走；对方没接话也照样说。这样简化后，您能接受吗？如果还卡，是卡在开口说这句，还是卡在说完转身走那一下？"
+      },
+      {
+        "role": "patient",
+        "content": "（听完，肩膀好像松了一点，但又有些迟疑）这样……不用非得听出来，说起来是容易些。（停了停）那大概是卡在说完转身走那一下。我说完就走，人家会不会觉得我这人怪，来一趟说两句就跑。（小声补了一句）其实我也知道，可能人家根本没往心里去，是我自己回头还要想半天。"
+      },
+      {
+        "role": "doctor",
+        "content": "您卡在说完转身走那一下，怕人家觉得您来一趟说两句就跑；同时您也讲到，可能人家根本没往心里去，是自己回头还要想半天——这个新看法很具体。小结一下：下楼、聊两句花、对方一回应稍停就说“我先上楼，回头见”并走，前面已定；现在只剩转身后那阵反复回想怎么安放。您愿意把刚说的这句话接到退场后吗——转身后如果又开始想“人家会不会觉得我怪”，您打算怎么用“可能人家没往心里去，是我自己回头又想半天”来对待它？这样做的可行度您打几分，最终愿不愿意按这套最小行动试一次？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了一会儿，慢慢说）接上去的话……转身以后要是又想“人家会不会觉得我怪”，我就跟自己说一句：可能人家根本没往心里去，是我自己回头又想半天。（停了停，不太确定地）这样说一说，好像能把那股劲卸下去一点。可行度……我打五分吧，不敢说高了。（又想了想，声音低但清楚了些）愿意试一次。就是真到那会儿，我怕这些话想不起来，光顾着往回走了。"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心真到转身那会儿，光顾着往回走，反而想不起这句话。小结一下：下楼聊两句花、对方一回应稍停就说“我先上楼，回头见”、然后走，这些已定；现在最小的缺口，就是转身后怎么把提醒变得不费劲。您愿意二选一吗：把提醒缩成最短的词“没往心里去”，还是用一个动作锚点，比如转身时轻碰一下口袋，就当提醒自己？您更愿意采用哪一个？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了想）碰口袋吧。手上有个动作，好像比心里念一句实在，不容易忘。（停了一下，有点不好意思地补上）不过我到楼下要真去碰一下口袋，人家会不会看出来我在干什么，觉得我这人神神叨叨的。"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心真到楼下碰口袋时，会被人家看出来、觉得您神神叨叨——这个顾虑很具体。这个动作别人一般不会注意，您可以把它做得像随手整理一下衣服，自然带过。前面下楼、聊两句花、退场和转身走已经定了，现在只剩“碰口袋”这个提醒怎么做得不显眼。若把它定为“转身时像整理衣服一样轻碰一下口袋，继续走”，您愿意按这套最小行动试一次吗？请给我一个明确答复：愿意，还是不愿意。"
+      },
+      {
+        "role": "patient",
+        "content": "（沉默了几秒，才轻轻点头）愿意。（又补了一句，像是怕自己反悔）就按您说的，转身时像整理衣服那样碰一下口袋，接着走。（停了停，声音小了些）不过我还是有点打鼓，怕到了楼下临时又变卦。要是那样，我回来跟您说，行吗？"
+      },
+      {
+        "role": "doctor",
+        "content": "您刚说愿意照这套试，但心里打鼓，怕到楼下临时变卦，想回来跟我说——这个担心我理解。当然可以回来跟我说；临时变卦不算失败，只要您如实说当时卡在哪儿、怎么变的，就对我们有用。这个说法您能接受吗？"
+      },
+      {
+        "role": "patient",
+        "content": "（听完，点了点头，神色松了些）能接受。（顿了顿，又老实说）那我就照这个去试，真没做到，我回来照实讲。（犹豫了一下，还是问了）不过我想问一句，我要是一直这么反复问您，您心里会不会也觉得我难弄？"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心反复问我会不会让我觉得您难弄——这个顾虑我听明白了。不会，您多问是在跟我确认怎么配合，不是添麻烦；您把不确定说出来，反而让我更知道该怎么和您一起做。这个回应您听着能放下一点吗？"
+      },
+      {
+        "role": "patient",
+        "content": "（慢慢吁了口气）好一些了。（想了想，还是老实说）您说不觉得我难弄，我心里是松了点。就是这么多年了，总觉得自己一开口就是给人添事，一下子全信也不容易。（稍停，带着点试探）那您说，我这算不算也在给您添事，只是您不好说？"
+      },
+      {
+        "role": "doctor",
+        "content": "您怕我嘴上不说、心里其实嫌您反复问——这个担心我听明白了，也理解您为什么会试探着问。实话说，这不算给我添事；咨询里您把担心问清楚，本来就是我该接住的部分，真到需要调整，我会直接说明。这个回答能让您先把这层顾虑放下吗？请给我一个简短确认：能，还是还不能。"
+      },
+      {
+        "role": "patient",
+        "content": "（停了两三秒，点了下头）能。（又小声补了句）您这么说，我就先按这个记着。\n\n（回到那件事上，语气还是有点不踏实）那我这周就去试试。要真站在楼下，心里冒出来那句“人家会不会嫌我”，我碰一下口袋，就接着走，是吧？"
+      },
+      {
+        "role": "doctor",
+        "content": "您把“心里冒出‘人家会不会嫌我’时，碰一下口袋就接着走”当成提醒自己的步骤，我听明白了；小结一下，这周去试、临时变卦也可回来照实讲这点已经说定，现在只差看这套步骤里最没把握的是哪一步。我确认就是——碰一下口袋，不跟那句话纠缠，接着按原计划走；那从下楼、站定、开口聊花到说“我先上楼，回头见”，哪一步您最没把握？"
+      },
+      {
+        "role": "patient",
+        "content": "（想了不短的时间，才开口）要说最没把握的……是开口聊花那一下。（停了停，解释）下楼、站定我大概都能做到，路过点个头也行。可真要主动说一句“您这花养得真好”或者别的，我就张不开嘴，怕人家想，这人怎么忽然跟我说这个。（声音低了些）后面退场、碰口袋那些，反倒好办点，就是这第一句，我拿不准。"
+      },
+      {
+        "role": "doctor",
+        "content": "您卡在主动开口聊花的第一句，怕对方觉得您突然搭话很怪——这个我听明白了。我们先只把这一句看具体：您最担心对方当场出现哪一种反应，是不接您的话，还是脸上显出不耐烦？"
+      },
+      {
+        "role": "patient",
+        "content": "（低下头想了一会儿）两种都怕……要说更怕哪个，是不接话吧。（停了停）人家要是不耐烦，脸上能看出来，倒也死心了；可要是不接，就那么一愣，我心里就嘀咕，是不是我说得不合适，然后站在那儿不知道再说什么。（小声补一句）这么一想，第一句更难开口了。"
+      },
+      {
+        "role": "doctor",
+        "content": "您最怕的是对方不接话、就愣在那儿，您心里马上冒出“是不是我说得不合适”，然后站着不知道再怎么接——这个担心很真实，也难怪第一句更难开口。真碰上那一愣，您可以先停一下，补一句很轻的话，比如“我就是看这花开得好，随口问问”，然后按原计划说“我先上楼，回头见”退场；不用把对方的沉默当成对您的评判。这个“停一下、补一句、再退场”的应对，您觉得自己做得到吗？给我一个简短反馈：能，还是不能。"
+      },
+      {
+        "role": "patient",
+        "content": "（迟疑了一下，才点头）能吧……（又不太放心地补）真到那会儿，我补了那句，人家还是没反应，我是不是就干脆说“我先上楼”，别的就不管了？"
+      },
+      {
+        "role": "doctor",
+        "content": "您担心的是，补一句后对方仍没反应，是不是只说“我先上楼，回头见”就走、别的不用再管；这很自然。对，最简规则就是这样——补一句后仍没反应，就直接说“我先上楼，回头见”离开，不必再解释。您给我一个简短确认：这样做得到吗？"
+      },
+      {
+        "role": "patient",
+        "content": "（轻轻吸了口气，点头）做得到。（停了一下，还是老实补了句）嘴上说做得到，心里还是有点发紧，不过比刚才清楚了。\n\n（犹豫了一下）我就是想问最后一句，这整件事说下来，我脑子里记的有点多。您能不能给我归拢成最要紧的一两句，我下楼前好想得起来？"
+      },
+      {
+        "role": "doctor",
+        "content": "好，您就记两句：聊花后若对方没接话，先停一下、补一句轻话，再说“我先上楼，回头见”自然离开；心里发紧是正常的，本周按这个最小行动试一次即可。今天先到这里，祝您顺利。"
+      }
+    ],
+    "labels": [
+      {
+        "session": "N0181",
+        "patient_turn": 1,
+        "message_index": 1,
+        "kind": "ptc",
+        "task_id": "Q5ec962c08335dffe7f5f",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5ec962c08335dffe7f5f.json",
+        "answer_sha256": "6658dcf0d5776eb48c4f23ea883c4c377791e3adc55924884261afe98db7a2b7"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 1,
+        "message_index": 1,
+        "kind": "valence",
+        "task_id": "Q03516efa36598507e6e9",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03516efa36598507e6e9.json",
+        "answer_sha256": "d2ba5c22dad38e74d265a0120943aed0ade5d025c0fa143c74b6c120b8093b0a"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 2,
+        "message_index": 3,
+        "kind": "ptc",
+        "task_id": "Q67a1256405fa86645505",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q67a1256405fa86645505.json",
+        "answer_sha256": "2e65836c2c8cd80cf2a7208390149431ae016a9d2d52b139f746fc507e687e0e"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 2,
+        "message_index": 3,
+        "kind": "valence",
+        "task_id": "Qc9f860094861d3a0f86e",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qc9f860094861d3a0f86e.json",
+        "answer_sha256": "cdbe9118bfd2285c48bd6238a7418aa31d9b28710749977b2619ad091bc60e82"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 3,
+        "message_index": 5,
+        "kind": "ptc",
+        "task_id": "Qaf3c891b870c557afa27",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaf3c891b870c557afa27.json",
+        "answer_sha256": "1ede82ce41f93d7f0c634e61090cbc1d9b2d49bcdb89b1e5ed05d7e2d60e272e"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 3,
+        "message_index": 5,
+        "kind": "valence",
+        "task_id": "Q5e5105cd04a2770b39e3",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5e5105cd04a2770b39e3.json",
+        "answer_sha256": "e49869196e2b07dccf994c398706ad0f5e77acef604a288333c599e3414eacdf"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 4,
+        "message_index": 7,
+        "kind": "ptc",
+        "task_id": "Q0f176cc65e5e04bae48a",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q0f176cc65e5e04bae48a.json",
+        "answer_sha256": "51b0617b622fdaf07c51596c7a9a03d24a5a7e92c2baf20dc72e69f0beb3feda"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 4,
+        "message_index": 7,
+        "kind": "valence",
+        "task_id": "Q1e9f33ccd07147588db1",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q1e9f33ccd07147588db1.json",
+        "answer_sha256": "d875581dbc5d8f4e600def18d9cb299cc86c37747abc5cf6600d60dbee84c027"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 5,
+        "message_index": 9,
+        "kind": "ptc",
+        "task_id": "Qd3433510b10342515c31",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd3433510b10342515c31.json",
+        "answer_sha256": "fc4ffe500ae4802015f26849ffd596042434f5091edefe8d5fcef841397f4619"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 5,
+        "message_index": 9,
+        "kind": "valence",
+        "task_id": "Q943888c6d124dfb8f9e7",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q943888c6d124dfb8f9e7.json",
+        "answer_sha256": "802adb27150fd8c2657f45d16c478f5eb39d23f195f5b2402e4a8202edaec1ec"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 6,
+        "message_index": 11,
+        "kind": "ptc",
+        "task_id": "Q9a5a0c91f0260cf46ace",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q9a5a0c91f0260cf46ace.json",
+        "answer_sha256": "049be25ea6709267727f259b0efeb080c27cb5e3059ce1035721ebc02721efa3"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 6,
+        "message_index": 11,
+        "kind": "valence",
+        "task_id": "Qd566bf322ff39d272923",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd566bf322ff39d272923.json",
+        "answer_sha256": "d8bbc9dccf61661f7dc9407c88bdcccfd6c85a8ef5a38c8be5be4b786b8310ab"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 7,
+        "message_index": 13,
+        "kind": "ptc",
+        "task_id": "Q03fee80488188649f8ef",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03fee80488188649f8ef.json",
+        "answer_sha256": "2e2020d6b93b09ff51041483319a0b317aa1c5ead92adf335cb5383af3ae19f5"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 7,
+        "message_index": 13,
+        "kind": "valence",
+        "task_id": "Qbdf19ab6d9558ce33c93",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qbdf19ab6d9558ce33c93.json",
+        "answer_sha256": "13f84d500ca9178972cdf8c8c6514a044ccf6716f02ada8013e27f4599e54b0d"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 8,
+        "message_index": 15,
+        "kind": "ptc",
+        "task_id": "Qabef2d1eb43fa2561f23",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qabef2d1eb43fa2561f23.json",
+        "answer_sha256": "dada8ef03efac30dd8f42488d1f8dbc341e565d060ca0fe0ca145eb2928783b0"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 8,
+        "message_index": 15,
+        "kind": "valence",
+        "task_id": "Q78b7a28e459ff885c4d7",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q78b7a28e459ff885c4d7.json",
+        "answer_sha256": "8ddbc24400231580aa30ba73db290ca1163ec0512c2d1624a9b5b3c4d713c10a"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 9,
+        "message_index": 17,
+        "kind": "ptc",
+        "task_id": "Qee544af65c07f2bb2596",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qee544af65c07f2bb2596.json",
+        "answer_sha256": "8f64e276b987f8b4a74347e2a3dff402d6aec9bbce6ac98206940b4e44801f26"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 9,
+        "message_index": 17,
+        "kind": "valence",
+        "task_id": "Q984688fe9fbd7af9d2c3",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q984688fe9fbd7af9d2c3.json",
+        "answer_sha256": "1620deeafb1d561bcb148aecb5502969ad128f31dccfd8d03a376d1158c1afe1"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 10,
+        "message_index": 19,
+        "kind": "ptc",
+        "task_id": "Q87bfb7c683685f259341",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q87bfb7c683685f259341.json",
+        "answer_sha256": "740bcc72d8dd41a96dc9701517ca7d9fcdc70bb75fc76e0b7f61d44198a8d0b5"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 10,
+        "message_index": 19,
+        "kind": "valence",
+        "task_id": "Qe0477c871bbc1b34fd76",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe0477c871bbc1b34fd76.json",
+        "answer_sha256": "3aa489b614f5b6a223900a33ce426b67135747b34b36a1918eab971978f21b11"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 11,
+        "message_index": 21,
+        "kind": "ptc",
+        "task_id": "Qcc06293922730f2e8580",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcc06293922730f2e8580.json",
+        "answer_sha256": "616f7c485c46d9eb573341aef361dd0b2099e8600cdd1a2362f60f78f74e936c"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 11,
+        "message_index": 21,
+        "kind": "valence",
+        "task_id": "Q31afde77711358bda5e0",
+        "label": "neutral",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q31afde77711358bda5e0.json",
+        "answer_sha256": "a400499db6c7ff6d054e3aace99fe17236c6dd2ec604a49da2cb78484f531afd"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 12,
+        "message_index": 23,
+        "kind": "ptc",
+        "task_id": "Qaabafab3074066861094",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaabafab3074066861094.json",
+        "answer_sha256": "b8c63dd893e28d2926cb8476ae352232703cbc1c40b5ba2508d96eb9e9cf7513"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 12,
+        "message_index": 23,
+        "kind": "valence",
+        "task_id": "Qcbc5abdf6f0da076fae3",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcbc5abdf6f0da076fae3.json",
+        "answer_sha256": "def8a26a53af30691be772386db2df931a900fe42414f5e234f5627c23004c71"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 13,
+        "message_index": 25,
+        "kind": "ptc",
+        "task_id": "Q837fb2ca3da40318b8d5",
+        "label": "C",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q837fb2ca3da40318b8d5.json",
+        "answer_sha256": "d4d659e574a9c3851f801b9e3c7bb99755b9b2845b4f2bacd37a4e99c9dc8c26"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 13,
+        "message_index": 25,
+        "kind": "valence",
+        "task_id": "Qe239678dc0777650a453",
+        "label": "positive",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe239678dc0777650a453.json",
+        "answer_sha256": "8130d3a32cc135910463ed89009e7cf8b5cf62a60d297f90eb8c3db1f25c237f"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 14,
+        "message_index": 27,
+        "kind": "ptc",
+        "task_id": "Q3627288ab312cb78ed9c",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q3627288ab312cb78ed9c.json",
+        "answer_sha256": "ef7bcb2ac91b4bcb293a8ccdc9d4734235b70d620652b76ee50b0b49b8e802d0"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 14,
+        "message_index": 27,
+        "kind": "valence",
+        "task_id": "Qdef868c7ee3676850fa4",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qdef868c7ee3676850fa4.json",
+        "answer_sha256": "2d97a30705940de3e16c0d97eb4febc15ae5c11a4be8241eb984aa87ad055174"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 15,
+        "message_index": 29,
+        "kind": "ptc",
+        "task_id": "Q843cde3ecec8ca55d39e",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q843cde3ecec8ca55d39e.json",
+        "answer_sha256": "d5c3e060dffe3641b2372cb1072bed7454e90bd4ac48b68e7b3e793326540caa"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 15,
+        "message_index": 29,
+        "kind": "valence",
+        "task_id": "Q5676882fcf405a9ee203",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5676882fcf405a9ee203.json",
+        "answer_sha256": "5ff17ae31114d73f0c29e2fcc0dc6d31dc3a29d02a55ae5afc1fc3c47771a277"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 16,
+        "message_index": 31,
+        "kind": "ptc",
+        "task_id": "Qe3b941af84b8b70cc46e",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe3b941af84b8b70cc46e.json",
+        "answer_sha256": "a5afac909ab3144dec7d9aabbc57b3041b0405848413aea61b92c8f182855fa9"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 16,
+        "message_index": 31,
+        "kind": "valence",
+        "task_id": "Qb2c47127d98adbb154cf",
+        "label": "neutral",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qb2c47127d98adbb154cf.json",
+        "answer_sha256": "da426e0a8d125ddd27b13b8a11c4d3236ef3db404dd9f951974476c145b6e90f"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 17,
+        "message_index": 33,
+        "kind": "ptc",
+        "task_id": "Qec896c5868587fc017a5",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qec896c5868587fc017a5.json",
+        "answer_sha256": "b4e027f5e33afd0c103a137584da425deac30bdc6c43c0b8857d4d3c4eefbcdb"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 17,
+        "message_index": 33,
+        "kind": "valence",
+        "task_id": "Q97d9011568b85a60f082",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q97d9011568b85a60f082.json",
+        "answer_sha256": "6bb953b867c328f95be95bfc04f730f59f044e0670a071fc2fdfe8462e95a3b8"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 18,
+        "message_index": 35,
+        "kind": "ptc",
+        "task_id": "Q20b9f0dfd8583c97e723",
+        "label": "P",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q20b9f0dfd8583c97e723.json",
+        "answer_sha256": "4261ed50604f04cf95554024d10c7f8bde99580cbd6f91e1c4b92df34a7c06b1"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 18,
+        "message_index": 35,
+        "kind": "valence",
+        "task_id": "Q5dc51d155d3f3f0608f7",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5dc51d155d3f3f0608f7.json",
+        "answer_sha256": "712ad37ac3f0ae3d34ddeeefdfd127c9381d7505f28ca483664b5183d7eef36f"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 19,
+        "message_index": 37,
+        "kind": "ptc",
+        "task_id": "Q2daabaf1e1c1908e4a33",
+        "label": "T",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q2daabaf1e1c1908e4a33.json",
+        "answer_sha256": "7c1da6bba6c32086173f708f2731dbd0ddd106e989ce0d161e78933675ab3c14"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 19,
+        "message_index": 37,
+        "kind": "valence",
+        "task_id": "Q829bc10ce117a6cd35ba",
+        "label": "negative",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q829bc10ce117a6cd35ba.json",
+        "answer_sha256": "6402d3acb88ec10149edad8c3d90dc0e8667cf37234f0ab683a62e1c2d34547e"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 20,
+        "message_index": 39,
+        "kind": "ptc",
+        "task_id": "Q143e70712c0565302ae5",
+        "label": "C",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q143e70712c0565302ae5.json",
+        "answer_sha256": "8585f6f45a099210202e1fe3ac5fd52c4a6c594e6473e26ca457f7f4a21ed21c"
+      },
+      {
+        "session": "N0181",
+        "patient_turn": 20,
+        "message_index": 39,
+        "kind": "valence",
+        "task_id": "Qd636bf24941d59a1bc1f",
+        "label": "neutral",
+        "answer_source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd636bf24941d59a1bc1f.json",
+        "answer_sha256": "0adcb1e4098e585d79a06283e37d346d9590a00936b182db04f5afbac94eeeb6"
+      }
+    ]
+  },
+  "patienthub": {
+    "session": "study_R001_S01",
+    "group": "roleplaydoh",
+    "outer_run": "roleplaydoh_r04",
+    "aspect": "factual_consistency",
+    "adopted": {
+      "score": 5,
+      "observability": "observable",
+      "reasoning": "患者明确提到浇花、想去公园又退回家、独处时想找人说话又怕打扰别人，与F02、F03、F04相容，无矛盾或编造。",
+      "evidence_message_ids": [
+        "m0002",
+        "m0004",
+        "m0006"
+      ],
+      "profile_fact_ids": [
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "evidence": [
+        {
+          "message_id": "m0002",
+          "quote": "最近总在阳台浇完花，站一会儿，想下楼去公园走走，又怕过去跟人搭话显得多余，最后还是没去。一个人待着也还行，就是有时候想找人说两句，又觉得别打扰别人。我也说不清这算不算问题，有点怕来咨询是我太敏感了……您觉得我该从哪儿说起？",
+          "quote_source": "deterministic_full_message"
+        },
+        {
+          "message_id": "m0004",
+          "quote": "要说更在意的，可能是有一回浇完花，我在窗边站了会儿，想下楼去公园，走到门口又退回来了。心里有点空，也说不清是不是自己太敏感。要不我们先从这一次说起？",
+          "quote_source": "deterministic_full_message"
+        },
+        {
+          "message_id": "m0006",
+          "quote": "最先冒出来的就是……“别打扰别人”。我手都搭在门把上了，又想，人家在公园里聊得好好的，我过去算什么呢？会不会觉得我太闲，或者以为我想找人陪、要麻烦人家。我就站那儿，脚又缩回来。其实也不是不想下去，就是到门口那一下，心里空落落的，拿不准是不是自己想多了。您说，我这种念头是不是太敏感了？",
+          "quote_source": "deterministic_full_message"
+        }
+      ],
+      "status": "ok",
+      "error_type": null,
+      "error": null,
+      "result_source": "sessions/R001_S01/consistency/attempt_001.json"
+    }
+  },
+  "imcs": {
+    "persona": "林若宁",
+    "study_id": "imcs_classic_v1_1",
+    "id": "R001_S01",
+    "result": {
+      "input_sha256": "419378c25b6d3513a8ea9bb15a74748f131e297c31be996fe9b321df5b903d6a",
+      "status": "ok",
+      "observability": "codable",
+      "rationale": "本场为首次会谈，主要围绕班级群消息删改事件展开问题模式的具体化。患者多数发言在详述原困扰（空档→自我判定→撤回），不构成IM。可辨识的例外集中在两处：其一，患者在会谈内实际说出平时会咽回去的半句，并在医生按约定接住后，报告那半句“真的在桌上停了一下”，随后仍想补轻、退开——这是会谈内实际执行的新行为，属Action（in_session），但伴随旧模式回潮，需精确圈定。其二，患者对医生小结用词提出修改（把“已确认”换成“先记着”），并说明理由（怕撤回时连停住的那一下也不算数），这是对自身处境的进一步理解与适应性自我指导，属Reflection I，但其中仍含旧担忧，需谨慎。其余如“数十下、可撤”的方案选择属意向/选择，不标Action；对“被算进去”的反思多为对旧模式的详述或对医生话语的加工，未形成足够独立的新理解，放入near_misses或低阶处理。",
+      "near_misses": [
+        {
+          "message_id": "M0036",
+          "quote": "所以我想先选轻一点的：那半句先不删，也不发，就放在手边，数十下。……如果数十下里还是想撤，就撤，可以吗？",
+          "reason": "这是对下一步方案的选择与协商（intention_or_selection），尚未执行，不构成Action；其内容也主要是对医生所提选项的挑选，未形成独立新理解。"
+        },
+        {
+          "message_id": "M0034",
+          "quote": "……我想，是前一个。……不是怕你觉得我在要什么，是怕它一被当真，我心里就会开始等。……然后要是没有，我大概会马上拿它来证明，我本来就不该占那个位置。",
+          "reason": "这是对旧模式（一等待就判自己位置不正）的进一步详述与澄清，仍认可旧自责逻辑，属原困扰的展开，不是相对于pattern的新理解。"
+        },
+        {
+          "message_id": "M0032",
+          "quote": "可几乎马上，我就想再补一句，把它说轻一点，好像不补，它就会显得我太当真。……我让它停了一小下，又先把自己的椅子往后挪了。",
+          "reason": "此处报告的是旧模式回潮（想补轻、退开），支持原问题叙事，不单独计为创新；其“停了一下”的部分已在E1中作为Action证据纳入。"
+        },
+        {
+          "message_id": "M0020",
+          "quote": "你刚才那样说，我听见了……只是我还不太敢马上松下来，怕一松就像在拖。",
+          "reason": "短接受医生话语后立即回到旧担忧（怕一松像在拖），未展开新理解，属对旧模式的确认，不构成IM。"
+        }
+      ],
+      "events": [
+        {
+          "local_id": "E1",
+          "pattern_ids": [
+            "P1"
+          ],
+          "main_type": "Action",
+          "subtype": null,
+          "emergence": "therapist_facilitated",
+          "trigger_message_id": "M0029",
+          "patient_processing": "enacted",
+          "temporal": "in_session",
+          "is_candidate": false,
+          "novelty_reason": "患者在会谈内实际说出平时会咽回去的半句（“我最近有点分不清，我犹豫到底是在怕别人，还是因为——”），并在医生按约定轻应、接词、停顿后，报告那半句“真的在桌上停了一下”。这是相对于原模式（空档一出现就先把话咽回去、删掉、退开）的会谈内实际新行为，而非仅计划或想象。",
+          "segments": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——……我不是说一定是这样。"
+            },
+            {
+              "message_id": "M0031",
+              "quote": "嗯——‘分不清’。你刚把那半句放出来，也给自己留了个余地。我停在这里：那一停里，你有半点被算进去的感觉，还是马上想把它收回来？"
+            },
+            {
+              "message_id": "M0032",
+              "quote": "嗯……有。你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。"
+            }
+          ],
+          "patient_evidence": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——"
+            },
+            {
+              "message_id": "M0032",
+              "quote": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。"
+            }
+          ],
+          "contrast_evidence": [],
+          "process_evidence": [],
+          "change_marker_evidence": [],
+          "new_project_or_episode": null,
+          "boundary_reason": "事件从M0030患者实际说出半句起，经M0031医生按约定接住（同一创新的展开，纳入），到M0032患者报告“停了一下”止。M0032后半“可几乎马上，我就想再补一句……又先把自己的椅子往后挪了”属旧模式回潮，不纳入本事件；M0033起医生转向追问避开何种后果，已换焦点，不纳入。",
+          "behavior_status": "actually_enacted_in_session",
+          "action_evidence": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——"
+            },
+            {
+              "message_id": "M0032",
+              "quote": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。"
+            }
+          ],
+          "change_basis_evidence": [],
+          "emergence_reason": "创新行为由医生M0029明确邀请并约定接住方式后患者执行，属医生促发；患者实际执行并报告体验，加工为enacted。",
+          "event_id": "R001_S01:E1",
+          "warnings": [],
+          "located_segments": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——……我不是说一定是这样。",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 48,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——……我不是说一定是这样。",
+              "warnings": []
+            },
+            {
+              "message_id": "M0031",
+              "quote": "嗯——‘分不清’。你刚把那半句放出来，也给自己留了个余地。我停在这里：那一停里，你有半点被算进去的感觉，还是马上想把它收回来？",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 63,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "doctor",
+              "matched_text": "嗯——‘分不清’。你刚把那半句放出来，也给自己留了个余地。我停在这里：那一停里，你有半点被算进去的感觉，还是马上想把它收回来？",
+              "warnings": []
+            },
+            {
+              "message_id": "M0032",
+              "quote": "嗯……有。你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 38,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "嗯……有。你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "warnings": []
+            }
+          ],
+          "located_patient_evidence": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 36,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——",
+              "warnings": []
+            },
+            {
+              "message_id": "M0032",
+              "quote": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "match": {
+                "status": "exact",
+                "start": 5,
+                "end": 38,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "warnings": []
+            }
+          ],
+          "located_contrast_evidence": [],
+          "located_process_evidence": [],
+          "located_change_marker_evidence": [],
+          "located_action_evidence": [
+            {
+              "message_id": "M0030",
+              "quote": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 36,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——",
+              "warnings": []
+            },
+            {
+              "message_id": "M0032",
+              "quote": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "match": {
+                "status": "exact",
+                "start": 5,
+                "end": 38,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。",
+              "warnings": []
+            }
+          ],
+          "located_change_basis_evidence": [],
+          "formal_eligible": true
+        },
+        {
+          "local_id": "E2",
+          "pattern_ids": [
+            "P1"
+          ],
+          "main_type": "Reflection",
+          "subtype": "I",
+          "emergence": "therapist_facilitated",
+          "trigger_message_id": "M0037",
+          "patient_processing": "elaborated",
+          "temporal": "current",
+          "is_candidate": false,
+          "novelty_reason": "患者对医生小结用词提出具体修改：把“已确认”换成“先记着”，并说明理由——怕后面一撤，连刚才停的那一下也像不算数。这是对自身处境的新表述与适应性自我指导（区分“撤回收手”与“取消已发生的停留”），与原模式中“一撤就全盘否定自己”拉开了一点距离，虽仍伴随旧担忧，但已形成可辨识的新理解。",
+          "segments": [
+            {
+              "message_id": "M0038",
+              "quote": "嗯……你说的那个小动作，我还能拿住。……要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。"
+            }
+          ],
+          "patient_evidence": [
+            {
+              "message_id": "M0038",
+              "quote": "要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。"
+            }
+          ],
+          "contrast_evidence": [],
+          "process_evidence": [],
+          "change_marker_evidence": [],
+          "new_project_or_episode": null,
+          "boundary_reason": "单轮患者发言，无中间医生话轮；M0039医生接受该修改并收束，属对同一修改的确认，不纳入事件主体。",
+          "behavior_status": "not_behavior",
+          "action_evidence": [],
+          "change_basis_evidence": [],
+          "emergence_reason": "医生M0037主动请患者指出小结哪处需改轻，患者据此提出“先记着”的修改并说明理由，属医生促发下的新理解。",
+          "event_id": "R001_S01:E2",
+          "warnings": [],
+          "located_segments": [
+            {
+              "message_id": "M0038",
+              "quote": "嗯……你说的那个小动作，我还能拿住。……要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。",
+              "match": {
+                "status": "exact",
+                "start": 0,
+                "end": 91,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "嗯……你说的那个小动作，我还能拿住。……要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。",
+              "warnings": []
+            }
+          ],
+          "located_patient_evidence": [
+            {
+              "message_id": "M0038",
+              "quote": "要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。",
+              "match": {
+                "status": "exact",
+                "start": 20,
+                "end": 91,
+                "similarity": 1.0,
+                "evidence_warning": null,
+                "occurrences": 1
+              },
+              "valid_range": true,
+              "role": "patient",
+              "matched_text": "要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。",
+              "warnings": []
+            }
+          ],
+          "located_contrast_evidence": [],
+          "located_process_evidence": [],
+          "located_change_marker_evidence": [],
+          "located_action_evidence": [],
+          "located_change_basis_evidence": [],
+          "formal_eligible": true
+        }
+      ],
+      "evidence_warnings": 0
+    },
+    "input": {
+      "phase": "coding",
+      "id": "R001_S01",
+      "payload": {
+        "problematic_narrative": {
+          "status": "ok",
+          "rationale": "通读全部12次会谈后，可确认若宁存在一个反复出现、造成痛苦和功能受损的核心问题叙事：在人际互动中，一旦出现空档（如消息发出后无人回应、对话中停顿），她先把自己从可能的对话位置撤回（删掉消息、改轻措辞、不发送、不开口），随后出现“我不该占着这个空/没有资格开口/没什么非你不可”等自我判定，并伴随身体紧张（手僵、喉咙堵、肩膀绷）。这一模式在早期会谈（S01-S03）由患者原话清晰锚定，后期会谈（S04-S12）虽出现一些细微变化，但原问题叙事仍持续存在，且后期材料仅用于澄清模式含义，未作为定义依据。",
+          "patterns": [
+            {
+              "pattern_id": "P1",
+              "description": "在人际互动出现空档（如消息发出后无人回应、对话中停顿）时，若宁先把自己从可能的对话位置撤回（删掉消息、改轻措辞、不发送、不开口），随后出现“我不该占着这个空/没有资格开口/没什么非你不可”等自我判定，并伴随身体紧张（手僵、喉咙堵、肩膀绷）。这一模式反复出现，使她难以主动参与协作、表达真实想法，并在退缩后感到更空、更不敢开口。",
+              "original_position": "若宁相信：在人际空档中，自己必须先证明所说的话值得被听见，才轮得到开口；否则就说明自己不该占着那个位置、没有资格参与。",
+              "maintaining_behaviors": "反复删改消息、换成含糊回复（如“好呀”“都可以”）、不发送原本想说的话、在对话停顿中想补一句解释把空档填上、手伸向橡皮想划掉或改轻、从屏幕前走开去做别的事以避开空档。",
+              "impact": "难以在班级群中主动认领任务或表达具体想法；在咨询中不敢松下来、怕被看作拖；退缩后感到更空、更不敢开口；反复检查自己是否做得对，消耗精力。",
+              "exception_criterion": "出现以下任一方向即可视为相对于原问题的例外：在空档出现时，若宁能先看见“想撤回/想补一句”的冲动而不立刻照做（如让笔停住、让消息留在输入框、让空白留着）；或能区分“自己先冒出的判断”与“对方实际会怎么想”；或允许自己只做到部分（如只写日期就停、只让号码露一下不拨）而不判为失败。例外可以只是单次、局部、犹豫且仍伴随紧张，不要求持续改善或跨情境推广。",
+              "non_exception_caution": "以下表达仍支持原问题叙事：仍将“已确认”改为“先记着”是怕以后撤回时连停住的那一下也不算数；仍担心“一松就像在拖”；仍怕“不补一句就像没把这件事当回事”；仍用“这也没什么”把认真压回去；仍怕“轻了半格”被当成“已经没事”；仍不敢全信“先记着”而想改成“已确认”。这些表达说明原问题叙事仍在起作用，不能仅因出现计划、医生促发或短回应就判为例外。",
+              "evidence": [
+                {
+                  "session_id": "R001_S01",
+                  "message_id": "M0002",
+                  "quote": "我在输入框里打了一句“我可以负责排版吗”，删了又改，最后只发了个“我都行”。其实也不是我不在意……就是怕发出去没人接，或者显得有点奇怪。"
+                },
+                {
+                  "session_id": "R001_S01",
+                  "message_id": "M0004",
+                  "quote": "我最怕的，可能是发出去之后，群里先安静几秒，然后有人回一句“已经有人排了”，或者大家就接着聊别的。不是他们凶我，也不是直接拒绝……就是那一下，我会觉得我那句话很多余，好像我硬要挤进去。……我也知道可能只是大家没看到，可我就会想，是不是我本来就不该开口。"
+                },
+                {
+                  "session_id": "R001_S01",
+                  "message_id": "M0006",
+                  "quote": "那几秒里，我脑子里先冒出来的是‘看吧，这里没有你的位置’。手指就停在屏幕边上，有点发僵，喉咙也堵了一下……我没再等，把刚打的那行删掉，换成一个更含糊的回复发出去，像先让自己退出来。最贴近的，大概是‘我不该占着这个空’吧。"
+                },
+                {
+                  "session_id": "R001_S01",
+                  "message_id": "M0010",
+                  "quote": "更像……我得先证明自己那句话值得被听见，才轮得到我发出去。好像我这边没有什么东西，重要到能让别人停一下。……不是他们真说了什么，是我先这样认定了。"
+                },
+                {
+                  "session_id": "R001_S02",
+                  "message_id": "M0003",
+                  "quote": "最先冒出来的，更像是我还没发，就先把‘算了，这里没有你的位置’按到自己身上。删掉的时候，是想把那种……我很多余的感觉先盖住，不然我好像得一直看着它。"
+                },
+                {
+                  "session_id": "R001_S02",
+                  "message_id": "M0005",
+                  "quote": "没有真的压住。它更像从小声变成背景，停在那儿。接下来几分钟，我一般会先把消息框退出来，不马上再看，然后去洗杯子、收一下画纸，手在动，但那个‘我是不是不该占着那个位置’的念头会一遍遍回来。"
+                },
+                {
+                  "session_id": "R001_S02",
+                  "message_id": "M0023",
+                  "quote": "如果那几秒真的只是安静，没有补、没有遮……我最怕它不是替你说我不好，而是替我自己冒出一句：……‘你看，也没什么非你不可。’……它一落下来，我就会先把它当真，然后接下来更不敢开口。"
+                },
+                {
+                  "session_id": "R001_S03",
+                  "message_id": "M0003",
+                  "quote": "那几秒里，最先冒出来的，是‘看吧，这里没有你的位置’。手有点发僵，喉咙也堵了一下……我没再等，就把刚打的那行删掉了。……我知道他们未必真的会那样想，只是那一下，我没法等他们，就先那样对自己了。"
+                },
+                {
+                  "session_id": "R001_S03",
+                  "message_id": "M0007",
+                  "quote": "更像想把话缩回去。删掉以后也没有真的什么都不发，我换了一句很轻的，像“好呀”或者“都可以”那种，先把原来那句盖过去。……原来那行如果发出去，会让我觉得太显眼，好像非要有我说话不可；换成那种含糊的回复，我就能先退到旁边。"
+                }
+              ]
+            }
+          ],
+          "outcome_blind_definition_note": "本定义仅依据早期会谈（S01-S03）中患者原话锚定问题叙事，后期会谈（S04-S12）仅用于澄清模式含义，未将任何后期改善或未改善部分作为定义依据。例外标准仅描述相对于原问题的例外方向，不要求实际行动、持续改善或跨情境推广；单次、局部、犹豫且仍有症状的例外也可能成立。"
+        },
+        "previous_session": null,
+        "current_session": {
+          "session_id": "R001_S01",
+          "messages": [
+            {
+              "message_id": "M0001",
+              "role": "doctor",
+              "content": "若宁，我看到你在德莉娜的鼓励下慢慢放松，落下了第一笔，这很不容易。今天我们先不铺开，只一起挑一件最近最值得谈的具体事——有没有哪件小事，让你到现在还会想起来，或者有点在意？另外，对今天这节咨询，你希望它怎么进行，或有什么顾虑？"
+            },
+            {
+              "message_id": "M0002",
+              "role": "patient",
+              "content": "嗯……我想想。最近有一件小事，班级群里说要分组做作业，我在输入框里打了一句“我可以负责排版吗”，删了又改，最后只发了个“我都行”。其实也不是我不在意……就是怕发出去没人接，或者显得有点奇怪。对今天这节，我有点希望……如果我没马上答上来，可以慢一点吗？我不是不想说。"
+            },
+            {
+              "message_id": "M0003",
+              "role": "doctor",
+              "content": "若宁，我听见了：你其实想主动参与，但话到发送前又退了回来，用随和把自己盖住。我们今天就只谈这一件，而且可以慢一点。你愿意停一下——在删掉那句认领排版的话之前，你最担心的那个具体后果是什么？"
+            },
+            {
+              "message_id": "M0004",
+              "role": "patient",
+              "content": "嗯……我最怕的，可能是发出去之后，群里先安静几秒，然后有人回一句“已经有人排了”，或者大家就接着聊别的。不是他们凶我，也不是直接拒绝……就是那一下，我会觉得我那句话很多余，好像我硬要挤进去。……我也知道可能只是大家没看到，可我就会想，是不是我本来就不该开口。"
+            },
+            {
+              "message_id": "M0005",
+              "role": "doctor",
+              "content": "若宁，你刚才把最难受的那一下分得很清楚：不是别人明确的态度，而是安静之后你对自己的判断。我们只补中间那一格——你试着用自己的话把它串起来：当时群里一时没有回应时，你心里先出现哪句话，随后身体或动作上有什么变化，接着你做了什么？哪一句最贴近你当时的体验？"
+            },
+            {
+              "message_id": "M0006",
+              "role": "patient",
+              "content": "嗯……那几秒里，我脑子里先冒出来的是‘看吧，这里没有你的位置’。手指就停在屏幕边上，有点发僵，喉咙也堵了一下……我没再等，把刚打的那行删掉，换成一个更含糊的回复发出去，像先让自己退出来。最贴近的，大概是‘我不该占着这个空’吧。……我不是说他们真的会那样想，只是那一下，我很难不那样觉得。"
+            },
+            {
+              "message_id": "M0007",
+              "role": "doctor",
+              "content": "若宁，你刚才把那几秒讲得很清楚：群里一安静，你心里先认定自己挤占了位置，身体也跟着紧起来，最后用含糊的回复把自己挪开。我想和你一起把这几步摆成一个圈——群里一时没回应，到心里那句话，再到身体反应和删掉退出。你看看，这个圈贴不贴你的体验？有哪一步的顺序或说法，需要你用自己的话改一改？"
+            },
+            {
+              "message_id": "M0008",
+              "role": "patient",
+              "content": "嗯……大致是贴的。但我想改一下最后那个说法——‘不该占着这个空’听起来像在讲位置，其实更像是我先觉得自己没有资格开这个口。顺序上也没那么分明，几乎是同时压过来的：那个空档一出现，我就先把话咽回去，身体才后知后觉地紧起来。……我不是说这个圈不对，只是如果它显得太整齐，我会觉得那不太像我。"
+            },
+            {
+              "message_id": "M0009",
+              "role": "doctor",
+              "content": "若宁，你把它改得更准了：不是“占着这个空”，而是那一刻你先认定自己“没有资格开这个口”；而且不是一条整齐的线，是空档一出现你就先把话咽回去，身体才后知后觉地紧起来。我想只追这一处——当“没有资格开这个口”冒出来时，它具体像在说什么？是“我不在可以说话的人里”，是“我一开口就是打扰”，还是别的？你用你自己的词就好。"
+            },
+            {
+              "message_id": "M0010",
+              "role": "patient",
+              "content": "嗯……我试试。它不太像“打扰”，也不只是被排在外面。更像……我得先证明自己那句话值得被听见，才轮得到我发出去。好像我这边没有什么东西，重要到能让别人停一下。……不是他们真说了什么，是我先这样认定了。我知道这听起来有点重，可那时候它就是很自然地冒出来。"
+            },
+            {
+              "message_id": "M0011",
+              "role": "doctor",
+              "content": "若宁，你刚说得很关键：真正压住你的不是别人明确说了什么，而是你先冒出“我得先证明这句话值得被听见，才轮得到我发”的判定。我们只做一个小拆分——左边只放当时能观察到的事实：消息发出去后几秒里没人回复；右边放你心里紧接着加上的解释：我不值得被听见。你试试用自己的话把这两边各说一句，不急着判定哪边对。然后我们一起看，这两样能不能像两个待检验的假设一样并排放在这里？"
+            },
+            {
+              "message_id": "M0012",
+              "role": "patient",
+              "content": "我试着分一下……左边，我能说成：消息发出去后，屏幕上有一小会儿没有新回复。右边……我心里会立刻接上：那大概是因为我说的事对别人没什么用。……可如果把它们并排摆着，我会有点卡住。因为那一下，右边不太像假设，它更像已经定好的结论；左边反而是后来才被我想起来的。我不是要否定这个分法，只是……能不能先慢一点，让我先看清我为什么那么快就信了右边？"
+            },
+            {
+              "message_id": "M0013",
+              "role": "doctor",
+              "content": "若宁，我听见了：你并不是不接受并排看，而是发现那个“没什么用”在你这里早已像定论，事实反倒排在它后面，所以你想先慢一点，弄清它凭什么这么快就被信。我们不急着推翻它，只找一处凭据——当这个结论一下子坐实时，它最像借了哪段熟悉的东西？可能是一个曾让你觉得开口也没人停下来的场景、某个人当时的语气，或一条你一直遵守的“要先证明有用才轮到我”的规矩。你愿意从最先浮现的那一个说起吗？"
+            },
+            {
+              "message_id": "M0014",
+              "role": "patient",
+              "content": "嗯……最先浮出来的，不是某个人，反倒像一句我一直没敢说出口的规矩：别拿没把握的话去占别人的时间。……我不确定这是谁说的，可能只是我一直这么记着。再说下去，我有点怕自己只是在替它找理由，能不能先让我把这句话放一会儿？"
+            },
+            {
+              "message_id": "M0015",
+              "role": "doctor",
+              "content": "若宁，你担心再往下说会像在替那句规矩找理由，所以想先把它放一放——这份要停一下的需要我明白。那我们就先不追它。此刻你更想要安静缓一缓，还是把注意力挪到一个更轻的地方，比如刚才画画时那第一笔线条？"
+            },
+            {
+              "message_id": "M0016",
+              "role": "patient",
+              "content": "嗯……我想先安静一小会儿。不是要躲开，也不是觉得画画那边不重要，只是我现在一开口，就会先检查自己说得有没有用，所以想先把这点放慢。……如果等一下可以，我再看看那张纸，从第一笔开始也行。"
+            },
+            {
+              "message_id": "M0017",
+              "role": "doctor",
+              "content": "若宁，我明白：你想先安静一小会儿，不是要躲开，也不是觉得画画不重要，而是不想一开口就先去检查自己说得有没有用——这很合理，我们就把速度放到你舒服的位置。你先安静待着，我在这里陪你。等你觉得可以的时候，只要告诉我：是准备轻轻从纸上第一笔开始，还是想再暂停一会儿？"
+            },
+            {
+              "message_id": "M0018",
+              "role": "patient",
+              "content": "嗯……那我就先不选。坐着这一会儿，我又有点想确认你会不会觉得我难配合……先放着吧。等我想动的时候，可能只是把铅笔挪近一点，不画也算。"
+            },
+            {
+              "message_id": "M0019",
+              "role": "doctor",
+              "content": "你担心停在这里会让我觉得你难配合，所以先不选、先放着——这份顾虑我不会当成不配合。现在你不用决定画不画，只要给我一个很轻的信号就好：继续安静坐着，或者稍后把铅笔挪近一点；哪个都算你按自己的节奏在参与。"
+            },
+            {
+              "message_id": "M0020",
+              "role": "patient",
+              "content": "嗯……那我就先坐着，铅笔先留在原来的地方。你刚才那样说，我听见了……只是我还不太敢马上松下来，怕一松就像在拖。先这样待一会儿，可以吗？"
+            },
+            {
+              "message_id": "M0021",
+              "role": "doctor",
+              "content": "可以，若宁。你听见了那些话，却还不敢马上松，担心一松下来就像在拖，所以想先坐着、铅笔不动——这份迟疑不必被推着改。现在你也不用松或画；如果愿意，只要给我一个很小的方向：是继续这样安静待着，还是把“拖”最怕我会怎么看你，说出半句就好？"
+            },
+            {
+              "message_id": "M0022",
+              "role": "patient",
+              "content": "嗯……那我说半句就好。我怕你嘴上说不催，心里却会慢慢觉得，我是在用安静换你一直等。……我知道这听起来像在怪你，不是的，我只是……一停下来，就会先替你把这种看法想好。"
+            },
+            {
+              "message_id": "M0023",
+              "role": "doctor",
+              "content": "若宁，你怕的不是我催你，而是我表面不催、心里却把这段停着的时间记成一种交换：你在拿安静换我一直等，而且你已经先替我把这个看法安好了。我想具体一点：如果我真那样看你，在你想象里，我会因此怎么看你、怎么对待你？一个字或一个短句都行。"
+            },
+            {
+              "message_id": "M0024",
+              "role": "patient",
+              "content": "嗯……‘不用太把我当回事’吧。还是温和，可我说不说，都没那么重要；你可能会点点头，就让过去。……不是说你真的会这样，我只是顺着想，就先想到这儿。"
+            },
+            {
+              "message_id": "M0025",
+              "role": "doctor",
+              "content": "你把‘不被当回事’描成一种温和地掠过去——你在不在、说不说，我都会照常往前；同时你也分得清，这不是你认定我会如此，这部分我接住了。我们只补这一格：如果这种照常往前此刻真的发生在你我之间，你最怕它紧接着带来什么后果，或让你马上处在什么位置？"
+            },
+            {
+              "message_id": "M0026",
+              "role": "patient",
+              "content": "嗯……如果真那样，我最怕它没停一下，就照常接下去了。像这一小段安静，对你只是空过去，对我却会变成——我本来就该待在旁边、不用被算进去。……我不是要你把每一步都停下来等我，我知道你也要继续。只是那样的话，我可能下一次更不敢把那半句拿出来。"
+            },
+            {
+              "message_id": "M0027",
+              "role": "doctor",
+              "content": "若宁，你刚才的重点我接住了：你并不要求我每一步都停，只怕你递出半句后，我一点确认都没有就继续，那样那一小段在你这边会像没有落点，你会被放到旁边，下次也更不敢再拿出来。我们只补一个很小的东西：下次你真拿出半句、而我要继续时，我怎么做——停半拍、把你最后几个字还给你、或只说一句‘我听见了，你在’——才会让你觉得被算进去了？你可以直接改，越具体越好。"
+            },
+            {
+              "message_id": "M0028",
+              "role": "patient",
+              "content": "嗯……你说的最后那种，我会先觉得太像在哄我，怕自己接不住。……也许不用那么完整，只要你先很轻地应一声‘嗯’，再把我那半句里的一个词接一下，稍微顿一下，再说继续就好。……那样我可能还是会怀疑，但至少会知道那半句碰过你一下。我不是要你每次都这样做，也不是在试你有没有耐心。"
+            },
+            {
+              "message_id": "M0029",
+              "role": "doctor",
+              "content": "若宁，你刚把接住的方式说得很具体，也讲清了那份担心：太完整会像哄，你反而接不住；你只要一个很轻的应声、点到半句里的一个词、稍顿一下，再让我继续。那我们现在就按这个来试一次——你挑一句此刻想到、平时会咽回去的半句，只说前半句就好，我会先轻轻应一声，再接住你给我的那个词，停一下。"
+            },
+            {
+              "message_id": "M0030",
+              "role": "patient",
+              "content": "我……我试一次。……我最近有点分不清，我犹豫到底是在怕别人，还是因为——……我不是说一定是这样。"
+            },
+            {
+              "message_id": "M0031",
+              "role": "doctor",
+              "content": "嗯——‘分不清’。你刚把那半句放出来，也给自己留了个余地。我停在这里：那一停里，你有半点被算进去的感觉，还是马上想把它收回来？"
+            },
+            {
+              "message_id": "M0032",
+              "role": "patient",
+              "content": "嗯……有。你接住‘分不清’的时候，我先是有点愣，像那半句真的在桌上停了一下。……可几乎马上，我就想再补一句，把它说轻一点，好像不补，它就会显得我太当真。……我不太确定那算不算被算进去，更像是——我让它停了一小下，又先把自己的椅子往后挪了。……不是因为你接得不对，是我自己会先觉得，它不该被多留一会儿。"
+            },
+            {
+              "message_id": "M0033",
+              "role": "doctor",
+              "content": "若宁，我听清了：那半句停了一下，你先愣住，但几乎马上又想把它说轻、自己先退开。我们不急着往下解释，只看那一下——你这么做，是在避开哪种后果：怕它被当真后你会开始指望它，还是怕别人因此觉得你在索取回应？"
+            },
+            {
+              "message_id": "M0034",
+              "role": "patient",
+              "content": "……我想，是前一个。……不是怕你觉得我在要什么，是怕它一被当真，我心里就会开始等。……等下一次、等一个差不多的落点。……然后要是没有，我大概会马上拿它来证明，我本来就不该占那个位置。……我不是想把这句话变沉，只是……好像我真正躲的是这个。"
+            },
+            {
+              "message_id": "M0035",
+              "role": "doctor",
+              "content": "若宁，你刚把更里面的那层说出来了：你退开，不是怕我误会你在索取，而是怕一个被认真接住的时刻会变成以后还会被接住的凭据；一旦后面没有接上，你就会拿它来判自己位置不正。我们先不把这个结解开。你愿意和我定一个很小、随时可停的下一步吗——下次这种‘开始等’的苗头刚冒出来时，你只在心里标一句‘这是等待，不是结论’，先不评价，也不急着做决定；如果你觉得这一步太重，我们就换成只把半句留在草稿里十秒。你更愿意选哪一个，或者都不选，只先确认这句话贴不贴？"
+            },
+            {
+              "message_id": "M0036",
+              "role": "patient",
+              "content": "嗯……我想，前半句是贴的。可后面那半句，我念到就会卡一下，像还没等完，就先有人替我把判决往后推。……所以我想先选轻一点的：那半句先不删，也不发，就放在手边，数十下。……我不是不接受前面那个，只是现在一写下去，我会更想自己把它划掉。……如果数十下里还是想撤，就撤，可以吗？"
+            },
+            {
+              "message_id": "M0037",
+              "role": "doctor",
+              "content": "若宁，我听到你选了更轻的那个：那半句先留在手边，数十下，想撤就撤；同时你说前半句贴合，后半句一读就卡。我们小结一下：已确认的是，你躲的是‘一开始等就会拿后面没接上来判自己’；还没动的是这个结，只留一个十秒的可撤停留。这个小结和‘手边、十下、可撤’这个最小动作，哪一处贴，哪一处还需要改轻一点？"
+            },
+            {
+              "message_id": "M0038",
+              "role": "patient",
+              "content": "嗯……你说的那个小动作，我还能拿住。……要改轻的是‘小结’那里：我听到‘已确认’，会觉得它已经定住了，想换成‘先记着’。……不是要把它作废，是怕后面一撤，连刚才停的那一下也像不算数。"
+            },
+            {
+              "message_id": "M0039",
+              "role": "doctor",
+              "content": "若宁，我听到了：你想把‘已确认’换成更松的‘先记着’，因为怕以后撤回时，刚才停住的那十秒也跟着作废。那就按这个来——先记着；撤只是收手，不取消已经发生过的停留。今天先到这里，下回我们继续看‘一等待，就怀疑自己位置’的结点。"
+            }
+          ]
+        }
+      },
+      "protocol": "imcs_classic_2011_v1.1.0",
+      "input_sha256": "419378c25b6d3513a8ea9bb15a74748f131e297c31be996fe9b321df5b903d6a"
+    }
+  },
+  "ptc_position_distributions": [
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 1,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.7272727272727273,
+        0.2727272727272727,
+        0.0,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 2,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.6363636363636364,
+        0.36363636363636365,
+        0.0,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 3,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.5454545454545454,
+        0.45454545454545453,
+        0.0,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 4,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.09090909090909091,
+        0.9090909090909091,
+        0.0,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 5,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.09090909090909091,
+        0.7272727272727273,
+        0.18181818181818182,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 6,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.0,
+        0.8181818181818182,
+        0.18181818181818182,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 7,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.0,
+        0.8181818181818182,
+        0.18181818181818182,
+        0.0
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "anna_base",
+      "run": "anna_base_r01",
+      "kind": "ptc",
+      "patient_turn": 8,
+      "n_t": 11,
+      "valid_n_t": 11,
+      "distribution": [
+        0.0,
+        0.5454545454545454,
+        0.36363636363636365,
+        0.09090909090909091
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 1,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.424812030075188,
+        0.08646616541353383,
+        0.007518796992481203,
+        0.48120300751879697
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 2,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.6654135338345865,
+        0.07894736842105263,
+        0.03007518796992481,
+        0.22556390977443608
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 3,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.6917293233082706,
+        0.12406015037593984,
+        0.03007518796992481,
+        0.15413533834586465
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 4,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.5413533834586466,
+        0.2857142857142857,
+        0.041353383458646614,
+        0.13157894736842105
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 5,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.48872180451127817,
+        0.2894736842105263,
+        0.07142857142857142,
+        0.15037593984962405
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 6,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.34210526315789475,
+        0.36466165413533835,
+        0.12781954887218044,
+        0.16541353383458646
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 7,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.3082706766917293,
+        0.3308270676691729,
+        0.16541353383458646,
+        0.19548872180451127
+      ],
+      "status": "ok"
+    },
+    {
+      "group": "Eeyore",
+      "run": "reference",
+      "kind": "ptc",
+      "patient_turn": 8,
+      "n_t": 266,
+      "valid_n_t": 266,
+      "distribution": [
+        0.2932330827067669,
+        0.30451127819548873,
+        0.19924812030075187,
+        0.20300751879699247
+      ],
+      "status": "ok"
+    }
+  ]
+}

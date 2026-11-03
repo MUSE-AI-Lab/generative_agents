@@ -1,0 +1,102 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>主张、证据与写作边界</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="02_主张证据与写作边界.md">Markdown原文</a></nav><h1>主张、证据与写作边界</h1>
+<p>建议正文按“设计覆盖 → 五个人设仿真 → 四个人设表达质量 → 情绪表达 → 探索性过程”的顺序组织。先展示起点和同run变化，再讨论人设之间异质性；不从某一图中挑出一项最有利排名作为总结。</p>
+<h2>可直接用于写作的证据链</h2>
+<table>
+<thead>
+<tr>
+<th>拟写主张</th>
+<th>应引用证据</th>
+<th>应同时说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已覆盖五个虚拟人设、八个条件，并进行了独立重复</td>
+<td>设计覆盖图、simulation运行索引、协议与完成凭证</td>
+<td>每格5run，恢复/量表复测不增加n；只有四人设有baseline评价</td>
+</tr>
+<tr>
+<td>同一条件下量表变化随人设/存档不同，两个长量表反应并非完全一致</td>
+<td>五人设T0/S12/Δ表、变化图及run级结果</td>
+<td>起始值不同；persona与日期/服务环境存在混杂；不用跨人设混合显著性</td>
+</tr>
+<tr>
+<td>量表重复存在生成波动，不能只看单次答题</td>
+<td>冻结快照SD图、snapshot表与K数</td>
+<td>K=10/5是测量重复；稳定不等于有效，不代表专家或真人一致性</td>
+</tr>
+<tr>
+<td>患者表达质量呈构念差异，无法用一个总分概括</td>
+<td>PatientHub分维度图与状态/coverage表</td>
+<td>事实高分可能只基于少量可观察披露，NA/error不置零</td>
+</tr>
+<tr>
+<td>部分方法接近PTC参考分布，同时在情绪深度/Valence上表现不同</td>
+<td>PTC/Valence距离图连同PatientHub图</td>
+<td>不用一个距离宣布“更类人”，不把九情绪旧版混入direct-Valence</td>
+</tr>
+<tr>
+<td>情绪语言的早后变化未必等于症状改善</td>
+<td>Valence组成/早后变化图与短场覆盖表</td>
+<td>negative减少可能主要转neutral；早后是单场内部位置</td>
+</tr>
+<tr>
+<td>创新语言覆盖与高阶/纵向改变是不同证据</td>
+<td>IMCS总体/阶段/高阶表</td>
+<td>G1并非每个人设最高；高阶事件稀疏，形式有效不等于专家确认</td>
+</tr>
+<tr>
+<td>各方法实现与预算不同，需要透明报告</td>
+<td>baseline运行/费用表、冻结配置</td>
+<td>API已知费用不含本地GPU；未知或无回执不得填0</td>
+</tr>
+</tbody>
+</table>
+<h2>可使用的概括段落</h2>
+<p>“在五个固定虚拟人设上，我们分别比较八种仿真条件，每个条件运行五次。结果同时报告起始量表分数、同一运行内的首尾变化及运行间不确定性。不同人设和量表的变化并不恒定，因此结果被解释为特定模拟设置下的行为与测量表现，而非真人临床疗效。四个人设还与五种患者模拟方法进行了多维评价；患者表达质量、互动风格、表达效价和创新语言过程分别报告，不合成总体类人排名。”</p>
+<p>具体数值从本包数据表引用，避免从旧报告手工拼接日期或样本数。最终图注必须含研究范围、量纲、独立n、汇总方法、区间类型和缺失处理。</p>
+<h2>必须保留的限制</h2>
+<ol>
+<li>五个人设是预设虚拟病例，不是随机抽样的真人患者。每个persona × condition只有5run；批次与人设高度重合，不能把差异完全归因于人设特征。</li>
+<li>不同组包含场景、医生流程与记忆写入等差异；部分批次还存在部署变化。不能把所有差异称为单一组件因果效应或等预算公平竞赛。</li>
+<li>仿真无显式run级seed；跨方法R01/seed不可直接配对。原run内T0与S12可配对，跨组不可据编号配对。</li>
+<li>自动Judge未由独立中文专业gold校准。结构验证、原文定位与人工工程抽查均不等于临床专家正确率。</li>
+<li>PatientHub的高分、NA与披露机会相关；PTC/Valence只覆盖达到≥8患者turn的子集。不同条件的准入率及后段样本变化必须一起报告。</li>
+<li>IMCS采用全疗程叙事、有限中文规则与分词适配；有未来Action、医生边界及高阶事件语义风险。不能宣称深层心理改善已获独立验证。</li>
+<li>赵明远11月3日自动报告已输出，但本次核查发现两份被引用的独立审阅文件尚不存在；IMCS固定18场语义审查记录为0/18。其数值可作为自动评分结果交接，不能写成已完成独立源文审阅。源自动报告仍有“1024历史run seed未知”等模板残留；本包按1101来源解释，原报告不改写。</li>
+<li>原历史失败、评分error、未知费用及恢复链保留。恢复完成不删除原失败，也不创造新独立run。数据缺失保持NA。</li>
+</ol>
+<h2>版本与历史取舍</h2>
+<p>主结果仅使用各人设正式五次baseline、相应PatientHub/PTC/direct-Valence与IMCS v1.1。旧R01/R02单run pilot、九情绪版、IMCS v1.0、Static/State/Common-Case等不并入当前主结果；可按回源索引查方法演化，避免复制整个旧交接包。</p>
+<p>林若宁正式批次名含r02，仍是五次重复正式批，不是旧单run R02预实验。许芳华IMCS优先读REVIEWED版；其元数据修订没有改原分。1101仿真当前完成状态取collection_manifest指定effective manifest，原attempt02的failed状态作为恢复前历史保留。</p>
+<h2>苏晴岚后续补充方式</h2>
+<p>当前设计覆盖表明确标为“baseline/类人验证待补”，不给0分、不用其他人设替代。未来新增批次应冻结苏晴岚T0公共病例、五方法各5个新outer run、真实seed和生成环境；沿用同构念/参考版本并记录协议差异。完成后生成新的analysis_id，追加苏晴岚分面与数据表，同时重新核对状态/NA/error/费用及源文审阅，不覆盖本包快照。这里是交接建议，本次没有启动实验或付费评分。</p>
+<h2>本包主动省略的图与材料</h2>
+<table>
+<thead>
+<tr>
+<th>原因类别</th>
+<th>省略内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>汇报价值低</td>
+<td>逐run/逐场图库、完整prompt trace、恢复检查点和重复大日志；run级表足以复核主图</td>
+</tr>
+<tr>
+<td>信息重复或无共同构念</td>
+<td>同一端点的多套箱线/柱图/forest、四项相加总分、雷达排行榜</td>
+</tr>
+<tr>
+<td>样本与设计不足</td>
+<td>临床疗效/因果优越显著性、跨组配对seed推断、高维网络与SHAP、真人等效性</td>
+</tr>
+<tr>
+<td>未测或缺字段</td>
+<td>延迟随访、音频/真实讲话时长、未测生活质量、baseline同协议量表、苏晴岚类人图、IMCS G4/G7</td>
+</tr>
+</tbody>
+</table>
+<p>本包精简的是交付副本，原始实验材料不删除、不重评分、不改hash。</p>
+</body></html>

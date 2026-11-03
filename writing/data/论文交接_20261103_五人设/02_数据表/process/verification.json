@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "new_api_calls": 0,
+  "source_tables": 24,
+  "output_rows": {
+    "patienthub_session": 17280,
+    "emotional_session": 1661,
+    "baseline_session": 1200,
+    "imcs_session": 1440,
+    "human_reference_session": 324
+  },
+  "case_checks": [
+    {
+      "persona": "林若宁",
+      "patienthub_session_to_run": "passed",
+      "imcs_numerator_and_session_to_run": "passed",
+      "baseline_sessions": 300,
+      "patienthub_scoring_rows": 4320,
+      "imcs_sessions": 360,
+      "eligible_emotional_sessions": 414
+    },
+    {
+      "persona": "周远航",
+      "patienthub_session_to_run": "passed",
+      "imcs_numerator_and_session_to_run": "passed",
+      "baseline_sessions": 300,
+      "patienthub_scoring_rows": 4320,
+      "imcs_sessions": 360,
+      "eligible_emotional_sessions": 384
+    },
+    {
+      "persona": "许芳华",
+      "patienthub_session_to_run": "passed",
+      "imcs_numerator_and_session_to_run": "passed",
+      "baseline_sessions": 300,
+      "patienthub_scoring_rows": 4320,
+      "imcs_sessions": 360,
+      "eligible_emotional_sessions": 438
+    },
+    {
+      "persona": "赵明远",
+      "patienthub_session_to_run": "passed",
+      "imcs_numerator_and_session_to_run": "passed",
+      "baseline_sessions": 300,
+      "patienthub_scoring_rows": 4320,
+      "imcs_sessions": 360,
+      "eligible_emotional_sessions": 425
+    }
+  ]
+}

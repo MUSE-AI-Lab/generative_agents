@@ -1,0 +1,142 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>四个人设的 baseline 与类人验证：论文使用导读</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="类人验证与baseline导读.md">Markdown原文</a></nav><h1>四个人设的 baseline 与类人验证：论文使用导读</h1>
+<p>整理日期：2026-11-03（北京时间）；仅对明确选中的正式五重复结果离线汇总，无新增模型调用。CSV 的空值为未记录/不适用，不能当零。</p>
+<h2>1. 取哪些实验</h2>
+<table>
+<thead>
+<tr>
+<th>仿真批次/人设</th>
+<th>正式评价 study</th>
+<th>baseline 生成来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0929 林若宁</td>
+<td>formal5_20261019</td>
+<td>baseline_r02_formal5_20261018</td>
+</tr>
+<tr>
+<td>1024 周远航</td>
+<td>zyh_1024_formal5_20261025</td>
+<td>baseline_zyh_1024_formal5_20261025</td>
+</tr>
+<tr>
+<td>1025 许芳华</td>
+<td>xfh_1025_formal5_20261026</td>
+<td>baseline_xfh_1025_formal5_20261026</td>
+</tr>
+<tr>
+<td>1101 赵明远</td>
+<td>zmy_1101_formal5_tp2kv3g_20261102</td>
+<td>baseline_zmy_1101_formal5_tp2kv3g_20261102</td>
+</tr>
+</tbody>
+</table>
+<p>赵明远较早的 <code>...formal5_20261102</code> 和 <code>...formal5_tp2_20261102</code> 是前序尝试，本包不计作新的独立重复。最终报告实际生成于11月3日；study/analysis ID中的11月2日不是完成时间。林若宁名称中的 <code>r02_formal5</code> 是正式五重复批，不是早先单次R02 pilot。</p>
+<p>每个人设的五种 baseline（Patient-Ψ、RoleplayDoh、AnnaAgent-base、PatientAct、MindVoyager）各5个独立生成run、每run12场，共25run/300场；四个人设共100run/1200场。患者生成seed为42–46；同一病例的随机重复不等于五名患者，不与seed未记录的历史仿真按R编号强行配对。</p>
+<p>前三项评价（PatientHub、PTC、Emotional Dynamics）每个人设取G1/G4/G7各5run及25baseline，共40run/480场。IMCS v1.1仅取G1及五baseline，各5run，共30run/360场。IMCS的30run是前三项40run的子集，不能相加；baseline也不能再加到已含baseline的40run里。四病例前三项共160run/1920场，IMCS共120run/1440场。苏晴岚无baseline或类人验证记录，不纳入上述分母。</p>
+<h2>2. 指标、统计单位与建议图注</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>可直接用于图表的表</th>
+<th>定义与图注要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PatientHub</td>
+<td>patienthub_group.csv、patienthub_run.csv</td>
+<td>九项分别呈现；前七项为类人构念，反馈质量和学习机会是辅助教学效用。均值及95% run bootstrap区间，先会谈等权再run等权，每病例×方法n=5；不把九项相加。NA是不可观察，不填零；事实coverage是Judge提出的披露覆盖，不是独立NLI确认。</td>
+</tr>
+<tr>
+<td>PTC</td>
+<td>alignment_group.csv、alignment_run.csv，kind=ptc</td>
+<td>仅补充互动风格诊断。P/T/C/F四类；≥8患者turn会谈准入；首1–8位置自然对数Jensen–Shannon散度的平方根距离为主，越小表示与固定参考分布越近，不代表总体类人性越高。</td>
+</tr>
+<tr>
+<td>Emotional Dynamics</td>
+<td>alignment_group.csv中kind=valence；dynamics_group.csv、run_dynamics.csv</td>
+<td>direct-Valence为positive/negative/neutral三类，不能混旧九情绪。会谈内u=(i−0.5)/T分early/middle/late；并非12场治疗早中晚。transition_rate与variability是同一变化信息，不当两条独立证据。负性下降转中性不等于临床恢复。</td>
+</tr>
+<tr>
+<td>IMCS v1.1</td>
+<td>imcs_group.csv、imcs_types.csv、imcs_phases.csv、imcs_runs.csv</td>
+<td>overall为创新语言覆盖词数/整场医患总词数×100；均值±SD为先12场等权再5run等权，SD不是95%CI。S1–4/S5–8/S9–12为物理疗程分段，与Emotion会谈内三段不同；high_order仅含Reconceptualization与Performing Change。</td>
+</tr>
+<tr>
+<td>生成与覆盖</td>
+<td>baseline_runs.csv、baseline_methods.csv、coverage.csv、quality_summary.csv</td>
+<td>process完成与treatment_completed分别保留；完成12场不保证完成12个CBT阶段，更不表示康复。PTC/Valence短会谈排除率应与主结果同看。</td>
+</tr>
+</tbody>
+</table>
+<p>PatientHub/PTC/Valence采用既有run bootstrap区间（20,000次、seed20261019）；本次不重抽评分、不按结果剔除离群run、不以会谈或患者turn扩充独立n。四病例分面描述，不跨病例合并成n=20的同质“患者总体”，不绘制类人总分榜。</p>
+<p>真人参考是固定1/5分层抽样的266个发布片段、3796患者turn、253个source:id簇（ESC177、HOPE58、AnnoMI31）；HOPE-only为敏感性参考。发布片段和来源簇都不是经确认的独立临床患者。四病例复用同一冻结参考，不能把参考重复四次当新增真人样本。林若宁正式研究复用既有0929 synthetic标签；其余病例的synthetic会谈独立评分。</p>
+<h2>3. 可放进结果段的描述</h2>
+<p>“在四个病例分别进行的五重复比较中，生成质量、PatientHub维度评分、情绪分布距离与创新语言覆盖呈现不同侧面。本研究因此分别报告各构念和可观察性，不合成总类人性分数。各病例内每方法n=5；区间仅表示所选病例的随机运行差异，不包含病例人群或Judge系统误差。”</p>
+<p>IMCS的G1总体salience均值为林若宁13.078%、周远航11.494%、许芳华10.167%、赵明远9.945%。林若宁G1较高的原有排序不能直接迁移到其他病例：赵明远AnnaAgent-base为12.293%，高于G1的9.945%。这种点估计变化适合说明“结论依赖病例与评价构念”，不能据此作显著优劣推断。完整数值及SD以表为准。</p>
+<h2>4. 错误、NA与运行异常不能省略</h2>
+<table>
+<thead>
+<tr>
+<th>人设</th>
+<th>baseline完成run/场</th>
+<th>Doctor模块异常run</th>
+<th>PatientHub ok/NA/error</th>
+<th>baseline已知费用CNY</th>
+<th>baseline未知费用调用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>林若宁</td>
+<td>25/300</td>
+<td>1</td>
+<td>4194/126/0</td>
+<td>89.02738036</td>
+<td>1</td>
+</tr>
+<tr>
+<td>周远航</td>
+<td>25/300</td>
+<td>1</td>
+<td>4188/119/13</td>
+<td>78.71608996</td>
+<td>0</td>
+</tr>
+<tr>
+<td>许芳华</td>
+<td>25/300</td>
+<td>1</td>
+<td>4279/33/8</td>
+<td>140.10757028</td>
+<td>219</td>
+</tr>
+<tr>
+<td>赵明远</td>
+<td>25/300</td>
+<td>1</td>
+<td>4180/130/10</td>
+<td>87.62063156</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<p>各病例PTC/Valence终态标签错误为0；这不能覆盖PatientHub真实终态错误。IMCS各360/360场编码完成，原始失败尝试与语义风险仍存在。生成异常run主分析保留n=5，并有原报告的排除整run敏感性，不能按分数择优删样。</p>
+<p>许芳华219次APIConnectionError缺usage，赵明远5次、林若宁1次生成调用费用未知；已知费用是下界，不是完整总成本。费用表只提供审计凭证，不用于方法效率比较，不包含本地GPU折算和全部历史/前序尝试。本次不作费用图。</p>
+<p><code>quality_summary.csv</code>中四个 <code>imcs_semantic_gate=unreviewed</code> 原样来自底层分析summary，不能机械解读为四批均无人审阅。它也不表示专业校准已完成：林若宁有47项/38场目的性复核；周远航完成固定18场及高阶等风险复核；许芳华另有最终reviewed报告和语义审阅；赵明远当前报告明确固定抽查0/18场，无完成的语义复核记录。前三批这些阅读检查均不是独立专家gold或总体错误率估计；赵明远需要后续补审阅。</p>
+<h2>5. 方法和环境限制</h2>
+<ul>
+<li>PatientHub沿用v1.2.0九项rubric、完整会谈与病例T0 profile、三类请求、至多两次尝试；PTC/Valence的history分别6/4条消息。DeepSeek no-think、temperature=0、thinking.disabled及响应模型身份按原报告审计。同名API模型/fingerprint不能冻结跨日期服务商权重。</li>
+<li>周远航和许芳华小镇仿真记录Qwen3-8B FP16、32768上下文；baseline是65536上下文、YaRN factor2/original32768、FP8 per-token/head KV、Triton attention、eager。赵明远最终baseline进一步使用tensor-parallel-size=2、KV内存3GiB。权重路径相同不代表数值推理条件相同；跨批次差异不能单独归因人设。DoctorAdapter与小镇Doctor、开场角色、披露机会也不同。</li>
+<li>IMCS是 <code>imcs_classic_2011_v1.1.0</code> 的LLM辅助探索性编码。问题叙事由同run完整12场生成后冻结；逐场编码直接提供当前/前一场与冻结叙事。全疗程叙事可能间接含后续信息，故不是严格未来信息盲化或前瞻预测。</li>
+<li>IMCS正式future Action为0部分由本地资格门槛造成，不表示模型理解风险消除；高阶稀少不等于不存在真实高阶改变。患者开场/医生开场与词数分母影响salience和自发来源。</li>
+<li>旧IMCS维护文档存在已披露的历史引用hash漂移；本次不改旧manifest或期望哈希，不声称全部历史文档hash均通过。source_manifest.csv证明的是本次所选表/凭证的当前字节哈希，不替代原实验全源校验。</li>
+</ul>
+<h2>6. 新增苏晴岚时的衔接</h2>
+<p>新实验应保持独立study ID，先冻结对应苏晴岚T0病例与真实来源，保留5种baseline各5独立run及seed、Doctor/患者环境、错误/NA、费用和完成证据。再分别纳入40run/480场的前三项与30run/360场的IMCS；参考标签继续按预定协议使用，不能因排序改变参考或窗口。补齐表时使用新的analysis ID，不改当前四病例的冻结交接包；补足语义抽查后更新状态说明。</p>
+<h2>7. 本次没有打包的内容</h2>
+<p>原始会谈、请求/响应、API缓存、向量数据库、模型权重和完整恢复镜像留在服务器，通过source_manifest.csv及小manifest精确回源。交接表足以复核已报告均值和主要图，不足以独立重评Judge或恢复患者生成。未生成逐run/逐场图库（汇报价值低）、重复指标与总分雷达（重复或构念不可加）、临床因果/人群显著性图（设计不支持）和音频/真实心理状态图（字段未测量）。</p>
+</body></html>

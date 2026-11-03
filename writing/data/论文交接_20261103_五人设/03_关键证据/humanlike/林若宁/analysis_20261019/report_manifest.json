@@ -1,0 +1,56 @@
+{
+  "at": "2026-10-19T06:39:11.374562+00:00",
+  "runtime_report": "/home/zyli/generative_agents-2/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/BASELINE_RUNTIME_REPORT.md",
+  "humanlikeness_report": "/home/zyli/generative_agents-2/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md",
+  "figures": 8,
+  "protocol_violations": 0,
+  "label_terminal_errors": 0,
+  "new_generation_calls": 0,
+  "source_hash_checks": "passed",
+  "groups": [
+    "G1",
+    "G4",
+    "G7",
+    "patient_psi",
+    "roleplaydoh",
+    "anna_base",
+    "patientact",
+    "mindvoyager"
+  ],
+  "independent_runs_per_synthetic_group": 5,
+  "patienthub_sessions": 480,
+  "new_judge_requests": 8882,
+  "verified_no_think_requests": 8882,
+  "known_new_judge_cost_cny": 18.810667840000036,
+  "unknown_cost_requests": 0,
+  "generation_manifest_sha256": "0ee9146aa9b7a3ecfa2a14733922db52628dabc8bbcc6d3e2f98a85b8fc5b6a3",
+  "analysis_code_sha256": {
+    "humanlike_validation/formal_baseline/__init__.py": "535e9cf1332752434b3e082a96e82694793365ea5645ccd4c5316c3a9a36887a",
+    "humanlike_validation/formal_baseline/prepare.py": "53676b64a7e2f130665682f301104fdf5a5035a47706323a8c2eadbc0cd9842e",
+    "humanlike_validation/formal_baseline/run.py": "407309c68c83dc7a2fce1056d6d24282c92b2b68025d821102fd809bc4e6dbdf",
+    "humanlike_validation/formal_baseline/analysis.py": "68ec3c18df7a9e797112032cd95ba7e2b2ee7a74786d9b915c617ddd505576f9",
+    "humanlike_validation/formal_baseline/report.py": "354b5d1b0f9f513199c8342623363bf190ad7a9cf8f1ddc82d007b284b18b63b"
+  },
+  "report_sha256": {
+    "BASELINE_RUNTIME_REPORT.md": "dcf109c15eddf1bc7e65b5cddf09c45edfdbe5b4953397781a88c06da1706fd1",
+    "HUMANLIKENESS_COMPARISON_REPORT.md": "ed3051c1738614c33562db5b4646d2b8a34bf182213a8ed55c63e0c0afa18694"
+  },
+  "figure_sha256": {
+    "runtime.png": "1439aadcde0578995f2ba89c3bec0cb9dfe4a56b910f2febc8d80ba1e9f058a6",
+    "patienthub_main.png": "0f140b13b72936ad6de624051113d2363687894f7abeecd280ad186a32128384",
+    "patienthub_observability.png": "3dc2af4d6a92f33f065f1634376b6682627102191fbad6ce395b23ae3fc74b59",
+    "ptc_valence_js.png": "23ffc7465a89cf08cae0654ad640cca346aa3fceac2cbcb3f1aef32c28c2f48a",
+    "valence_trajectory.png": "8dc077e653a81a4b22199deed4a3a7ef4667dbd98f00a70066c04afb4ab10e62",
+    "valence_phases.png": "1524e8fa3401abcd52fed45b4133df187a952a86c0469f67953f395cbef93c33",
+    "valence_shift_variability.png": "8328cbb779eef94f3c5c503a9b1cd9eef484e3c315ca3d74f454f3a34a5ef014",
+    "position_coverage.png": "ab50fb016fe0aef56c4e6515109eabda474c992a398ac5f4fe184a0af0cd6bef"
+  },
+  "limitations": [
+    "single frozen case; different historical generation environments",
+    "unversioned remote Judge model alias",
+    "PatientAct JSON-prefix transport revision",
+    "one retained MindVoyager Doctor tracker error; n4 sensitivity",
+    "source-only semantic flags; no independent expert calibration",
+    "fixed source-stratified fifth reference; fragments are not patients"
+  ]
+}

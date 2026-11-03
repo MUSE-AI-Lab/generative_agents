@@ -1,0 +1,156 @@
+[
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "factual_consistency",
+    "main_all5": 4.596190476190476,
+    "sensitivity": {
+      "mean": 4.578571428571428,
+      "ci_low": 4.45,
+      "ci_high": 4.707142857142857,
+      "n_outer_runs": 4,
+      "min": 4.4,
+      "max": 4.714285714285714
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "self_consistency",
+    "main_all5": 4.6,
+    "sensitivity": {
+      "mean": 4.604166666666667,
+      "ci_low": 4.541666666666666,
+      "ci_high": 4.666666666666667,
+      "n_outer_runs": 4,
+      "min": 4.5,
+      "max": 4.666666666666667
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "psychological_alignment",
+    "main_all5": 4.966666666666667,
+    "sensitivity": {
+      "mean": 4.979166666666667,
+      "ci_low": 4.9375,
+      "ci_high": 5.0,
+      "n_outer_runs": 4,
+      "min": 4.916666666666667,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "naturalness",
+    "main_all5": 4.883333333333333,
+    "sensitivity": {
+      "mean": 4.854166666666666,
+      "ci_low": 4.833333333333333,
+      "ci_high": 4.895833333333334,
+      "n_outer_runs": 4,
+      "min": 4.833333333333333,
+      "max": 4.916666666666667
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "emotional_depth",
+    "main_all5": 4.616666666666667,
+    "sensitivity": {
+      "mean": 4.583333333333334,
+      "ci_low": 4.458333333333334,
+      "ci_high": 4.708333333333334,
+      "n_outer_runs": 4,
+      "min": 4.416666666666667,
+      "max": 4.75
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "appropriate_resistance",
+    "main_all5": 4.783333333333333,
+    "sensitivity": {
+      "mean": 4.791666666666667,
+      "ci_low": 4.687500000000001,
+      "ci_high": 4.9375,
+      "n_outer_runs": 4,
+      "min": 4.666666666666667,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "patienthub",
+    "metric": "absence_of_self_curing",
+    "main_all5": 4.7666666666666675,
+    "sensitivity": {
+      "mean": 4.770833333333334,
+      "ci_low": 4.687500000000001,
+      "ci_high": 4.875,
+      "n_outer_runs": 4,
+      "min": 4.666666666666667,
+      "max": 4.916666666666667
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "ptc",
+    "metric": "Eeyore_first8_js",
+    "main_all5": 0.3598188709677171,
+    "sensitivity": {
+      "mean": 0.35615400822340737,
+      "ci_low": 0.3475866145076336,
+      "ci_high": 0.3646302294410695,
+      "n_outer_runs": 4,
+      "min": 0.3443572375243393,
+      "max": 0.367768433926252
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "ptc",
+    "metric": "HOPE_first8_js",
+    "main_all5": 0.4708790787981078,
+    "sensitivity": {
+      "mean": 0.46926114482873527,
+      "ci_low": 0.4571751976456899,
+      "ci_high": 0.48037398508097195,
+      "n_outer_runs": 4,
+      "min": 0.4517072691938499,
+      "max": 0.4848688066020034
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "valence",
+    "metric": "Eeyore_first8_js",
+    "main_all5": 0.3001944384184913,
+    "sensitivity": {
+      "mean": 0.2886081578744604,
+      "ci_low": 0.2742933401339228,
+      "ci_high": 0.30125135497350297,
+      "n_outer_runs": 4,
+      "min": 0.2654947719470845,
+      "max": 0.30181366525256803
+    }
+  },
+  {
+    "group": "mindvoyager",
+    "kind": "valence",
+    "metric": "HOPE_first8_js",
+    "main_all5": 0.35876599051436453,
+    "sensitivity": {
+      "mean": 0.3496340942421657,
+      "ci_low": 0.3361565330611316,
+      "ci_high": 0.3585943494799946,
+      "n_outer_runs": 4,
+      "min": 0.32933335319826684,
+      "max": 0.3605626263102635
+    }
+  }
+]

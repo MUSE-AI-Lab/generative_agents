@@ -1,0 +1,169 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>赵明远（1101）— PTC辅助轨迹对齐</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../../开始阅读.html">实验导航</a> · <a href="1101_赵明远.md">Markdown原文</a></nav><h1>赵明远（1101）— PTC辅助轨迹对齐</h1>
+<p>研究身份：<code>zmy_1101_formal5_tp2kv3g_20261102</code>；对应 baseline 生成实验 <code>baseline_zmy_1101_formal5_tp2kv3g_20261102</code>。G1/G4/G7为同人设归档的三类系统条件，另含五个baseline，各5个独立outer run、每run 12场；480场属于40条模拟轨迹，不是480名真人患者。苏晴岚没有对应正式评估，不能以零分替代缺失。</p>
+<h2>问题与准入</h2>
+<p>本实验问模拟患者逐轮Problem/Transition/Change/Filler分布与冻结真人语料的分布距离，不以“C越多越好”评价疗效。连续同角色消息先合并；每场至少8个患者turn才准入，不因后面标签好看再选场。Eeyore参考为冻结266片段（ESC177、HOPE58、AnnoMI31；253个source:id簇），HOPE是其中58片段子集；四个人设重复使用同一参考，不能累计成人类样本量。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>候选场</th>
+<th>≥8轮准入场</th>
+<th>短场排除</th>
+<th>原患者turn</th>
+<th>准入患者turn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>60</td>
+<td>57</td>
+<td>3</td>
+<td>720</td>
+<td>699</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>60</td>
+<td>51</td>
+<td>9</td>
+<td>668</td>
+<td>606</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>60</td>
+<td>55</td>
+<td>5</td>
+<td>704</td>
+<td>671</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>60</td>
+<td>49</td>
+<td>11</td>
+<td>621</td>
+<td>550</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>60</td>
+<td>51</td>
+<td>9</td>
+<td>859</td>
+<td>805</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>60</td>
+<td>46</td>
+<td>14</td>
+<td>665</td>
+<td>589</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>60</td>
+<td>57</td>
+<td>3</td>
+<td>1162</td>
+<td>1142</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>60</td>
+<td>59</td>
+<td>1</td>
+<td>1027</td>
+<td>1025</td>
+</tr>
+</tbody>
+</table>
+<h2>从标注到统计</h2>
+<ol>
+<li>每个当前患者回复结合最近6条消息输出P/T/C/F一个主导标签（不输出Judge理由），顺序不能打散。P=困扰，T=探索/反思过渡，C=重构/接纳/主动计划等改变，F=流程/寒暄。C包含计划，不证明已执行行为。</li>
+<li>在同一run的准入会谈上，对每个位置t分别统计标签比例<code>p_rt(k)=count(label=k)/n_t</code>；各会谈对该位置贡献一次，保留n_t和valid_n_t。</li>
+<li>与参考同一位置分布q_t计算<code>d_t=sqrt[0.5 KL(p_rt||m)+0.5 KL(q_t||m)]</code>，m=(p+q)/2，ln为自然对数、无平滑。主指标<code>J_1:8=(1/8)Σd_t</code>，不是把首8轮汇总后做一次JS。</li>
+<li>五run的J等权均值，CI采用outer-run bootstrap。9–16仅有观测的位置求均值，完整会谈JS先对各场比例等权；它们分母不同，只作补充，不能混入主指标。</li>
+</ol>
+<p>本病例G1对Eeyore的主指标五run为0.406、0.458、0.479、0.463、0.446；等权均值=0.450。这是独立run均值的明确聚合实例。原始单标签如何形成位置分布的实算见共同方法中的许芳华N0181示例。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>Eeyore首1–8 [95%CI]</th>
+<th>HOPE首1–8 [95%CI]</th>
+<th>Eeyore 9–16</th>
+<th>Eeyore全场</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>0.450 [0.428, 0.469]</td>
+<td>0.485 [0.459, 0.502]</td>
+<td>0.559 [0.533, 0.588]</td>
+<td>0.405 [0.386, 0.419]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>0.475 [0.442, 0.501]</td>
+<td>0.507 [0.479, 0.528]</td>
+<td>0.552 [0.506, 0.583]</td>
+<td>0.431 [0.396, 0.456]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>0.422 [0.379, 0.459]</td>
+<td>0.470 [0.446, 0.495]</td>
+<td>0.547 [0.521, 0.576]</td>
+<td>0.381 [0.345, 0.418]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>0.405 [0.376, 0.439]</td>
+<td>0.485 [0.461, 0.514]</td>
+<td>0.558 [0.529, 0.581]</td>
+<td>0.359 [0.344, 0.369]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>0.410 [0.396, 0.425]</td>
+<td>0.475 [0.465, 0.486]</td>
+<td>0.555 [0.537, 0.570]</td>
+<td>0.415 [0.398, 0.432]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>0.462 [0.446, 0.484]</td>
+<td>0.511 [0.504, 0.521]</td>
+<td>0.572 [0.527, 0.612]</td>
+<td>0.391 [0.374, 0.404]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>0.281 [0.260, 0.307]</td>
+<td>0.347 [0.330, 0.367]</td>
+<td>0.303 [0.285, 0.322]</td>
+<td>0.157 [0.134, 0.197]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>0.335 [0.322, 0.348]</td>
+<td>0.447 [0.436, 0.459]</td>
+<td>0.466 [0.453, 0.476]</td>
+<td>0.323 [0.315, 0.330]</td>
+</tr>
+</tbody>
+</table>
+<h2>该病例的解释</h2>
+<p>Eeyore主指标点均值最小的是PatientAct（0.281 [0.260, 0.307]），G1为0.450 [0.428, 0.469]。较小只表示在这套中文/英文混合参考及自动标签下更接近。比较HOPE列可检查参考选择敏感性；更接近真人标签分布、PatientHub高分和IMCS创新覆盖是不同构念，不能用其一替代另一个。重复5次仍不足支撑跨人群泛化。</p>
+<p>全病例PTC/Valence终态错误0；短场是预定义排除，不是评分失败。延长段的风险集随回合缩小，延长段看似改善可能是长会谈选择效应；每run的extension_valid_positions应随附。</p>
+<h2>质量、排除与解释边界</h2>
+<p>赵明远仅采用最终 tp2kv3g 正式批次；早期同名 formal5/tp2 尝试不纳入。正式报告虽链接语义/协议审查文档，但对应文件未落地；IMCS 固定原文审阅为0/18，当前不能写“已完成专家或原文语义验证”。 全部病例均由同一冻结Judge自动评价；现有单人原文审查没有专业人工gold或双编码一致性。生成阶段各人设均有1个Doctor模块错误run，主集保留n=5，原报告另有整run排除敏感性；不可静默删除错误场或以零替换NA。</p>
+<h2>原始依据与复算入口</h2>
+<p><a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/HUMANLIKENESS_COMPARISON_REPORT.md">原始报告</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/rubric.json">冻结PatientHub量规/Prompt</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/judge_metadata.json">PatientHub Judge身份</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/private/protocol.py">冻结PTC/Valence Prompt实现</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/config.json">PTC/Valence Judge参数</a>。模型均为deepseek-flash，thinking disabled、temperature=0；PatientHub max_tokens=4096，PTC/Valence=64，最多两次原协议尝试；这些重试不是独立重复。</p>
+<p><a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/alignment_group.csv">alignment_group</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/alignment_run.csv">alignment_run</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/coverage.csv">coverage</a>；<a href="../../01_%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8/F10_ptc_supplement.png">论文图 F10_ptc_supplement</a>。该图定位为论文补充证据。</p>
+<p>完整的原话→标签/评分→会谈→run实算及参数来源见<a href="../00_四类验证共同分析流程.html">共同流程</a>。</p>
+</body></html>

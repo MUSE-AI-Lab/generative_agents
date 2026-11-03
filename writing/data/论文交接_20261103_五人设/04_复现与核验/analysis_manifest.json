@@ -1,0 +1,75 @@
+{
+  "analysis_id": "a20261103_02",
+  "study": "paper_handoff_five_personas",
+  "intended_output_root": "results/reports/paper_handoff_five_personas/a20261103_02",
+  "date_timezone": "2026-11-03 Asia/Shanghai",
+  "parent_archive": "results/reports/paper_handoff_five_personas/a20261103_01/论文交接_20261103_五人设.tar.gz",
+  "parent_archive_sha256": "58f20de634b99e276060ab6a8cbb6d5c5bc240f96c14b3fd06c3aa6131c90d1d",
+  "command": [
+    "scripts/export/expand_five_persona_handoff_20261103.py",
+    "--out",
+    "/tmp/five_persona_detailed_final",
+    "--sim-docs",
+    "/tmp/paper_handoff_v2_sim_reviewable",
+    "--extra-sources",
+    "/tmp/paper_handoff_v2_baseline_docs/recommended_attachments.json",
+    "--extra-sources",
+    "/tmp/paper_handoff_v2_human_docs/source_recommendations.json"
+  ],
+  "experiment_documents": 25,
+  "unchanged_parent_figures_and_tables": 50,
+  "original_source_attachments": 347,
+  "new_api_calls": 0,
+  "new_simulations": 0,
+  "archive_is_resume_image": false,
+  "process_evidence_verification": {
+    "status": "passed",
+    "new_api_calls": 0,
+    "source_tables": 24,
+    "output_rows": {
+      "patienthub_session": 17280,
+      "emotional_session": 1661,
+      "baseline_session": 1200,
+      "imcs_session": 1440,
+      "human_reference_session": 324
+    },
+    "case_checks": [
+      {
+        "persona": "林若宁",
+        "patienthub_session_to_run": "passed",
+        "imcs_numerator_and_session_to_run": "passed",
+        "baseline_sessions": 300,
+        "patienthub_scoring_rows": 4320,
+        "imcs_sessions": 360,
+        "eligible_emotional_sessions": 414
+      },
+      {
+        "persona": "周远航",
+        "patienthub_session_to_run": "passed",
+        "imcs_numerator_and_session_to_run": "passed",
+        "baseline_sessions": 300,
+        "patienthub_scoring_rows": 4320,
+        "imcs_sessions": 360,
+        "eligible_emotional_sessions": 384
+      },
+      {
+        "persona": "许芳华",
+        "patienthub_session_to_run": "passed",
+        "imcs_numerator_and_session_to_run": "passed",
+        "baseline_sessions": 300,
+        "patienthub_scoring_rows": 4320,
+        "imcs_sessions": 360,
+        "eligible_emotional_sessions": 438
+      },
+      {
+        "persona": "赵明远",
+        "patienthub_session_to_run": "passed",
+        "imcs_numerator_and_session_to_run": "passed",
+        "baseline_sessions": 300,
+        "patienthub_scoring_rows": 4320,
+        "imcs_sessions": 360,
+        "eligible_emotional_sessions": 425
+      }
+    ]
+  }
+}

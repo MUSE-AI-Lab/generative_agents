@@ -1,0 +1,1676 @@
+{
+  "status": "complete",
+  "created_at": "2026-10-26T12:59:19.322277+00:00",
+  "recovery_id": "r20261026_network_eval_01",
+  "run_name": "batch-1025-02-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1026-0454",
+  "outer_repeat": 2,
+  "parent_run_id": "batch-1025-02-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1026-0454",
+  "new_independent_runs": 0,
+  "reason": "Network/TLS failure during final review; exclude local fallback answers",
+  "command": [
+    "/data/zyli/conda/envs/llm-depression/bin/python",
+    "runshells/simulation/scales/run_archived_repeat_scale_eval.py",
+    "--archive-results-root",
+    "results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12",
+    "--condition",
+    "Counsel-XFH-G6-MOD",
+    "--original-summary",
+    "results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/reports/batch-1025-02-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12_summary.json",
+    "--labels",
+    "auto",
+    "--repeat",
+    "10",
+    "--intermediate-scale-repeats",
+    "5",
+    "--name",
+    "repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02",
+    "--max-parallel",
+    "6",
+    "--require-controller-manifest",
+    "--resume-partial",
+    "--no-cleanup-completed-artifacts"
+  ],
+  "environment": {
+    "PYTHONPATH": "/home/zyli/generative_agents-2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BATCH_EMBEDDING_BASE_URLS": "http://127.0.0.1:18001/v1,http://127.0.0.1:18003/v1,http://127.0.0.1:18005/v1"
+  },
+  "preflight": {
+    "at": "2026-10-26T12:59:19.770883+00:00",
+    "local": {
+      "at": "2026-10-26T12:59:19.402526+00:00",
+      "status": "passed",
+      "services": [
+        {
+          "port": 18000,
+          "pid": 347019,
+          "gpu": 2,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18000",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-a6ef647a50ab3503",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18002,
+          "pid": 347469,
+          "gpu": 4,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18002",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-ad44300387fa59ff",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18004,
+          "pid": 347485,
+          "gpu": 7,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18004",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-a41e0eb6552353e6",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18001,
+          "pid": 829841,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18001",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-b9d2d4b80e9e6113",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18003,
+          "pid": 829866,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18003",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-99cd3af50b29c154",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18005,
+          "pid": 829889,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18005",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019559,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-80c8e4464bfb07a2",
+                "object": "model_permission",
+                "created": 1793019559,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        }
+      ]
+    },
+    "deepseek_models_http_status": 200,
+    "tls_verified": true,
+    "paid_preflight_calls": 0,
+    "free_gib": 164.50770950317383
+  },
+  "units": [
+    {
+      "index": 1,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r01/session_12",
+      "retain_clean_scales": [
+        "PHQ-9"
+      ],
+      "regenerate_scales": [
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 14307,
+          "sha256": "b190b94cd3883e35b8fe1d9b6abd38c3abf74c8b8e530b3a654d0e0a56a4532e"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030872,
+          "sha256": "6c59c7aeb477664bf549de25deb142ae83385cb5fe23323b7cf452aaaedfef37"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 6055,
+          "sha256": "e0e7878748944f5a223a75dbb17a3a70dd92d91e6eeb9f4a5c169d4ce3fc5374"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573195220,
+          "sha256": "cf9fdfebee57a42a67e36c925a3afc35dcbd2601adca2016c2e2126d0a912ed0"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "3cd9bee873fa88dd17a93b0326047399bbb50353a5a1bec12cb11fcca4bdeba0"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1402,
+          "sha256": "8bc13cf80697f51be659e749f48330d1fce7561f920f9494036cd2cb9635e013"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 2,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r02/session_12",
+      "retain_clean_scales": [
+        "PHQ-9"
+      ],
+      "regenerate_scales": [
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 14365,
+          "sha256": "f5db6f6355e24d7c85d0e23b8ef89970d4a18c47e6af7c688b118dc6ef155da9"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204032296,
+          "sha256": "02c5f800ed8f5d6c5eac35a6e27a07fcec93fd57011bec5280e8c0ff379fdb0d"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5635,
+          "sha256": "afe2120fc4085366d3e7717e2ee94cb720fc067c5f6f730ea9e831d4c9026242"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573194872,
+          "sha256": "11e65c5ae92f84bffa8ae5658ec8ba36859974a01a9c395164ff449ae1851831"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "21b12069c87b59d492a5f6faddb218825f5c93b7b34e0346b91ef2ea67545bf2"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "8db78626032a44b718e33ed97f8016f1ba79559ddba7416b4012d3cc7985698e"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 3,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r03/session_12",
+      "retain_clean_scales": [
+        "PHQ-9"
+      ],
+      "regenerate_scales": [
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 13848,
+          "sha256": "ba9e2c1b379d1160c9ccadde9d497544d3ea4a9a3cb3fef63f67a52661a1707b"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204029798,
+          "sha256": "9c078527ac5598e0fc99f613ed9bf203f47773e46bcd9913d307a9724d44bef8"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5836,
+          "sha256": "6b4974c1bb353671d84c77b0e38ecfd89aa0b2c0a5082068ba1380a8e0489d1b"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573193999,
+          "sha256": "66f36a63b928824adf2f2f928fcae5adf37ba10c8cb912edf88a17c03e140241"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "ef0d9ec9ea542b895b1f9459cdb3bfa8444305306c07ea48024610d72c9431c1"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "b9145ecd3bbcdd9fb19a2ff49c73128b1cb83077364383b2b64377793c957d9f"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 4,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r04/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 13905,
+          "sha256": "7c38a9524b949cd07e7652e23810d7be0069415561208afcbbad116fca544261"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030137,
+          "sha256": "a27c6045af043d285118aa20fda407fb7a5d00ed689e6fb7398e2d4cf02a1dc4"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5716,
+          "sha256": "65baf615d0f3d5f3a1a881607f28bf79a3bb6b22279193d6caff87292ae91d34"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573194464,
+          "sha256": "9192e9cd42f38b577921de2e6d22cd917f48db6c4d6a750b76e0fe1dd428a035"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "615386c2bd02a541700cd29590f91c787705fd831ff7c1a2c9b86cb41f66b01b"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1403,
+          "sha256": "5d528155054834a6a618d5c43ef24bf20d9f81845fc1537d020b78b147b748aa"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 5,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r05/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 14160,
+          "sha256": "b383079654e4a84d64649ce7dd0bdf64c301db43bdbecf4c0844ef1059c4198c"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030743,
+          "sha256": "80eb2ef921a551913ea4bd9ec75966b1f79394268973fa60175bbc48ddb1dc49"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5706,
+          "sha256": "92add7375b2bc47b40285971273ba94f948abe1f3c936212ccb5ac898e9c6bfb"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573194954,
+          "sha256": "bf5d38aa15c5ffc44c9a2acb71078aec98a47e2f8f5e0036adc548f5edca06e9"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "e1e5d7b6a9d9df36340bf989646cf1916f383e8b660cf13eaa5c2c84a5f3c60e"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "cc86d2614a820a4cc64c69ffff8ab84e404e79c1c4ff2f616f16eb3bc644b340"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 6,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r06/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 14142,
+          "sha256": "496fc07e54dd0c025728b5ed0cdae2a7c0516fbe623a5a3fd878cd26728d9cd1"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204031193,
+          "sha256": "e1228b4813c9bc5d42272961279020f23b5e7444418400d15911c86b48c9811f"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5786,
+          "sha256": "1ddb884867cb7ab2ce0714f35db825811be566dce710207325fbdfd452740ed4"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573193665,
+          "sha256": "46bc5e3b1767154a89dab4ef3b3403c06cec654895a34f58d33da0ff9b4563b7"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "3e9f30f4a5f5b83ec329232ff5e22d2d05a0dfab44de6d5a09e3403fb543eda8"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1403,
+          "sha256": "6514cff5fe01a3bff3b33b38022f50f50c13f393418e5918f56d7be4ef323eb3"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 7,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r07/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 13836,
+          "sha256": "2d98fc34248ca181ad35020b95d3bb4f365cb032eb900565e133e49ce870148e"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204029891,
+          "sha256": "f3ea3150d21e058b66232c1cde09492a3e45761aab82529984c24b32cabec99c"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5717,
+          "sha256": "8cbe3c3ed63691ee8fd1217c6d4087048a39408dda31d6467c1a109bc3c1028e"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573194190,
+          "sha256": "5fcb3b6de1f2fc118f25ca95bd252afbee0b0252d7f33a7b2e29bf06a2e530e1"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "18378c05f0c08e2e839d4163e03b8f9992f3ceda6cb9a116a3cba189e2928129"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "8e172587b4f14c80f3feaea4a9601546264b0d8c26606a3b4724fb7955e7ee49"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 8,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r08/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 13914,
+          "sha256": "a4861af9c9886217e764599f0ed6262022bcc54e2084b5bb1f580d1ad382f933"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030869,
+          "sha256": "7aa68b687b8908c3988a903b2572384f4a854a3dd43b5b3fbc1397b49a786d63"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5699,
+          "sha256": "dadbb4cff853e49d983b8207bf0efe8fd8da8fe3e29ee0baefe4e298331c1512"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573193605,
+          "sha256": "b4864072b898d8e86d18e48dde0567cc4d87d802bc6ee934dc05529e850854f2"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "2067b144fbb64ebb4d908464d3d2826f7c22dbfac261161776b160cdef6dfe51"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "f5b7f3c665940f57a8ee094ac7f0e9cf10948ffee68218626741cd03e83c0d81"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 9,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r09/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 14082,
+          "sha256": "74f3a006f70417b9764a8143b3f6b67de7cf104237c4ecf80842611d153b9690"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030545,
+          "sha256": "6eb6ebdadc20c93eb95a26d1a5fcd71ca0e9c514a9bba175408c37ec8be3c841"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5390,
+          "sha256": "d7d820dce5b4658ccb67b9ee399b64dcb4872db53a9c61eb61dcce7ed1adb3fc"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573193698,
+          "sha256": "e4d2a96a6b414215f37c73cf0a443d02fa9c42203cf67ed5ad7a174336a66e89"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "0f14639ed6a0ae125089c365f37fa6c0310458cd6a49341ad56577d369a00bd7"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1400,
+          "sha256": "56b5b604ab793f86f505bf2826f3008103998c9647e385c2d94088b70701d8e4"
+        }
+      ],
+      "quarantine_verified": true
+    },
+    {
+      "index": 10,
+      "source": "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/session_12",
+      "quarantine": "/home/zyli/generative_agents-2/results/archive/1025/protocol/recoveries/r20261026_network_eval_01/quarantine/r10/session_12",
+      "retain_clean_scales": [],
+      "regenerate_scales": [
+        "PHQ-9",
+        "BDI-II"
+      ],
+      "original_inventory": [
+        {
+          "path": "",
+          "type": "directory"
+        },
+        {
+          "path": "BDI-II_answered.jsonl",
+          "type": "file",
+          "bytes": 13791,
+          "sha256": "3767ffc40e93c539a828f75cea35802e47c4532aa8c8f55a793fef6ab8631f39"
+        },
+        {
+          "path": "BDI-II_trace.json",
+          "type": "file",
+          "bytes": 1204030272,
+          "sha256": "c635fe2dced5410d21863d1fbcd9398c8085f85c4d37dd64f8dfa7196940b773"
+        },
+        {
+          "path": "PHQ-9_answered.jsonl",
+          "type": "file",
+          "bytes": 5531,
+          "sha256": "07230ac80d761055693d1de486e7689710f6886ff9f183ff593a215e2c76447a"
+        },
+        {
+          "path": "PHQ-9_trace.json",
+          "type": "file",
+          "bytes": 573193935,
+          "sha256": "ab8edd1cbde87f1cbe10d22bd3e58b73b298ce26cde08a76abc7f7eaa690d6ef"
+        },
+        {
+          "path": "_tmp",
+          "type": "directory"
+        },
+        {
+          "path": "job.json",
+          "type": "file",
+          "bytes": 92684360,
+          "sha256": "3f26c832111b02384632f08c790f0d89cc2120bb6f3df7511427091af8d9502d"
+        },
+        {
+          "path": "worker_result.json",
+          "type": "file",
+          "bytes": 1404,
+          "sha256": "85586ed5a61e7f4d0135980605869402cd4c8f86b63e181a906530b89155c8bc"
+        }
+      ],
+      "quarantine_verified": true
+    }
+  ],
+  "preserved_hashes": {
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/T0/PHQ-9_answered.jsonl": "c832327c00afefa22c9fdd75ee9ab073b9592cda706266968697cd8bb7458553",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/T0/BDI-II_answered.jsonl": "3d8e565e947830c7b4d84b7e56450a3101cb3e746784edd866bb0ec15fdcdc58",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/T0/PHQ-9_scored.json": "d9e15d44aa49a238e55a5c7b7348865718393b62829ce6d8d31f486181bae1b5",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/T0/BDI-II_scored.json": "ccff6ccf4d53a3f01f85f326be055e9beb6a05c85684a5a57efa56113c90327c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/T0/metadata.json": "ff1af68ed1df75f2f19a4ad9355fa1a5b7f735de742d51aa24cb92909795dc38",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/T0/PHQ-9_answered.jsonl": "00eae649d20bb1e8c100c64af422b20b797e8dd2f03d33514683cb054e9eedf6",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/T0/BDI-II_answered.jsonl": "9a3ba62a4df8895c37581d19c74fede893946919b18fa7ca9404364f2dbedf37",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/T0/PHQ-9_scored.json": "bb904e7cfe8a831ed14705b8b87732f87c1275de66d5160b03a636ce4133a3b1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/T0/BDI-II_scored.json": "9e0b151498a7293b9790cdd49157058d2ca0e80c642a0dbde4e691f172790427",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/T0/metadata.json": "417661a9c14618e087298477c9dd5c51664a858424f62a75d9b592b2571aeaac",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/T0/PHQ-9_answered.jsonl": "83834d091c46eed8393dacb8fc25b5ece1742b1dd9fb17c932c750ce9c8aaf63",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/T0/BDI-II_answered.jsonl": "a08a7a5ad158650bebe13663a3d5b856dbfa87a37f1e0771537df161cf7213ad",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/T0/PHQ-9_scored.json": "d483d667c7a6dcacc1a54cbbca28fafa2511836e448aaab43142f726e74c6264",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/T0/BDI-II_scored.json": "b149b333031a18bd9b02adb4fd635f9eef08a1fa31f80acadca08f26ffc1360a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/T0/metadata.json": "ad75647f9f0ce10d1d5062ff5fc112bdcd3ca873ea91f39b19de37fbb9ba5ffd",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/T0/PHQ-9_answered.jsonl": "613dcd1a21213868764eb70f9dc38c2d0b79ce5bb8219a042ef3d8074b32fc78",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/T0/BDI-II_answered.jsonl": "e94829582bab706a8e61f568e1a5b6af1934a171af40e44afcb7882c19ce69c5",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/T0/PHQ-9_scored.json": "f5b8bea9ac5bf402da461d7783d6ad2494f9b7cc3623588fdaef1f8d3f370dde",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/T0/BDI-II_scored.json": "9a2787ca008efaa193231fd57422b55d52e98667f33fa12dcb5b46337c558fa7",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/T0/metadata.json": "0de2d8b46aeca78780852b20b8feaa5085a6d96ffd0830ec70bb90d4cc864284",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/T0/PHQ-9_answered.jsonl": "fed9bea5571b3e01f1fe676f4281eabafc9b6f35e04673be6f27bed3de88ed5f",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/T0/BDI-II_answered.jsonl": "849002b77cff33199473128380d1c530df5590c88764b898c83457125f6ccd84",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/T0/PHQ-9_scored.json": "e1a6e1b67e49b22d4e3367858ef1ecf9ebf73b0d862c11c2f7c631a2d63bcdb3",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/T0/BDI-II_scored.json": "9da0431946b68064cfeec88ea668bc80db106eb3c6ade02032aa3d185b7b4bf8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/T0/metadata.json": "d191119d09e03d8a8325b645dc44a0ea9d66f637a8f6e7f838f58bdc92acc06a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/T0/PHQ-9_answered.jsonl": "996ea14e99d3725be5214bb901ee1fdef2af34eda019353161becc688cd10d00",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/T0/BDI-II_answered.jsonl": "da9e5b2db9de2bef3475a6ea476ec4a409f41a6fe5dc0467960f8efc56316252",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/T0/PHQ-9_scored.json": "585dd060607d8c2311611fdcccfffdd2a71b5763ef145c46a258c8404ea01cb6",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/T0/BDI-II_scored.json": "9ce96de8123af86faa9041103edd4485153c1507f6b84285e0a7df8360402b46",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r06/T0/metadata.json": "16889a1fda4b231cbcc4063b47d27732b5dd8183551acc4f96ac8182fe779c4f",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/T0/PHQ-9_answered.jsonl": "7a05aeebe63618c05cd276a75286042aa96e2a44ac9e5b93b3db43cc7fa4179e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/T0/BDI-II_answered.jsonl": "d661a3b8cc4e0062b8c20a1213728d06c590f00a0827b128f6c7dd0d2e8d75f2",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/T0/PHQ-9_scored.json": "52d9dc8fed764d6a60cf6db0c065b0daefcce30a983b301f1cd08fc002704a07",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/T0/BDI-II_scored.json": "78a73b220c7ecd9e6f745d8adc744741d8aa28d1f18170e19cb5c12e5e03f4b4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r07/T0/metadata.json": "c7cb57f23fe1637b9c3bf004ba927fcf87646e03aa129b4ccb4cadda0ea6c3dc",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/T0/PHQ-9_answered.jsonl": "6ea7b5c9163df33946f12f1003b7c5c392d2e8669041b824fb8d944edd3711c7",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/T0/BDI-II_answered.jsonl": "58bebfeda5079609b827691d2940e25e4597987e64a49071e32ffe1964dfb8ba",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/T0/PHQ-9_scored.json": "0a8d09466526d36a517b6bdb66d97541430272a79ec5bb4bc83bfcd1a83a1da8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/T0/BDI-II_scored.json": "edc957701a2eb2048ed60ccf1dc40a473b115a730bd691aff5883b009da5aa5a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r08/T0/metadata.json": "6bfa467110d4f9c3b224cc772062142c0c1863163e0cff31843a2307813789fc",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/T0/PHQ-9_answered.jsonl": "ad35c89564e08a1d38e1749381abe9878d65cfacee629bf3acfbff80a55a0628",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/T0/BDI-II_answered.jsonl": "2037b746f5a9ce6232d42ca3ea63e461928d0e770931292a0fc409710a7b76e7",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/T0/PHQ-9_scored.json": "9278975e85f171f4970b46fd60659da77172f23487d4916349d2a4a4973a1bd4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/T0/BDI-II_scored.json": "3e28ef07ab5c6724497f9b4f9fe70e7ea50933a913af8abb224d13d3db56c8cb",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r09/T0/metadata.json": "1d82254d3eb59a8e6f07ed3fb106347809590201bd77320667355d5f2f033215",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/T0/PHQ-9_answered.jsonl": "834b90627ce82d1e6d50aa9d882f2404f5a57b5a2f2cbdfd75578510ebcbd9f7",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/T0/BDI-II_answered.jsonl": "cd4b4b6d5707ee70cd299a07d9c72161f48e939eb05aaf62493573f4e8e0dd2a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/T0/PHQ-9_scored.json": "c90df646e60a045fba491d915123ac6e1d5f281ce79888fcb35c348970067c24",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/T0/BDI-II_scored.json": "508cf88650aa872d4e48d9adbd25d4080aad7376c31092e59ef0583ad2198d93",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r10/T0/metadata.json": "5dfb82626b36387603f6715ee9b31722306e2b683d985cd290dee3eeb31f0166",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_2/总体抑郁水平及干扰程度量表_answered.jsonl": "1b8512d05e88849b558ead0206a16bc73ed6da81c950840a23a80ac864210357",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_2/总体焦虑水平及干扰程度量表_answered.jsonl": "451904299660f1c554832ad348100801622b168ec02ea26eb383f78b64f0d27e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_2/总体抑郁水平及干扰程度量表_scored.json": "19bef872ff171a2d1eec0e9365665d4e767f5eb047982c869b68ae06f523c927",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_2/总体焦虑水平及干扰程度量表_scored.json": "09197c169f4ec47f646ff1501bce065047a5713ce16eb98b094a0772bb5831fa",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_2/metadata.json": "8e0399410df6e2b51c5c43ab1cf5f842a70d3c7751f71132afdc294b06a883ee",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_2/总体抑郁水平及干扰程度量表_answered.jsonl": "cd8ab662ba5bbb857180ac47059ec66e4de1a6e77fc1c333bcf7af7c2bc509da",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_2/总体焦虑水平及干扰程度量表_answered.jsonl": "d0de725c6731e0e0d13a1f012f32e3fd53849eed62507a0ec57900c000b5b4ea",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_2/总体抑郁水平及干扰程度量表_scored.json": "79585856709206a399ce5dde0c8d6c49421f6941ec191c31a07b946bec4d55e3",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_2/总体焦虑水平及干扰程度量表_scored.json": "a960b9e30297817ca1a385736ae2477c77011c89a90abdd8f7215f082b31c5bf",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_2/metadata.json": "5daea366e06d9f38dc355fd5d807475cbfdd9a9fbf296ac80365044eab2e7b58",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_2/总体抑郁水平及干扰程度量表_answered.jsonl": "179a33c9e7c8460b40b640708e6b965b53132e0de64be2c803b9dc33d8abe8c5",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_2/总体焦虑水平及干扰程度量表_answered.jsonl": "82457a6c8eaedfa4331232ef67255235107b95016dc3fb7b682183da7443daa8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_2/总体抑郁水平及干扰程度量表_scored.json": "4207a2539f7f24c7d8a64c2f9b5dfca258976a4ec0039f7cfcbe7e4c37be8d35",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_2/总体焦虑水平及干扰程度量表_scored.json": "fa003a4dbed4a2ae591d6114a1ef6ab465703c859fe88b52055afb2a1a5e5adf",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_2/metadata.json": "d5e6183a4a8dca0d3803dc968ad9adaea13ac11197565dda30cd8baa56b1c326",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_2/总体抑郁水平及干扰程度量表_answered.jsonl": "51b1369e9f5a6de2c21b421d52ea157f03152636063336833bfb2661433089a6",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_2/总体焦虑水平及干扰程度量表_answered.jsonl": "c8d6d2a792f3bb8243be7c24208d28b0da77a7bf7a1cc235c56e970ccb43e3a3",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_2/总体抑郁水平及干扰程度量表_scored.json": "272cc36ee5faa83201d11002a6bb7d07bcf74f7c5e674a6a21c9182e6b01de7c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_2/总体焦虑水平及干扰程度量表_scored.json": "e683adeed7996740d486df2db26142a191118302abe5de480f750942fd2e9b06",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_2/metadata.json": "e82e274d8336baaea3ccdd282fc7cbec94ead1788cee762678972fcd5d184d26",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_2/总体抑郁水平及干扰程度量表_answered.jsonl": "637557022a79177bb9428be1b72cbb118aa4dd54a3d22da48a07e30c8b4a8c06",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_2/总体焦虑水平及干扰程度量表_answered.jsonl": "849d7a5bde4817415ed24a145cf29dc47d4336772727b62c623979200736c1bc",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_2/总体抑郁水平及干扰程度量表_scored.json": "ce8acac83e868f4fe14c72dabdb0a96e33deffce20fb0f84c05e212334deea03",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_2/总体焦虑水平及干扰程度量表_scored.json": "dd656d3641270ae104a26e746c9e31ac3b30787e645a8925d23d4449b5d0a3fc",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_2/metadata.json": "a585efb5c4734d26d38c3028a7605f526f9ee32c7d1df441585f060a7c88c95d",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_4/总体抑郁水平及干扰程度量表_answered.jsonl": "db21036a5691e951cff2c3f88fb58b91bf5446dbc6a73711a8e3342c7443637e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_4/总体焦虑水平及干扰程度量表_answered.jsonl": "5349592e424a02ddf4c14de47c86dd0a48722d28a529fdcfb8cec7f4ec195eca",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_4/总体抑郁水平及干扰程度量表_scored.json": "40e66556411fcf8c1313169cc4ba9562d025a3f87e6f7b6ab44b66195ea793f2",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_4/总体焦虑水平及干扰程度量表_scored.json": "fb1700f593e99e46fff0afdf5037ab47c85e7705ccf139a382d98281e13225bc",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_4/metadata.json": "54bdf64b98b17b492e2e36556e1b6300c1c973744cd58d6c43d9d8e685cdbee7",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_4/总体抑郁水平及干扰程度量表_answered.jsonl": "11993aa71d29b912e92394a27c48586660dd3077b58a20ac36d1fcd26d6556f0",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_4/总体焦虑水平及干扰程度量表_answered.jsonl": "73fab3f030da7dd3bcc760c24a799d64e1e31ea3929432f5d71d21e251141a33",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_4/总体抑郁水平及干扰程度量表_scored.json": "578116b9627913f192d9fa11f1ca13ffbf46a4a3e5e9c3e77505f1c13e70ff9c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_4/总体焦虑水平及干扰程度量表_scored.json": "3d6677d440afade624c886fca7e72f1077f77a7b117913ae256b26b1dfb60a94",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_4/metadata.json": "0569d4591055644ca6d62f66aaca30aebfd88d0836311fbe1783db83d4a93f82",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_4/总体抑郁水平及干扰程度量表_answered.jsonl": "c0f9d135c2cea71ad14149e1209ce79f316efa945a9f30957073e0de979c6046",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_4/总体焦虑水平及干扰程度量表_answered.jsonl": "c6efacd2a0b275d1fec8602d306b1d157b0e51170e48eeaa56f65b3d9dbe0231",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_4/总体抑郁水平及干扰程度量表_scored.json": "ca16b7e1232631c8be8ccee80f267842d0e5ed1eab374d92ef08628651dce664",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_4/总体焦虑水平及干扰程度量表_scored.json": "694d5a23588c50cb1c533240990e07e28668641b1e27d65e40eb119e1779bb24",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_4/metadata.json": "7d29462fd0590d6367b409c05bb444960830598f3a1c4dd69424c7142e0e9c99",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_4/总体抑郁水平及干扰程度量表_answered.jsonl": "ffffaed76708961f266c4b681e75e0675b38a03e492e628ff8bec1851b72629f",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_4/总体焦虑水平及干扰程度量表_answered.jsonl": "d4e281a14ed8308a277fbb0b56d43263587f83e93ca03bb508ed6a0c063e6d44",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_4/总体抑郁水平及干扰程度量表_scored.json": "b6a86f7186cf90680f818034af3f58178d30eeb3356babde8bd0de7e330c202f",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_4/总体焦虑水平及干扰程度量表_scored.json": "f6d7be4c891fe7d3756a1d324ce6f4f51b27cd4275755c0fa9d661b61f011351",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_4/metadata.json": "5818b1c4a8d5b176ca09d19090d6ea9b96780e80e88eb255ba0f8d2a1d02ef95",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_4/总体抑郁水平及干扰程度量表_answered.jsonl": "0e993d6d888b82e64a66e0c5c0b91553ad53a4a68f3cbc3fe0983f18eae94999",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_4/总体焦虑水平及干扰程度量表_answered.jsonl": "a4637f1020ce2f1ecd2b8951ce2b9d74b416a7598787056ccef25ccb2b4dd614",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_4/总体抑郁水平及干扰程度量表_scored.json": "ff6abc0233a847de157168d1675b6008e60d50b548951c512a3c09dfdeba1575",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_4/总体焦虑水平及干扰程度量表_scored.json": "6c287d55fa1f3828322ab0bb543fc0d30fe105a7c2d03e0b1a2979cf8d6c9472",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_4/metadata.json": "d1a6b32a328cbfa235f6e41d756dc69aec4ef76c32acb5b29cf2489451c0edbd",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_6/总体抑郁水平及干扰程度量表_answered.jsonl": "913f4d1f0237cdae840114ac7b24f795f9b589e2e2d27be129f746e89a21eac0",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_6/总体焦虑水平及干扰程度量表_answered.jsonl": "20032dd92aa0e3730e0352c13daafee1f1c589ea07b1108b51945862cd9867db",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_6/总体抑郁水平及干扰程度量表_scored.json": "24a02619ec3e54f308980aeb50ec53c263e025b43f965c9cc86cd6a911ac7750",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_6/总体焦虑水平及干扰程度量表_scored.json": "475c7508fe896bee7d5437cc3c8b07f23461617b4efa1dfba6cce085344522c4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_6/metadata.json": "43283724f8157200fdec6fb1d602bb4c9e692daf00867b4fd756babe38fd361e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_6/总体抑郁水平及干扰程度量表_answered.jsonl": "566da92ceaf25c37d9238ecdcfc72929266ddc25277d36ae1c593652bf99c8c0",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_6/总体焦虑水平及干扰程度量表_answered.jsonl": "a74bf71c3a5434fab201d7597d7fcc81ded4cb050a811e82aefad24da21c9d50",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_6/总体抑郁水平及干扰程度量表_scored.json": "e18f53d9048037e5d46dd6278c359da9909560f773f676a5b94df14763dca3a6",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_6/总体焦虑水平及干扰程度量表_scored.json": "764b7ec7cb6f76c5a059cf3fb3bca63aa6d25d61bfd267e781c409608f98ebf8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_6/metadata.json": "6bfeec9aaa033630551a25477b186b05cf110d7e9cfa17f5d1399b70ce936bb0",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_6/总体抑郁水平及干扰程度量表_answered.jsonl": "b09eca35b2aab7e3a05d93abfff4c8edf464a4bc87e3c394ce58b6b655469dc2",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_6/总体焦虑水平及干扰程度量表_answered.jsonl": "07e196a571c9b4570e03ca80014521b97eb73e13adcbeb103a5caa04b30612e2",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_6/总体抑郁水平及干扰程度量表_scored.json": "d5d944c718903ed045c3a9ee8b8d702da1ba6464bf0fa8c6cb742f085b946f7c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_6/总体焦虑水平及干扰程度量表_scored.json": "6ef1acc906110fa4bcb27c066c7485addc043efef503592e56c213c7d55e57f6",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_6/metadata.json": "1ef15b896e30a14e181512133f25cb45a93e13d4c7890801d27ec9aacf342b5a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_6/总体抑郁水平及干扰程度量表_answered.jsonl": "84a0e84546cbe52ecc79ad32ea4b4d35c0a7d0550a2db72d423a4db402c23d8f",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_6/总体焦虑水平及干扰程度量表_answered.jsonl": "ca350dd502970070fe810a56ce8e333481854313df1e45fd150cdb45b7eb67a9",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_6/总体抑郁水平及干扰程度量表_scored.json": "1af4ebad0513733755b36f478e4dc2a86a17b61c799365a36a7171188147df7c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_6/总体焦虑水平及干扰程度量表_scored.json": "a9f9363a34679cf37ab6eca9e72b6baf7fe1954f6feb7176eb2c6864c707c4f1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_6/metadata.json": "58c08a26e9f5c6aea9e0d89d7e7db255f2a8eba42e5353c3e9e6b4a30e5aa7c1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_6/总体抑郁水平及干扰程度量表_answered.jsonl": "d7bcd4bae84d0900c94bddce8da871df8f5b817205cf5a939d6ba3e026310f77",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_6/总体焦虑水平及干扰程度量表_answered.jsonl": "47b5310c581252e1aa7bcc910c6f651e455649087e6f02763a529d3c1639e3bb",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_6/总体抑郁水平及干扰程度量表_scored.json": "de91588d47b5117a70d2401bf224405e6f42ca4696d023600d3d60b828f697aa",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_6/总体焦虑水平及干扰程度量表_scored.json": "0c640f8c52a0ac8d26d4ed2f7e9c51a1f1fd2dbb8fd01974cb6114a46551416a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_6/metadata.json": "c35905d0433fd0e64cb90905bce6c621e798af3c5ea5c1a807d39ac53755b143",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_8/总体抑郁水平及干扰程度量表_answered.jsonl": "23dfb58a8de81aad529859bc4b85c7d057c56e3530aba0aa90a1ff67dd2658ea",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_8/总体焦虑水平及干扰程度量表_answered.jsonl": "b4c4f035c67283f562793a85f92f3da069e7efdc61435a81804244dd70ad2b7e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_8/总体抑郁水平及干扰程度量表_scored.json": "9dd02a54909292974fa02f704dcd4dd37f03d850f48302bd2095fe0aadbe49e8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_8/总体焦虑水平及干扰程度量表_scored.json": "2899e8f01affc9d4ec2a896cc98300e37a59ea9af20f14f89f467c1b51d81096",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_8/metadata.json": "1d41d819f68017322bd64f1319aa7525a1752bd8e4023717222fa584c48cd24c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_8/总体抑郁水平及干扰程度量表_answered.jsonl": "6a1a28f616fd314ab00a4bf8f1c71cc53585ced725ad2893ef587f89d4fccc10",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_8/总体焦虑水平及干扰程度量表_answered.jsonl": "383c7f70270fddc2bffbee0b34b1602c6b0ec5aedff30a24b3b79fe830da2983",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_8/总体抑郁水平及干扰程度量表_scored.json": "bee93d0e51d7e0e0c4bf47a5d029493013e15101d0e1d1313b0bd8ceab76edbd",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_8/总体焦虑水平及干扰程度量表_scored.json": "86e2328d14d67b13e497056b58d10ed595b78ada77da4ec586d4c0eedf91bee1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_8/metadata.json": "ff6f13906f0313b17b4c04264832ceff952b5399df94c41662c4942df35dd41d",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_8/总体抑郁水平及干扰程度量表_answered.jsonl": "71e0d43caf94739a1995b84fac8adbde0e00920cb4154a24902ff30f7f8a2461",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_8/总体焦虑水平及干扰程度量表_answered.jsonl": "5af9be2251df446415736fb034fde18e156975517ee96e593c32e814bcf4c3f4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_8/总体抑郁水平及干扰程度量表_scored.json": "f3befd014b3cd403efd328ccba5af60620ae14c5ddfec0c62cb0f3184625be54",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_8/总体焦虑水平及干扰程度量表_scored.json": "27057d97453d134a3db7b5fba2e379d6999dd18d12a9b5525107302c99eb9223",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_8/metadata.json": "ee1280b671737e5c2ed07c26589d581529c58bc581614cbf3cf9e0c2bc27548e",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_8/总体抑郁水平及干扰程度量表_answered.jsonl": "f8ce7073945e7f6b88380033b532483b07d9eb8232b1b75632aa43a1cab079c0",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_8/总体焦虑水平及干扰程度量表_answered.jsonl": "85b988e5c68a1133dca0508316e1f40d0c0b2b2cb2041bf32a305690bea7858c",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_8/总体抑郁水平及干扰程度量表_scored.json": "38eef1bdc15cb72837d35b2c77ef16a470a480e9e1687c283cd66f42aad29ebf",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_8/总体焦虑水平及干扰程度量表_scored.json": "c496bb2cddbb3bf328cec353ce182dbec73b6899b18535c31d89319aeb1f5654",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_8/metadata.json": "f4475ca52d3aa41a40ffc2d594f5516fcee558c7bcdd2a24ee1b5925deb79ab1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_8/总体抑郁水平及干扰程度量表_answered.jsonl": "55d4522681affa537e05257f1cb18adbb1483fb187e3434f981250622e24120b",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_8/总体焦虑水平及干扰程度量表_answered.jsonl": "1667910ee55038c0061fd3d70a8d19d42635638f7744b3fe1336b86117616854",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_8/总体抑郁水平及干扰程度量表_scored.json": "bf7cc15ebba87d08bf96590cc2ff39a634a41afe37f4435a48875ed5cee1dcc3",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_8/总体焦虑水平及干扰程度量表_scored.json": "18e6d536b7f407374b6aa192df7215e0bcfea2a8c6c14c6d0bcbe9eb6b73de95",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_8/metadata.json": "f47969d0664653d62674621864b35c24d61819fac52b273af6c81c994285410b",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_10/总体抑郁水平及干扰程度量表_answered.jsonl": "c3190584ae0710cf895bb5c02fc057d4d0b4bb143f0f5b23516f0bbcfdf50b9d",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_10/总体焦虑水平及干扰程度量表_answered.jsonl": "c016a218f0cca14d98324a5e31d9ccd03d5b7cd17787597a164f95c504fe42b4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_10/总体抑郁水平及干扰程度量表_scored.json": "8447bf78866d5da79c05a03356a5c19ed10e198f4255f019571ba60dd9c114e9",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_10/总体焦虑水平及干扰程度量表_scored.json": "12e2172d633533dc899d9f1dd0fc5804e6ff332dc025dbeb6479562e2104998d",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r01/session_10/metadata.json": "5edc3685fea2d41d94ee5ccd1e1c3f7ad95755588ebc916d7d18df779eca433a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_10/总体抑郁水平及干扰程度量表_answered.jsonl": "8f154a4d24a2a379fbd852cd8bd6bb69eb143f50ec46d3a6d1eb83d0fc605d75",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_10/总体焦虑水平及干扰程度量表_answered.jsonl": "dd92743e2f8b7cc1aae789eedb1a45e5c2d95a691076ff9d10c1b2b7ef859861",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_10/总体抑郁水平及干扰程度量表_scored.json": "58da0817434b83e83165e0f2c3b62244221a32b207b1d85ab192ae90cbc282df",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_10/总体焦虑水平及干扰程度量表_scored.json": "14ab5accee5e28bde516e78af843460f052e9f2aa26d15040315b644588b134a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r02/session_10/metadata.json": "22d3beb24100f264de78c2ed4dddfab9a42d906c202e64718bd0ef6ff06ec8c1",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_10/总体抑郁水平及干扰程度量表_answered.jsonl": "b0c885224e85941ffecbacfc1ae400bc7717e6923e11ff8c2a43f63f11d839c5",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_10/总体焦虑水平及干扰程度量表_answered.jsonl": "8047c61842605971f66f0ec78ac4afb53b7e2c10fce988fc7ea181da38bbdb3d",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_10/总体抑郁水平及干扰程度量表_scored.json": "feb09b0f30df5a470caafcc32ed5531ba01b9e0fdc60ebe3d0bbb65a50cef970",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_10/总体焦虑水平及干扰程度量表_scored.json": "41cb2f26c109e6e77fb260298169993e679773cbf3c54556f136fc0bd01a27cb",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r03/session_10/metadata.json": "7fa37dd4defacfca06b8c119fe2e4e56990241e864c030f794cceb013fb712e8",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_10/总体抑郁水平及干扰程度量表_answered.jsonl": "3b0a34bdb55710fb6ed249842aca07232fb178346d02ca2f1cb047207e551e85",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_10/总体焦虑水平及干扰程度量表_answered.jsonl": "b93210955cd81ac74c90f46e189d1762dd14c8a83b2efcb3c32d315834bb2027",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_10/总体抑郁水平及干扰程度量表_scored.json": "f28c67a5a370d9e2f15d91975e287bc966274cf545a46303ad5e189058ae0ea4",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_10/总体焦虑水平及干扰程度量表_scored.json": "2dad214190cd83d1fbdb28251d0262f8d42680206077bf88d80fc4975cbad201",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r04/session_10/metadata.json": "132d8094ce74976e194079f379015233774801ff290402cd0f308d3013e8798a",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_10/总体抑郁水平及干扰程度量表_answered.jsonl": "a0efe1b5e42e32d22ce0ee58120495817e3cff730535d1c90d7ed8b662c640bf",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_10/总体焦虑水平及干扰程度量表_answered.jsonl": "4e9ae08a36624a9fbfebea4dcf48b22397dc75ff8a408b6f0b56ada8d56ffbdf",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_10/总体抑郁水平及干扰程度量表_scored.json": "97fd843757ee9933db43887cc76fd734999b61233cbe4213869068567a0ba1d2",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_10/总体焦虑水平及干扰程度量表_scored.json": "805af34eb4e3480c5e7653c66db1bb2d7653ae74feed163a413344470ef31f57",
+    "/data/zyli/CODE/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/repeat_scale_eval/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02/Counsel-XFH-G6-MOD/r05/session_10/metadata.json": "211a8d117987e66085a9955a3b9457a94a8f95e592b5e986840ed9d9f6dbd92f",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12/archive_manifest.json": "19040e01b50368eeb20b1f16254aed7dd39d4e46ef3e3bb2841559e7daffeb53",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12-1025-01_summary.json": "8d10605bc126663254691a35a08f1d279b536da3f5702e5682abc5fa91c5e964",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12-1025-02_summary.json": "5a613fc1f1893a2d172992f687165eaa66997e29e3b46eae39a28be7560d9bb0",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12-1025-03_summary.json": "972c80f0e11e51a62148239c0687b4d9827c851bcde222ccf214a46d9e950a2b",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12-1025-04_summary.json": "f3ef793e3f73507a1fb3324fe5da22ffd368daa18e4e988ea822d2628a964437",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G1-MOD--cbt-progressive-d--pilot-session12-1025-05_summary.json": "abe8a1e2e8ebb54d1344d2e9358d5e94f0a5039be8bc91673090edd6b15cdd14",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12/archive_manifest.json": "6bf747a9f2233d4a0e1e29b5a80996783db7a6f779e2e27cc866f59b32d8a6b4",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12-1025-01_summary.json": "a11e593eeb1473de871fce09bd78090038a033096de56f078c5578e5be7ddcd8",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12-1025-02_summary.json": "2e77dfb1963e52af477b8ffb6e8c356439c806948eb4b1860ea0ce7ed7d1792c",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12-1025-03_summary.json": "9749209e1a74bfc83cc3f766de764ffb74c8806ebc3c68a3e8a1eb342657d7c1",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12-1025-04_summary.json": "0c838b5b4bb9b7b9f9d7f56474353262daa13185ff1f7a8878559d7369277058",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G2-MOD--cbt-legacy--pilot-session12-1025-05_summary.json": "2d54a7b12f1fbe2ceda3f9890c9cf3008f4ae8f6c3a70fc97b5219d06c3c69bc",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12/archive_manifest.json": "18af7bbe597d1bb15eb24d1f98fbf373e64d9a7e08fb062e031decfbac1b1296",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12-1025-01_summary.json": "987f97ae57db52da8acaeddf3e7019a89c1c66d6b25b0fb82054c188d213dd8a",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12-1025-02_summary.json": "148156935c631b71bf8c2e365b395c3e9037647b09565dfa6c41a3fc48d37229",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12-1025-03_summary.json": "5dd76a152597c2f5457bc6f018ba5cebb05d5afc9f51453236b97905be4d26f6",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12-1025-04_summary.json": "2de3373886f0bb610f73eb85d2487d09679e3fabab59c2f05af98b7022f5a94f",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G3-MOD--cbt-legacy--pilot-session12-1025-05_summary.json": "ff8108ec8683dea958cc5fa01adfc906e514388565f195a4cce44ea5aa086727",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12/archive_manifest.json": "f70789993fed1a1ae7258256f1857d3c2a32c808e46376e10ad0476438198c54",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12-1025-01_summary.json": "0639badecb4646b4235df127365a0b02042220675f8c31c88ca5519d3f07b405",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12-1025-02_summary.json": "c067cf6a1f86d7efc2434877a5485ba6f587f9522a941e39f07b4871ce31eeea",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12-1025-03_summary.json": "75501b54aef4082eeb8e1f9b25907ff60357a3f0c5f6198085a5f49390559230",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12-1025-04_summary.json": "9ea03ba24687a37539ecab51534ae0f060479417d1860bea400cb1566e4ae68b",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G4-MOD--cbt-progressive-d--pilot-session12-1025-05_summary.json": "f2c521d2389819b4510e3ad7762fb9babccfb52dec785aeece1fc071d3ac49be",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12/archive_manifest.json": "eb02e1d394fa5b294a2dc4178d7fddbece8242c15e4a9e178de5bf5c8257c853",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12-1025-01_summary.json": "40b522e68587d2dd681e7024f234b0d859daacb5c576fc616118fb19858250a0",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12-1025-02_summary.json": "6d6ea941b1f4822617cdd408e153e5a6d39bb28ea3589c36e4b0f46ddc81e6ed",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12-1025-03_summary.json": "53bcc4ec565bc4356c713cd5e097e91535049ec0c61b6bcd0e84d1a9445478f7",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12-1025-04_summary.json": "086a34c6e89424b2afdecdd11f51bd9968f3ddafbcd38db9403cc7ef4cab4f5a",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G5-MOD--cbt-legacy--pilot-session12-1025-05_summary.json": "b1ecd56016a45a1e2bf576579b0b60d3e9c3722fd03e34a3251a68aa7da1098c",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-01_summary.json": "79f5be7a1b0c083712e62922ff23173dcb6dd1647f22e5cc3079436896293c47",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-03_summary.json": "086651db660d76cb4042956cc9e22322447fe2d6821777215c955dca1c05fa49",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-04_summary.json": "c37daf1a2a65e0e1fdc8a8846dfa386a855f8467ee1229afacf9324c425496c3",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-05_summary.json": "727e5422872abe81fb58551bda78aff1369e576362ccac6704e29530331b3dba",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12/archive_manifest.json": "09b49629630f4f4361731c3f242507449626dcaac30f763de413c8e2f696b88b",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12-1025-01_summary.json": "5fc445874c22ed5e6e3a63475ace0a1e4a9d128181387b0fff8d20bb6b70fca6",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12-1025-02_summary.json": "d99c6e0ba4b1b6cadfff842328f4d85b23f17b22932b0a8df1a3712235af4122",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12-1025-03_summary.json": "52e778621046c8aa6b4a641ab9fa37fe801aff5da4ac1a5ac0625012220a6b8f",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12-1025-04_summary.json": "93d170e3dedee8100e0cdabb997ad0be8a8b0ea3a4decbe1ff62fc337e06edc5",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G7-MOD--cbt-progressive-d--pilot-session12-1025-05_summary.json": "62e03c0a78440b749392157dd10917c43491746634cb2ac51f4edd39a57a2767",
+    "/home/zyli/generative_agents-2/results/archive/1025/batch-1025-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12/archive_manifest.json": "baf980d125c03a69c9fb26380acd54c75dd1d00dcd08be809e2f0a20b671ab07",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12-1025-01_summary.json": "489f604201f9467266c81d5b88717a66e6a6e43ad4090924f1811cf5d91aa893",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12-1025-02_summary.json": "d96535ac936e232821d829f6a0e8b2b7071ac5d7ede2c0da2478e73457e6d8b7",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12-1025-03_summary.json": "641816db169896fb5316a898742e35b11db18f4e96e1a613e0f4b16d1aa0b00d",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12-1025-04_summary.json": "3ae3e45319aa756dd62c769a6174955b6ecacb145d150cc34e8a44b051f9f5bf",
+    "/home/zyli/generative_agents-2/results/experiment_data/reports/repeat-Counsel-XFH-G9-MOD--cbt-legacy--pilot-session12-1025-05_summary.json": "18470bf404d72f7897af42cd77076d17ca0a4af16eaf2206059d94a399c8fb69"
+  },
+  "recovery_source_sha256": "9130afd76481ab69a6f01c4c986da97b2449f170ffb56f6a1248eb6ed228d384",
+  "native_cleanup_after_route_verification": true,
+  "estimated_additional_cny": [
+    1,
+    2
+  ],
+  "estimated_minutes": [
+    30,
+    60
+  ],
+  "prepared_at": "2026-10-26T13:00:37.225482+00:00",
+  "answer_scales_to_generate": 17,
+  "answer_scales_retained": 3,
+  "scoring_targets": 20,
+  "earlier_units_retained": 35,
+  "preflight_at_execute": {
+    "at": "2026-10-26T13:01:02.929157+00:00",
+    "local": {
+      "at": "2026-10-26T13:01:02.514147+00:00",
+      "status": "passed",
+      "services": [
+        {
+          "port": 18000,
+          "pid": 347019,
+          "gpu": 2,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18000",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-af44f7a1553b6985",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18002,
+          "pid": 347469,
+          "gpu": 4,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18002",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-ac6d4f65d6456ff8",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18004,
+          "pid": 347485,
+          "gpu": 7,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/Qwen3-8B",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "qwen3-8b-vllm",
+            "--port",
+            "18004",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.94",
+            "--max-model-len",
+            "32768"
+          ],
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-a1d21b7d468d35c8",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18001,
+          "pid": 829841,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18001",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-a4635a17096b69de",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18003,
+          "pid": 829866,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18003",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-901d8ac8c4914f8b",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        },
+        {
+          "port": 18005,
+          "pid": 829889,
+          "gpu": 3,
+          "command": [
+            "/data/tanhao/envs-packed/vllm/bin/python",
+            "-m",
+            "vllm.entrypoints.cli.main",
+            "serve",
+            "/data/zyli/MODEL/bge-m3",
+            "--host",
+            "127.0.0.1",
+            "--served-model-name",
+            "bge-m3-vllm",
+            "--port",
+            "18005",
+            "--dtype",
+            "half",
+            "--gpu-memory-utilization",
+            "0.12",
+            "--max-model-len",
+            "8192",
+            "--runner",
+            "pooling",
+            "--convert",
+            "embed"
+          ],
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793019662,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-89f596a0d0806712",
+                "object": "model_permission",
+                "created": 1793019662,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "environment": {
+            "HF_HUB_OFFLINE": "1",
+            "TRANSFORMERS_OFFLINE": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "TOKENIZERS_PARALLELISM": "false",
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "VLLM_CACHE_ROOT": "/home/zyli/generative_agents-2/.vllm/1024/cache",
+            "TORCHINDUCTOR_CACHE_DIR": "/home/zyli/generative_agents-2/.vllm/1024/torchinductor"
+          }
+        }
+      ]
+    },
+    "deepseek_models_http_status": 200,
+    "tls_verified": true,
+    "paid_preflight_calls": 0,
+    "free_gib": 164.50762557983398
+  },
+  "pid": 972758,
+  "started_at": "2026-10-26T13:01:02.930595+00:00",
+  "evaluation_exit_code": 0,
+  "cleanup_command": [
+    "/data/zyli/conda/envs/llm-depression/bin/python",
+    "runshells/simulation/scales/run_archived_repeat_scale_eval.py",
+    "--archive-results-root",
+    "results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12",
+    "--condition",
+    "Counsel-XFH-G6-MOD",
+    "--original-summary",
+    "results/archive/1025/batch-1025-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12/experiment_data/reports/batch-1025-02-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12_summary.json",
+    "--labels",
+    "auto",
+    "--repeat",
+    "10",
+    "--intermediate-scale-repeats",
+    "5",
+    "--name",
+    "repeat-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1025-02",
+    "--max-parallel",
+    "6",
+    "--require-controller-manifest",
+    "--resume-partial",
+    "--report-only",
+    "--cleanup-completed-artifacts"
+  ],
+  "finished_at": "2026-10-26T14:00:05.410826+00:00",
+  "archive_verified": true
+}

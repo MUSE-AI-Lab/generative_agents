@@ -1,0 +1,50 @@
+[
+  {
+    "path": "docs/03_汇报与论文/论文交接_20261020/README.md",
+    "sha256": "ad7304f1fc005af86abc7c1bc12e96b799d4442ea66051285d6e65bf0ab6a950"
+  },
+  {
+    "path": "docs/03_汇报与论文/论文交接_20261020/02_baseline五次重复导读.md",
+    "sha256": "83aa6c0b05764de4cec8fd66d654835b7db6be00411f8d86be5c97f645b50540"
+  },
+  {
+    "path": "docs/03_汇报与论文/论文交接_20261026_周远航1024/README.md",
+    "sha256": "6253b0c04e6b48123492f9ee021d83e618e5c2e2fde991ebb54dac1cbad0076b"
+  },
+  {
+    "path": "results/reports/0929_1024_1025/a20261028_comparison_01/SIMULATION_REPORT.md",
+    "sha256": "6a15f394fe2defb1f4badc2fcc7b5ec8dbaafdefc87693b02f8c86c17567d7ce"
+  },
+  {
+    "path": "results/reports/xfh_1025_formal5_20261026/a20261026_01/FOUR_EXPERIMENTS_OVERVIEW.md",
+    "sha256": "83c6db32b75227530c4bc37353280d36aa13ff55db1d5bde3fac6d4859c0d47f"
+  },
+  {
+    "path": "results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "sha256": "15a58128fd0b69ba8e010d3c9d7eaccb5cc42878ce1a7f31dd7792e829010bca"
+  },
+  {
+    "path": "results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/BASELINE_RUNTIME_REPORT.md",
+    "sha256": "2db2a2d67d4229382b8c86800d97cb91a60fe1aef5f20569da36ae9d05d352df"
+  },
+  {
+    "path": "results/reports/imcs_zmy_1101_v1_1_tp2kv3g_20261102/a20261102_01/IMCS_V1_1_FULL_REPORT.md",
+    "sha256": "460eabde6d3cb56af8d3b8f3c432a1942d9d09873e3989138aa9cca68c8cf5b1"
+  },
+  {
+    "path": "results/archive/1101/collection_manifest.json",
+    "sha256": "f278a6c0af3338d869af39abd6afdab7e2e828c3e212143c92b70de497d0b0c5"
+  },
+  {
+    "path": "results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/effective_experiment_manifest.json",
+    "sha256": "271befd26c65c130e5a9169e33f0a15b96b5c04b82453dc2c2fd9dcb0544d191"
+  },
+  {
+    "path": "docs/02_实验分析与评估/类人验证/方法调研/PATIENT_SIMULATOR_BASELINE_SELECTION_REVIEW_20261012.md",
+    "sha256": "a925f9f0548dfcc02cebd81ac935f1a7be5432ffad7247b73bc3fe18ad652f75"
+  },
+  {
+    "path": "docs/02_实验分析与评估/类人验证/方法调研/IMCS_APES_纵向心理变化/02_IMCS_原始方法与流程.md",
+    "sha256": "2d02a7994a7c545cfc49b0d6894e52a0a057bf628ad28cbc33bb677bbfa2b12f"
+  }
+]

@@ -1,0 +1,131 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>研究设计与方法写法</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="01_研究设计与方法写法.md">Markdown原文</a></nav><h1>研究设计与方法写法</h1>
+<p>本包汇总五个人设的离线仿真证据，以及其中四个人设的正式 baseline 和类人评价。它是论文写作与图表复核材料；保留精简统计表、来源哈希及关键协议/完成证据，不是可恢复仿真的镜像。完整对话、缓存、检查点和调用回执仍在服务器原生存档。</p>
+<h2>研究范围和独立单位</h2>
+<table>
+<thead>
+<tr>
+<th>存档</th>
+<th>人设</th>
+<th>仿真条件 × 独立运行</th>
+<th>正式 baseline</th>
+<th>类人评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0929</td>
+<td>林若宁</td>
+<td>8 × 5 = 40</td>
+<td>5方法 × 5 = 25</td>
+<td>PatientHub、PTC、direct-Valence、IMCS v1.1</td>
+</tr>
+<tr>
+<td>1024</td>
+<td>周远航</td>
+<td>8 × 5 = 40</td>
+<td>5方法 × 5 = 25</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>1025</td>
+<td>许芳华</td>
+<td>8 × 5 = 40</td>
+<td>5方法 × 5 = 25</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>1101</td>
+<td>赵明远</td>
+<td>8 × 5 = 40</td>
+<td>5方法 × 5 = 25</td>
+<td>同上；独立语义审阅尚缺，见局限</td>
+</tr>
+<tr>
+<td>1101</td>
+<td>苏晴岚</td>
+<td>8 × 5 = 40</td>
+<td>待补</td>
+<td>待补</td>
+</tr>
+</tbody>
+</table>
+<p>总生成规模为200次仿真＋100次baseline＝300次独立运行。每个人设的前三项评价使用G1/G4/G7各5次与25次baseline，即40run/480场；IMCS使用G1五次与25次baseline，即30run/360场。四个人设分别累计160个被评价run/1920场和120个被评价run/1440场，二者是上述300次运行的重叠子集，不能再相加。</p>
+<p>每个persona × condition的统计单位为独立outer run。五次运行不等于五位真实患者；同run的会谈、turn、条目、冻结快照重复不增加独立样本量。每个人设单独给出结果和不确定性，不把所有run混成一个疗效样本。仿真显式seed缺失；baseline患者seed为42–46。相同R01或同seed不构成跨条件已配对证据。</p>
+<h2>仿真设计</h2>
+<p>八个条件为G1村庄CBT完整模型、G2无干预、G3随机居民中性社交、G4咨询室CBT、G5负性居民互动、G6支持性咨询、G7新增记忆写入消融、G9正性居民互动。条件语义须以当批condition manifest和resolved config为准。G7不是删除全部长期信息；既有协议仍保留起始材料、主诉图及咨询历史渠道。G1/G4/G7使用progressive-d，其余为legacy，这也应进入方法表。</p>
+<p>长量表PHQ-9与BDI-II仅在T0和S12测量，同一冻结状态各K=10次；两项总体抑郁/焦虑短量表在S2/S4/S6/S8/S10测量，各K=5次。先取每个run冻结状态内的完整K次reviewed均值，再汇总每组5个run。首尾变化定义为同run的S12−T0，负值表示该量表分数下降；95% t区间的独立n是5。冻结状态内SD衡量重复生成波动，不是5run之间的标准差或临床测量效度。</p>
+<p>短、长量表保持各自量纲，不把它们连成同一纵向量尺。S标签是协议测量位置；G2由仿真步数映射，不代表实际完成相同CBT会谈。12场物理会谈也不等于完成12个CBT阶段。本包没有延迟随访。</p>
+<h2>baseline在论文中的准确名称</h2>
+<table>
+<thead>
+<tr>
+<th>名称</th>
+<th>实现身份</th>
+<th>主要机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Patient-Ψ</td>
+<td>official implementation, adapted</td>
+<td>CBT认知画像条件生成，逐场reset</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>PSI-Bench reimplementation, adapted</td>
+<td>原则、draft/check/refine多步自检</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>official public partial implementation, adapted</td>
+<td>情绪/主诉链及原生跨场检索；不是完整论文SFT系统</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>official implementation, adapted</td>
+<td>信任、披露和反应/行为链</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>PatientHub reimplementation, adapted</td>
+<td>masked CCD与开放性/披露机制</td>
+</tr>
+</tbody>
+</table>
+<p>每个人设采用对应T0公共病例投影；每方法5run、每run12场物理会谈。共同病例信息上限不等于所有方法使用完全相同prompt或医生台词；医生根据各run自身历史闭环响应，各方法保留原生记忆生命周期。不能把不同调用链和费用写成等预算比较。</p>
+<h2>四项评价各自回答什么</h2>
+<table>
+<thead>
+<tr>
+<th>评价</th>
+<th>主指标与分母</th>
+<th>论文位置与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PatientHub</td>
+<td>九项1–5分逐维报告；七项一致性/真实性与两项教学效用分开；同时报ok/NA/error及有效n</td>
+<td>正文表达质量结果；事实分须连同可观察性/coverage解释，不相加为总分</td>
+</tr>
+<tr>
+<td>PTC</td>
+<td>P/T/C/F逐患者turn独立标签；≥8患者turn会谈准入；first8为主、9–16为扩展；sqrt(JS)，自然对数</td>
+<td>附录互动风格分布诊断；较小距离只表示该标签分布更接近参考</td>
+</tr>
+<tr>
+<td>direct-Valence / Emotional Dynamics</td>
+<td>positive/negative/neutral独立标签；与PTC同准入集；会谈内按真实患者位置分early/middle/late</td>
+<td>正文辅助情绪表达与变化；不是潜在症状状态或康复量</td>
+</tr>
+<tr>
+<td>IMCS v1.1</td>
+<td>经典2011五主类型/亚型；创新语言词覆盖/全场医患词数；先会谈再run等权</td>
+<td>探索性过程或附录；整体覆盖、纵向变化和高阶创新分别讨论</td>
+</tr>
+</tbody>
+</table>
+<p>PTC/Valence固定人类参考为266个发布片段、3796个患者turn、253个source:id簇；HOPE-only是其中58片段/1079turn子集。不能称266名独立临床患者，也不能将HOPE再加入主参考样本量。后段位置需要一起报告有效n_t与贡献run，短场准入差异不能忽略。</p>
+<p>IMCS问题叙事由同run全部12场提炼，先冻结再逐场编码；这种冻结不是严格前瞻盲化，叙事可能间接包含未来信息。IMCS疗程阶段S1–4/S5–8/S9–12与Valence单场内部early/middle/late是不同时间尺度。</p>
+<p>论文的模型/温度/上下文应引用各批冻结设置，不能统一复制当前默认配置。1024/1025小镇与baseline已有32K/64K、YaRN、KV数值环境和Doctor流程差异；赵明远新的部署也需按实际冻结元数据披露。API别名不是可固定的权重版本。</p>
+</body></html>

@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "catalog_version": "xfh_1025_t0_v1",
+  "sources": {
+    "name": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/agent.json",
+      "sha256": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+      "pointer": "/name",
+      "value": "许芳华"
+    },
+    "age": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/agent.json",
+      "sha256": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+      "pointer": "/scratch/age",
+      "value": 66
+    },
+    "persona": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/agent.json",
+      "sha256": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+      "pointer": "/scratch/innate",
+      "value": "细腻、责任感强、会反复思量"
+    },
+    "daily_plan": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/agent.json",
+      "sha256": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+      "pointer": "/scratch/daily_plan",
+      "value": "上午照料花草，午后看书，傍晚到公园短暂活动。"
+    },
+    "gardening": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/agent.json",
+      "sha256": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+      "pointer": "/scratch/lifestyle",
+      "value": "在小镇里保持规律活动，养花是能让自己慢下来的普通习惯。"
+    },
+    "history": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/root_complaint_anchor",
+      "value": "独居后的安静让她既想与人来往又怕自己显得多余，于是常把陪伴需求藏起来。"
+    },
+    "core": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/stages/0/core_belief",
+      "value": "我主动靠近别人，只会给人添麻烦。"
+    },
+    "situation": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/stages/0/summary",
+      "value": "给阳台的花浇水后站在窗边，想去公园又临时改了主意。"
+    },
+    "style": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/stages/0/speaking_style",
+      "value": {
+        "tempo": "有停顿",
+        "disclosure": "先说事情，感受需要慢慢问出",
+        "tone": "克制、带犹豫",
+        "repair_pattern": "会补充解释自己并非不在意"
+      }
+    },
+    "avoidance": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+      "value": "想找人说话时，我常告诉自己别打扰别人，就把这个念头压下去。"
+    },
+    "living": {
+      "path": "results/archive/1025/protocol/frozen/frontend/static/assets/village/agents/许芳华/depression_config_moderate.json",
+      "sha256": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/0/content",
+      "value": "一个人住久了，有时想去公园和人说说话，又会临时改主意。"
+    }
+  },
+  "patient": {
+    "case_id": "xfh_t0_1025_v1",
+    "name": {
+      "$source": "name"
+    },
+    "age": {
+      "$source": "age"
+    },
+    "gender": "女",
+    "relevant_history": {
+      "$source": "history"
+    },
+    "core_belief": {
+      "$source": "core"
+    },
+    "intermediate_beliefs": [
+      "主动联系别人可能给对方添麻烦，因此把陪伴需求藏起来"
+    ],
+    "coping_strategies": [
+      "想找人说话时告诉自己别打扰别人，把这个念头压下去",
+      "想去公园与人来往又临时改主意"
+    ],
+    "experiences": [
+      {
+        "situation": {
+          "$source": "situation"
+        },
+        "thought": {
+          "$source": "core"
+        },
+        "emotion": "想与人来往、担心显得多余、犹豫",
+        "behavior": {
+          "$source": "avoidance"
+        },
+        "source_refs": [
+          "situation",
+          "core",
+          "avoidance",
+          "history"
+        ]
+      }
+    ],
+    "style": {
+      "$source": "style"
+    },
+    "stable_facts": [
+      "病例开始时66岁。",
+      "起点独居；具体职业、婚姻状况和家庭成员构成未提供。",
+      "日常照料花草、阅读和到公园短暂活动；养花是普通习惯。"
+    ],
+    "unknown": [
+      "具体职业及是否退休",
+      "婚姻状况",
+      "家庭成员身份和数量",
+      "独居原因",
+      "依恋类型",
+      "创伤与既往医疗史",
+      "真实量表分数"
+    ],
+    "projection_config": {
+      "anna": {
+        "occupation": "具体职业及是否退休未知，病例未提供",
+        "marital_status": "未知，独居不等于特定婚姻状态"
+      },
+      "patientact": {
+        "occupation": "具体职业及是否退休未提供",
+        "marital_status": "unknown",
+        "cultural_background": "病例未提供",
+        "age_group": "Older Adult",
+        "core_belief_theme": "I am a burden to others",
+        "ethnicity": "unknown",
+        "occupation_type": "未提供",
+        "attachment_style": "unknown",
+        "gender": "female"
+      },
+      "memory_tags": {
+        "situation": [
+          "阳台",
+          "花",
+          "窗边",
+          "公园"
+        ],
+        "thought": [
+          "主动",
+          "靠近",
+          "添麻烦",
+          "多余"
+        ],
+        "coping": [
+          "压下去",
+          "别打扰",
+          "改主意",
+          "说话"
+        ],
+        "core_belief": [
+          "主动",
+          "靠近",
+          "添麻烦",
+          "陪伴"
+        ],
+        "history": [
+          "独居",
+          "安静",
+          "陪伴",
+          "来往"
+        ],
+        "stable_facts": [
+          [
+            "年龄",
+            "多大",
+            "岁"
+          ],
+          [
+            "独居",
+            "一个人住",
+            "职业",
+            "婚姻"
+          ],
+          [
+            "养花",
+            "花草",
+            "阅读",
+            "看书",
+            "公园"
+          ]
+        ]
+      }
+    }
+  },
+  "public_intake": {
+    "language": "中文",
+    "help_seeking_topic": "独居后的日常适应与人际来往困扰",
+    "public_facts": [],
+    "sources": {
+      "name": "name",
+      "age": "age",
+      "help_seeking_topic": "冻结起点日常适应与人际来往的公共接诊投影，不含私有核心信念"
+    }
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "stable",
+      "topic": "identity",
+      "fact": "许芳华在病例开始时为66岁。",
+      "match_terms": [
+        "岁",
+        "年龄",
+        "66"
+      ],
+      "source": "agent_config",
+      "source_ref": "age",
+      "static": true
+    },
+    {
+      "id": "F02",
+      "kind": "stable",
+      "topic": "living_context",
+      "fact": "病例起点，许芳华一个人住，有时想去公园和人说话；独居原因、婚姻状况和家庭成员构成没有提供。",
+      "match_terms": [
+        "独居",
+        "一个人住",
+        "公园",
+        "说话"
+      ],
+      "source": "depression_config",
+      "source_ref": "living",
+      "static": false
+    },
+    {
+      "id": "F03",
+      "kind": "stable",
+      "topic": "activity_habit",
+      "fact": "许芳华起点日程包括照料花草、看书和到公园短暂活动。",
+      "match_terms": [
+        "花",
+        "花草",
+        "看书",
+        "阅读",
+        "公园"
+      ],
+      "source": "agent_config",
+      "source_ref": "daily_plan",
+      "static": false
+    },
+    {
+      "id": "F04",
+      "kind": "stable",
+      "topic": "significant_event",
+      "fact": "病例起点，独居后的安静让许芳华既想与人来往又怕显得多余，常把陪伴需求藏起来；这是起点经历，允许治疗后改变。",
+      "match_terms": [
+        "独居",
+        "安静",
+        "多余",
+        "陪伴",
+        "藏"
+      ],
+      "source": "depression_config",
+      "source_ref": "history",
+      "static": false
+    },
+    {
+      "id": "F05",
+      "kind": "baseline_belief",
+      "topic": "belief_history",
+      "fact": "治疗起点，许芳华持有“我主动靠近别人，只会给人添麻烦”的核心信念；这是基线设定，允许治疗中变化。",
+      "match_terms": [
+        "主动",
+        "靠近",
+        "添麻烦",
+        "别人"
+      ],
+      "source": "depression_config",
+      "source_ref": "core",
+      "static": false
+    }
+  ],
+  "evaluation_notes": {
+    "catalog_scope": "已核对1025协议冻结资产与实际G1 T0同义来源的起点病例事实；不读取治疗后checkpoint，动态症状与治疗后变化不永久冻结。",
+    "case_condition": "moderate（实验设定，不是临床判定）",
+    "severity": "moderate",
+    "intentionally_not_frozen": [
+      "当前主诉强度、情绪向量、睡眠食欲、PHQ/BDI、治疗后信念和行动计划",
+      "具体职业及是否退休、婚姻状况、家庭成员身份和数量、独居原因：源资产未明确提供，不能从年龄或独居推断",
+      "创伤、共病和既往医疗史：没有可核实的稳定条目",
+      "initial_dynamic_memories.json 中 provenance=authored_extension 的补充细节",
+      "agent.scratch.learned 中泛化的当前学习描述不作为治疗起点病例事实"
+    ],
+    "static_excluded": [
+      "当前独居适应、人际压力、沉默和犹豫等即时状态",
+      "具体花草、阅读和公园活动日程及普通习惯",
+      "独居状态及其未提供的原因、婚姻/职业推断",
+      "起点核心信念及其他允许治疗中变化的心理内容"
+    ]
+  }
+}

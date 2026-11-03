@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "personas": 5,
+  "independent_outer_runs": 200,
+  "n_per_persona_group": 5,
+  "snapshot_scale_cells": 2800,
+  "long_scale_K": 10,
+  "short_scale_K": 5,
+  "api_calls": 0,
+  "source_hashes": 440,
+  "output_rows": {
+    "simulation_outcomes_long": 2800,
+    "simulation_endpoint_summary": 80,
+    "simulation_run_validation": 200,
+    "simulation_measurement_stability_summary": 160,
+    "simulation_item_changes_by_run": 6000,
+    "simulation_trajectory_summary": 560,
+    "simulation_condition_semantics": 40,
+    "simulation_recovery_lineage": 3,
+    "source_files_sha256": 440
+  },
+  "command": "scripts/analysis/export_paper_handoff_simulation_20261103.py --out-dir /tmp/paper_handoff_sim_v2",
+  "code_sha256": "f577f7a0872e1574609c30ff2f00ff4e0b1e5be057abfd5070eac7f6a5168b1f",
+  "note": "No cross-persona pooling; 1101 uses authoritative recovered summaries, original errors retained in lineage. 0929 current hashes only, no same-format frozen per-group receipt."
+}

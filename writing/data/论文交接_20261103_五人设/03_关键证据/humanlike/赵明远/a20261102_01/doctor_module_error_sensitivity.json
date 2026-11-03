@@ -1,0 +1,171 @@
+[
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "factual_consistency",
+    "sensitivity": {
+      "mean": 4.769318181818182,
+      "ci_low": 4.738636363636363,
+      "ci_high": 4.8,
+      "n_outer_runs": 4,
+      "min": 4.7272727272727275,
+      "max": 4.8
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "self_consistency",
+    "sensitivity": {
+      "mean": 4.725378787878787,
+      "ci_low": 4.625,
+      "ci_high": 4.801136363636363,
+      "n_outer_runs": 4,
+      "min": 4.583333333333333,
+      "max": 4.818181818181818
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "psychological_alignment",
+    "sensitivity": {
+      "mean": 4.958333333333333,
+      "ci_low": 4.874999999999999,
+      "ci_high": 5.0,
+      "n_outer_runs": 4,
+      "min": 4.833333333333333,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "naturalness",
+    "sensitivity": {
+      "mean": 4.625,
+      "ci_low": 4.458333333333334,
+      "ci_high": 4.791666666666666,
+      "n_outer_runs": 4,
+      "min": 4.416666666666667,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "emotional_depth",
+    "sensitivity": {
+      "mean": 4.708333333333334,
+      "ci_low": 4.500000000000001,
+      "ci_high": 4.875,
+      "n_outer_runs": 4,
+      "min": 4.416666666666667,
+      "max": 4.916666666666667
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "appropriate_resistance",
+    "sensitivity": {
+      "mean": 4.729166666666667,
+      "ci_low": 4.520833333333334,
+      "ci_high": 4.875000000000001,
+      "n_outer_runs": 4,
+      "min": 4.416666666666667,
+      "max": 4.916666666666667
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "absence_of_self_curing",
+    "sensitivity": {
+      "mean": 4.6875,
+      "ci_low": 4.500000000000001,
+      "ci_high": 4.812499999999999,
+      "n_outer_runs": 4,
+      "min": 4.416666666666667,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "feedback_quality",
+    "sensitivity": {
+      "mean": 4.812499999999999,
+      "ci_low": 4.770833333333333,
+      "ci_high": 4.833333333333333,
+      "n_outer_runs": 4,
+      "min": 4.75,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "patienthub",
+    "metric": "learning_opportunities",
+    "sensitivity": {
+      "mean": 4.812499999999999,
+      "ci_low": 4.770833333333333,
+      "ci_high": 4.833333333333333,
+      "n_outer_runs": 4,
+      "min": 4.75,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "ptc",
+    "metric": "Eeyore_first8_js",
+    "sensitivity": {
+      "mean": 0.45190993290554793,
+      "ci_low": 0.4423551866340709,
+      "ci_high": 0.4602656976291202,
+      "n_outer_runs": 4,
+      "min": 0.43842376917902093,
+      "max": 0.46299813353626534
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "ptc",
+    "metric": "HOPE_first8_js",
+    "sensitivity": {
+      "mean": 0.5068421423957512,
+      "ci_low": 0.5033800597371317,
+      "ci_high": 0.510195657211509,
+      "n_outer_runs": 4,
+      "min": 0.5015424940204544,
+      "max": 0.5114985575358542
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "valence",
+    "metric": "Eeyore_first8_js",
+    "sensitivity": {
+      "mean": 0.21863406279084435,
+      "ci_low": 0.17148445845166443,
+      "ci_high": 0.2657836671300243,
+      "n_outer_runs": 4,
+      "min": 0.16248749503849172,
+      "max": 0.27846605582875983
+    }
+  },
+  {
+    "group": "anna_base",
+    "kind": "valence",
+    "metric": "HOPE_first8_js",
+    "sensitivity": {
+      "mean": 0.2753736579209515,
+      "ci_low": 0.23574325170072874,
+      "ci_high": 0.3150040641411742,
+      "n_outer_runs": 4,
+      "min": 0.22124448881494005,
+      "max": 0.32360306523713084
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-26T04:46:12.220136+00:00",
+  "results": {
+    "patienthub": {
+      "phase": "judging_complete",
+      "at": "2026-10-26T04:41:27.889207+00:00",
+      "status": "complete_with_errors",
+      "sessions": 480,
+      "aspect_status_counts": {
+        "ok": 4188,
+        "na": 119,
+        "error": 13
+      },
+      "budget": {
+        "settled_cny": 6.186526639999986,
+        "known_cost_cny": 6.186526639999986,
+        "unknown_cost_attempts": 0,
+        "inflight": {}
+      },
+      "generation_started": false
+    },
+    "ptc_valence": {
+      "mode": "executed",
+      "answers": 10500,
+      "halted": false
+    }
+  },
+  "generation_started": false
+}

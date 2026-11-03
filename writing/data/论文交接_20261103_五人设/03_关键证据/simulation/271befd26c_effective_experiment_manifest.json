@@ -1,0 +1,4640 @@
+{
+  "status": "complete",
+  "created_at": "2026-11-01T04:30:40.178159+00:00",
+  "batch_date": "1101",
+  "personas": {
+    "ZMY": "赵明远",
+    "SQL": "苏晴岚"
+  },
+  "severity": "MOD",
+  "reference": "results/archive/1025/protocol",
+  "reference_audit": {
+    "status": "passed",
+    "at": "2026-11-01T04:30:40.177568+00:00",
+    "reference_manifest": "/home/zyli/generative_agents-2/results/archive/1025/protocol/experiment_manifest.json",
+    "reference_manifest_sha256": "7a68758269ad12676790040aefeb55a224205dca7a77689ede72544e0d32e0aa",
+    "reference_status": "complete",
+    "historical_inventory_count": 447,
+    "historical_files_verified": 447,
+    "changed_paths": [
+      "data/config.json"
+    ],
+    "config_changed_fields": [
+      "agent.associate.embedding.load_balancing.ports",
+      "agent.think.llm.load_balancing.ports"
+    ],
+    "config_sha256": "ecccb3f7f409a09c1d1db1cd01a263573ca64583da3243dde1cfa8a65374ff8e",
+    "allowed_changes": "Only Qwen/BGE load_balancing.ports extend from three to six; base URLs unchanged",
+    "seed_note": "沿用1025：无显式seed，每轮全新状态；不将复评计为独立样本"
+  },
+  "independent_runs_expected": 80,
+  "independent_runs_per_persona": 40,
+  "independent_repeats_per_group": 5,
+  "groups": {
+    "ZMY:G1": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G1",
+      "condition_key": "Counsel-ZMY-G1-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G1",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G1-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G1-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G1.log",
+        "sha256": "9a7fea2fe32b9dd53e85dff1e72e10ace73e12ad2df5005cc1be47ac5fb4bef8"
+      },
+      "pid": 2972066,
+      "process_identity": {
+        "pid": 2972066,
+        "pgid": 2972066,
+        "starttime": "156778865",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T04:36:55.539240+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T04:36:55.490062+00:00",
+        "free_bytes": 154101747712,
+        "free_gib": 143.51843643188477
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 552957,
+          "pgid": 2972066,
+          "starttime": "159203017",
+          "state": "R"
+        },
+        {
+          "pid": 2972066,
+          "pgid": 2972066,
+          "starttime": "156778865",
+          "state": "S"
+        }
+      ],
+      "exit_code": 1,
+      "finished_at": "2026-11-01T11:21:23.117373+00:00",
+      "archive_verified": true,
+      "targeted_recovery": {
+        "manifest": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/ZMY_G1/recovery_manifest.json",
+        "status": "complete",
+        "original_outcome": {
+          "status": "failed",
+          "exit_code": 1,
+          "finished_at": "2026-11-01T11:21:23.117373+00:00",
+          "archive_verified": true
+        },
+        "new_independent_runs": 0,
+        "source_archive_unchanged_verified": true
+      },
+      "completion_basis": "original four valid repeats plus original repeat04 with verified recovery artifacts",
+      "recovery_results_root": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/ZMY_G1",
+      "recovery_exit_code": 0,
+      "effective_exit_code": 0,
+      "exit_code_note": "exit_code is the original shell outcome; recovery_exit_code/effective_exit_code describe the verified repaired result"
+    },
+    "SQL:G1": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G1",
+      "condition_key": "Counsel-SQL-G1-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G1",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G1-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G1-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G1.log",
+        "sha256": "6fa9a7c949975f44d1182e74e7106221493f24a7417e73d87b5199d75835607f"
+      },
+      "pid": 2972070,
+      "process_identity": {
+        "pid": 2972070,
+        "pgid": 2972070,
+        "starttime": "156778870",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T04:36:55.587128+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T04:36:55.543582+00:00",
+        "free_bytes": 154101743616,
+        "free_gib": 143.5184326171875
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 563853,
+          "pgid": 2972070,
+          "starttime": "159219582",
+          "state": "R"
+        },
+        {
+          "pid": 2972070,
+          "pgid": 2972070,
+          "starttime": "156778870",
+          "state": "S"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T11:23:55.519659+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G2": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G2",
+      "condition_key": "Counsel-ZMY-G2-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G2",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G2-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G2-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G2.log",
+        "sha256": "e132fe87d6cb660ebdd3e482a1c5f7092b159d017108d641ec4b4397c235bd15"
+      },
+      "pid": 2972074,
+      "process_identity": {
+        "pid": 2972074,
+        "pgid": 2972074,
+        "starttime": "156778874",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T04:36:55.631137+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T04:36:55.591139+00:00",
+        "free_bytes": 154101743616,
+        "free_gib": 143.5184326171875
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 2972074,
+          "pgid": 2972074,
+          "starttime": "156778874",
+          "state": "S"
+        },
+        {
+          "pid": 3955156,
+          "pgid": 2972074,
+          "starttime": "157976587",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T07:56:39.651357+00:00",
+      "archive_verified": true
+    },
+    "SQL:G2": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G2",
+      "condition_key": "Counsel-SQL-G2-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G2",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G2-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G2-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G2.log",
+        "sha256": "7037405eb14a49123c9dda7dd3246be33664f5aba46910dce122d24af44273cf"
+      },
+      "pid": 3955371,
+      "process_identity": {
+        "pid": 3955371,
+        "pgid": 3955371,
+        "starttime": "157977300",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T07:56:39.886459+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T07:56:39.653620+00:00",
+        "free_bytes": 292475207680,
+        "free_gib": 272.3887634277344
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 548510,
+          "pgid": 3955371,
+          "starttime": "159195925",
+          "state": "R"
+        },
+        {
+          "pid": 3955371,
+          "pgid": 3955371,
+          "starttime": "157977300",
+          "state": "S"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T11:19:53.732667+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G3": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G3",
+      "condition_key": "Counsel-ZMY-G3-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G3",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G3-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G3-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G3.log",
+        "sha256": "71777e5dc059cb04e4b79991587194e521ef659d344613d8cc6d0474b4d9356b"
+      },
+      "pid": 548710,
+      "process_identity": {
+        "pid": 548710,
+        "pgid": 548710,
+        "starttime": "159196708",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T11:19:53.969251+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T11:19:53.735217+00:00",
+        "free_bytes": 261040582656,
+        "free_gib": 243.11298751831055
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 548710,
+          "pgid": 548710,
+          "starttime": "159196708",
+          "state": "S"
+        },
+        {
+          "pid": 1533924,
+          "pgid": 548710,
+          "starttime": "160789496",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T15:45:27.885307+00:00",
+      "archive_verified": true
+    },
+    "SQL:G3": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G3",
+      "condition_key": "Counsel-SQL-G3-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G3",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G3-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G3-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G3.log",
+        "sha256": "fc9eea1e95c8e369e3e6b6799356548256a6983fbfee4b0f49ad633315130cd6"
+      },
+      "pid": 555540,
+      "process_identity": {
+        "pid": 555540,
+        "pgid": 555540,
+        "starttime": "159205628",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T11:21:23.172237+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T11:21:23.121665+00:00",
+        "free_bytes": 270066163712,
+        "free_gib": 251.51871490478516
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 555540,
+          "pgid": 555540,
+          "starttime": "159205628",
+          "state": "S"
+        },
+        {
+          "pid": 1486285,
+          "pgid": 555540,
+          "starttime": "160707465",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T15:31:48.561105+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G4": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G4",
+      "condition_key": "Counsel-ZMY-G4-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts",
+        "--counsel-room"
+      ],
+      "environment": {
+        "GROUP": "G4",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G4-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G4-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--counsel-room",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G4.log",
+        "sha256": "0cc32c7ff0ef6f072cd96f8bced5f0386216da83209be6379be99cf3f9d72792"
+      },
+      "pid": 564193,
+      "process_identity": {
+        "pid": 564193,
+        "pgid": 564193,
+        "starttime": "159220868",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T11:23:55.571411+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T11:23:55.523447+00:00",
+        "free_bytes": 279101693952,
+        "free_gib": 259.93370819091797
+      },
+      "process_group_identity_snapshot": [],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T14:42:24.933451+00:00",
+      "archive_verified": true
+    },
+    "SQL:G4": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G4",
+      "condition_key": "Counsel-SQL-G4-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts",
+        "--counsel-room"
+      ],
+      "environment": {
+        "GROUP": "G4",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G4-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G4-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--counsel-room",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G4.log",
+        "sha256": "db2348c35f83fe9bb52a2a24a90e8d737cfac2d98cd2d0d9ab2e1997f6729473"
+      },
+      "pid": 1309211,
+      "process_identity": {
+        "pid": 1309211,
+        "pgid": 1309211,
+        "starttime": "160411827",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T14:42:25.157938+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T14:42:24.936034+00:00",
+        "free_bytes": 262869794816,
+        "free_gib": 244.8165740966797
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 1309211,
+          "pgid": 1309211,
+          "starttime": "160411827",
+          "state": "S"
+        },
+        {
+          "pid": 2017854,
+          "pgid": 1309211,
+          "starttime": "161605824",
+          "state": "R"
+        }
+      ],
+      "exit_code": 1,
+      "finished_at": "2026-11-01T18:01:35.750086+00:00",
+      "archive_verified": true,
+      "targeted_recovery": {
+        "manifest": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/SQL_G4/recovery_manifest.json",
+        "status": "complete",
+        "original_outcome": {
+          "status": "failed",
+          "exit_code": 1,
+          "finished_at": "2026-11-01T18:01:35.750086+00:00",
+          "archive_verified": true
+        },
+        "new_independent_runs": 0,
+        "source_archive_unchanged_verified": true
+      },
+      "completion_basis": "original four valid repeats plus original repeat04 with verified recovery artifacts",
+      "recovery_results_root": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/SQL_G4",
+      "recovery_exit_code": 0,
+      "effective_exit_code": 0,
+      "exit_code_note": "exit_code is the original shell outcome; recovery_exit_code/effective_exit_code describe the verified repaired result"
+    },
+    "ZMY:G5": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G5",
+      "condition_key": "Counsel-ZMY-G5-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G5",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G5-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G5-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G5.log",
+        "sha256": "05b3017ee1ae2f5e56d7cd1e6ca03247829de7fda6352f77dd19580d06741390"
+      },
+      "pid": 1486569,
+      "process_identity": {
+        "pid": 1486569,
+        "pgid": 1486569,
+        "starttime": "160708172",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T15:31:48.612920+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T15:31:48.563802+00:00",
+        "free_bytes": 267966394368,
+        "free_gib": 249.56315231323242
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 1486569,
+          "pgid": 1486569,
+          "starttime": "160708172",
+          "state": "S"
+        },
+        {
+          "pid": 2322892,
+          "pgid": 1486569,
+          "starttime": "162120645",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T19:27:22.361432+00:00",
+      "archive_verified": true
+    },
+    "SQL:G5": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G5",
+      "condition_key": "Counsel-SQL-G5-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G5",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G5-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G5-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G5.log",
+        "sha256": "ddd4ce74bbe2e509c9c322e6339b7e26500db5db3a395109f3a8957542def224"
+      },
+      "pid": 1534266,
+      "process_identity": {
+        "pid": 1534266,
+        "pgid": 1534266,
+        "starttime": "160790105",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T15:45:27.936384+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T15:45:27.888239+00:00",
+        "free_bytes": 271236612096,
+        "free_gib": 252.60877990722656
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 1534266,
+          "pgid": 1534266,
+          "starttime": "160790105",
+          "state": "S"
+        },
+        {
+          "pid": 2357303,
+          "pgid": 1534266,
+          "starttime": "162181338",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-01T19:37:25.639169+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G6": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G6",
+      "condition_key": "Counsel-ZMY-G6-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G6",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G6-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G6-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G6.log",
+        "sha256": "8579d74777f1a2d9e64b5b326928d96e780c44af690031e0b1b6e960ef1d2f0e"
+      },
+      "pid": 2018294,
+      "process_identity": {
+        "pid": 2018294,
+        "pgid": 2018294,
+        "starttime": "161606904",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T18:01:35.930878+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T18:01:35.751991+00:00",
+        "free_bytes": 266648043520,
+        "free_gib": 248.33534240722656
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 2018294,
+          "pgid": 2018294,
+          "starttime": "161606904",
+          "state": "S"
+        },
+        {
+          "pid": 3712426,
+          "pgid": 2018294,
+          "starttime": "164361764",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T01:41:01.552657+00:00",
+      "archive_verified": true
+    },
+    "SQL:G6": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G6",
+      "condition_key": "Counsel-SQL-G6-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G6",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G6-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G6-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G6.log",
+        "sha256": "5b2c67b01d6e43c1dcb599a3aec04b70332377e0ada4211d619ce07af3c20ea6"
+      },
+      "pid": 2323167,
+      "process_identity": {
+        "pid": 2323167,
+        "pgid": 2323167,
+        "starttime": "162121569",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T19:27:22.578754+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T19:27:22.364174+00:00",
+        "free_bytes": 259122229248,
+        "free_gib": 241.3263816833496
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 2323167,
+          "pgid": 2323167,
+          "starttime": "162121569",
+          "state": "S"
+        },
+        {
+          "pid": 4004135,
+          "pgid": 2323167,
+          "starttime": "165729225",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T05:28:54.114193+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G7": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G7",
+      "condition_key": "Counsel-ZMY-G7-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G7",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G7-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G7-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G7.log",
+        "sha256": "4b40025cba6b4c96c39c95f42a98894b2ddb803ab5d938c468b4cb582e7a1ebd"
+      },
+      "pid": 2357403,
+      "process_identity": {
+        "pid": 2357403,
+        "pgid": 2357403,
+        "starttime": "162181880",
+        "state": "R"
+      },
+      "started_at": "2026-11-01T19:37:25.691531+00:00",
+      "disk_before_start": {
+        "at": "2026-11-01T19:37:25.641809+00:00",
+        "free_bytes": 264872964096,
+        "free_gib": 246.68217086791992
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 2357403,
+          "pgid": 2357403,
+          "starttime": "162181880",
+          "state": "S"
+        },
+        {
+          "pid": 3436748,
+          "pgid": 2357403,
+          "starttime": "163964507",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T00:34:41.095768+00:00",
+      "archive_verified": true
+    },
+    "SQL:G7": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G7",
+      "condition_key": "Counsel-SQL-G7-MOD--cbt-progressive-d--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "progressive",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G7",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G7-MOD--cbt-progressive-d--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G7-MOD--cbt-progressive-d--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "progressive",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G7.log",
+        "sha256": "15512a59be0827ff38474d268796e6e587cd8429ecc62c1954fd62160f9c0978"
+      },
+      "pid": 3437170,
+      "process_identity": {
+        "pid": 3437170,
+        "pgid": 3437170,
+        "starttime": "163965436",
+        "state": "R"
+      },
+      "started_at": "2026-11-02T00:34:41.255385+00:00",
+      "disk_before_start": {
+        "at": "2026-11-02T00:34:41.098025+00:00",
+        "free_bytes": 248294445056,
+        "free_gib": 231.2422218322754
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 3437170,
+          "pgid": 3437170,
+          "starttime": "163965436",
+          "state": "S"
+        },
+        {
+          "pid": 3857369,
+          "pgid": 3437170,
+          "starttime": "165712496",
+          "state": "R"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T05:26:00.724914+00:00",
+      "archive_verified": true
+    },
+    "ZMY:G9": {
+      "status": "complete",
+      "kbd": "ZMY",
+      "persona": "赵明远",
+      "variant": "zmy",
+      "group": "G9",
+      "condition_key": "Counsel-ZMY-G9-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G9",
+        "KBD": "ZMY"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-ZMY-G9-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-ZMY-G9-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/ZMY_G9.log",
+        "sha256": "809e6f93893f4e7fef4410f741b849574e81523d3726bdfede7c453ea7dd64c9"
+      },
+      "pid": 3712989,
+      "process_identity": {
+        "pid": 3712989,
+        "pgid": 3712989,
+        "starttime": "164363471",
+        "state": "R"
+      },
+      "started_at": "2026-11-02T01:41:01.605376+00:00",
+      "disk_before_start": {
+        "at": "2026-11-02T01:41:01.557308+00:00",
+        "free_bytes": 251479715840,
+        "free_gib": 234.20873641967773
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 3201746,
+          "pgid": 3712989,
+          "starttime": "165996513",
+          "state": "R"
+        },
+        {
+          "pid": 3712989,
+          "pgid": 3712989,
+          "starttime": "164363471",
+          "state": "S"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T06:13:18.036412+00:00",
+      "archive_verified": true
+    },
+    "SQL:G9": {
+      "status": "complete",
+      "kbd": "SQL",
+      "persona": "苏晴岚",
+      "variant": "sql",
+      "group": "G9",
+      "condition_key": "Counsel-SQL-G9-MOD--cbt-legacy--pilot-session12",
+      "command": [
+        "bash",
+        "runshells/run_batch_then_repeat_eval.sh",
+        "--config",
+        "data/config.json",
+        "--output-tag",
+        "pilot-session12",
+        "--cbt-controller",
+        "legacy",
+        "-n",
+        "5",
+        "-j",
+        "5",
+        "--no-followup",
+        "--archive-collection",
+        "1101",
+        "--cleanup-completed-artifacts"
+      ],
+      "environment": {
+        "GROUP": "G9",
+        "KBD": "SQL"
+      },
+      "launch_log": "results/logs/launch-1101-Counsel-SQL-G9-MOD--cbt-legacy--pilot-session12.log",
+      "archive_root": "results/archive/1101/batch-1101-Counsel-SQL-G9-MOD--cbt-legacy--pilot-session12",
+      "dry_run": {
+        "command": [
+          "bash",
+          "runshells/run_batch_then_repeat_eval.sh",
+          "--config",
+          "data/config.json",
+          "--output-tag",
+          "pilot-session12",
+          "--cbt-controller",
+          "legacy",
+          "-n",
+          "5",
+          "-j",
+          "5",
+          "--no-followup",
+          "--archive-collection",
+          "1101",
+          "--cleanup-completed-artifacts",
+          "--dry-run"
+        ],
+        "exit_code": 0,
+        "log": "results/archive/1101/protocol_attempt02/dry_run/SQL_G9.log",
+        "sha256": "404a4b6acdaa2d01d79af49643ea2bae2a147fb145938c24c0ae58cb60363c40"
+      },
+      "pid": 3865105,
+      "process_identity": {
+        "pid": 3865105,
+        "pgid": 3865105,
+        "starttime": "165713400",
+        "state": "R"
+      },
+      "started_at": "2026-11-02T05:26:00.895686+00:00",
+      "disk_before_start": {
+        "at": "2026-11-02T05:26:00.728686+00:00",
+        "free_bytes": 207364972544,
+        "free_gib": 193.1236801147461
+      },
+      "process_group_identity_snapshot": [
+        {
+          "pid": 3629882,
+          "pgid": 3865105,
+          "starttime": "167267597",
+          "state": "R"
+        },
+        {
+          "pid": 3865105,
+          "pgid": 3865105,
+          "starttime": "165713400",
+          "state": "S"
+        }
+      ],
+      "exit_code": 0,
+      "finished_at": "2026-11-02T09:45:11.877748+00:00",
+      "archive_verified": true
+    }
+  },
+  "environment": {
+    "ZMY": {
+      "EXP_DATE": "1101",
+      "KBD": "ZMY",
+      "SEVERITY": "MOD",
+      "SIM_TARGET_STEP": "72",
+      "EVAL_REPEAT": "10",
+      "EVAL_INTERMEDIATE_SCALE_REPEATS": "5",
+      "BATCH_EMBEDDING_BASE_URLS": "http://127.0.0.1:18001/v1,http://127.0.0.1:18003/v1,http://127.0.0.1:18005/v1,http://127.0.0.1:18007/v1,http://127.0.0.1:18009/v1,http://127.0.0.1:18011/v1",
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "SQL": {
+      "EXP_DATE": "1101",
+      "KBD": "SQL",
+      "SEVERITY": "MOD",
+      "SIM_TARGET_STEP": "72",
+      "EVAL_REPEAT": "10",
+      "EVAL_INTERMEDIATE_SCALE_REPEATS": "5",
+      "BATCH_EMBEDDING_BASE_URLS": "http://127.0.0.1:18001/v1,http://127.0.0.1:18003/v1,http://127.0.0.1:18005/v1,http://127.0.0.1:18007/v1,http://127.0.0.1:18009/v1,http://127.0.0.1:18011/v1",
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "steps": 72,
+  "stride_minutes": 720,
+  "simulation_start": "20260614-09:30",
+  "long_scale_repeats": 10,
+  "intermediate_scale_repeats": 5,
+  "labels": "auto",
+  "seeds": null,
+  "parent_run_id": null,
+  "seed_note": "沿用1024/1025无显式seed；每个outer run全新状态；量表复评不计独立样本",
+  "eval_parallel": 6,
+  "outer_repeat_parallel": 5,
+  "max_concurrent_groups": 3,
+  "max_parallel_runs": 15,
+  "followup": false,
+  "cleanup_completed_eval_artifacts": true,
+  "disk_preflight": {
+    "at": "2026-11-01T04:30:40.178082+00:00",
+    "free_bytes": 154237845504,
+    "free_gib": 143.6451873779297
+  },
+  "disk_admission": "new group requires free GiB >= 20 + 40*(active groups + 1); max 3 groups; no deletion of historical results",
+  "service_ownership": "owned; finally and independent orphan watchdog release only this launch's process groups",
+  "services_state": ".vllm/1101_dual_persona_attempt02/services.json",
+  "service_allocation": {
+    "qwen_gpus": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "bge_gpu": 7,
+    "qwen_replicas": 6,
+    "bge_replicas": 6
+  },
+  "output_roots": [
+    "results/checkpoints",
+    "results/compressed",
+    "results/experiment_data",
+    "results/logs"
+  ],
+  "archive_collection": "results/archive/1101",
+  "scheduler_log": "results/logs/scheduler-1101-ZMY-SQL-MOD-attempt02.log",
+  "prior_service_startup_attempt": {
+    "manifest": "results/archive/1101/protocol/experiment_manifest.json",
+    "status": "failed_before_simulations",
+    "simulations_started": 0,
+    "resources_released": true,
+    "reason": "local JSON probe omitted historical enable_thinking=False; repaired synthetic probe only"
+  },
+  "emergency_guard_receipt": "emergency_guard_launch_receipt.json",
+  "external_data_authorization": {
+    "date": "2026-11-01",
+    "destination": "https://api.deepseek.com",
+    "scope": "用户明确授权两个人设按0929/1024/1025协议运行仿真及复评，可使用DeepSeek API与最多7张GPU"
+  },
+  "python": "/data/zyli/conda/envs/llm-depression/bin/python",
+  "python_version": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "cwd": "/home/zyli/generative_agents-2",
+  "prepare_command": [
+    "/data/zyli/conda/envs/llm-depression/bin/python",
+    "runshells/simulation/run_1101_dual_persona.py",
+    "--prepare"
+  ],
+  "execute_command": [
+    "/data/zyli/conda/envs/llm-depression/bin/python",
+    "runshells/simulation/run_1101_dual_persona.py",
+    "--execute"
+  ],
+  "git_head": "6d703b06793870efd49332c8237572f3c7258cc3",
+  "git_status": " M WORKSPACE_INDEX.md\n M data/config.json\n M \"docs/01_\\347\\263\\273\\347\\273\\237\\350\\256\\276\\350\\256\\241\\344\\270\\216\\345\\256\\236\\347\\216\\260/\\345\\267\\245\\344\\275\\234\\345\\214\\272\\347\\256\\241\\347\\220\\206/\\345\\256\\236\\351\\252\\214\\350\\276\\223\\345\\207\\272\\344\\270\\216\\347\\233\\256\\345\\275\\225\\350\\247\\204\\350\\214\\203.md\"\n M docs/README.md\n M docs/RUNBOOK.md\n M experiment_eval/README.md\n M experiment_eval/workflows/render_0929.py\n M humanlike_validation/baseline_inputs/patienthub.py\n M humanlike_validation/formal_baseline/README.md\n M humanlike_validation/formal_baseline/analysis.py\n M humanlike_validation/formal_baseline/prepare.py\n M humanlike_validation/formal_baseline/report.py\n M humanlike_validation/formal_baseline/run.py\n M humanlike_validation/therapy_process/imcs_v1_1/README.md\n M humanlike_validation/therapy_process/imcs_v1_1/full_analysis.py\n M humanlike_validation/therapy_process/imcs_v1_1/offline.py\n M humanlike_validation/therapy_process/imcs_v1_1/report.py\n M modules/patient_adapter/README.md\n M modules/patient_adapter/case_mapping.py\n M modules/patient_adapter/contracts.py\n M runshells/README.md\n M runshells/run_batch_then_repeat_eval.sh\n M runshells/run_resume_batch_then_repeat_eval.sh\n M runshells/simulation/README.md\n M runshells/simulation/run_batch_experiment.py\n M tests/humanlike_validation/test_formal_baseline.py\n M tests/orchestration/test_cbt_experiment_entrypoint.py\n M tests/patient_adapter/test_patient_adapter_lance_memory.py\n?? experiment_eval/charts/outcomes/batch_endpoint_comparison/\n?? experiment_eval/charts/reliability/batch_stability_comparison/\n?? experiment_eval/workflows/compare_0929_1024_1025.py\n?? experiment_eval/workflows/render_1024.py\n?? experiments/config/humanlike_validation/baseline_xfh_1025_formal5_20261026.json\n?? experiments/config/humanlike_validation/baseline_zyh_1024_formal5_20261025.json\n?? experiments/config/humanlike_validation/imcs_xfh_1025_v1_1_20261026.json\n?? experiments/config/humanlike_validation/imcs_zyh_1024_v1_1_20261026.json\n?? experiments/config/patient_adapter/baseline_xfh_1025_formal5_20261026.json\n?? experiments/config/patient_adapter/baseline_zyh_1024_formal5_20261025.json\n?? experiments/config/patient_adapter/common_case_xfh_1025_v1.json\n?? experiments/config/patient_adapter/common_case_xfh_1025_v1.spec.json\n?? experiments/config/patient_adapter/common_case_zyh_1024_v1.json\n?? experiments/config/patient_adapter/common_case_zyh_1024_v1.spec.json\n?? experiments/config/patient_adapter/legacy_lrn_projection_v1.json\n?? humanlike_validation/formal_baseline/study.py\n?? humanlike_validation/therapy_process/imcs_v1_1/configured.py\n?? humanlike_validation/therapy_process/imcs_v1_1/configured_report.py\n?? modules/patient_adapter/case_builder.py\n?? runshells/maintenance/archive_repeat_batch.py\n?? runshells/services/vllm/activate_borrowed_service_inventory.py\n?? runshells/services/vllm/redeploy_qwen_context.py\n?? runshells/simulation/common/dual_persona_protocol.py\n?? runshells/simulation/common/emergency_resource_guard.py\n?? runshells/simulation/common/owned_vllm_services.py\n?? runshells/simulation/recover_borrowed_baseline.py\n?? runshells/simulation/recovery/resume_1025_xfh_g6_eval.py\n?? runshells/simulation/run_1024_zhou_yuanhang.py\n?? runshells/simulation/run_1025_xu_fanghua.py\n?? runshells/simulation/run_1101_dual_persona.py\n?? runshells/simulation/run_baseline_study.py\n?? scripts/analysis/audit_three_batch_protocol.py\n?? scripts/analysis/build_and_verify_three_batch_delivery.py\n?? scripts/analysis/compare_0929_1024_1025_humanlike.py\n?? scripts/analysis/compare_baseline_0929_1024_1025.py\n?? scripts/analysis/compose_three_batch_briefing.py\n?? scripts/export/package_three_batch_report.py\n?? tests/experiment_eval/test_compare_0929_1024_1025.py\n?? tests/experiment_eval/test_render_1024.py\n?? tests/humanlike_validation/test_imcs_configured.py\n?? tests/live/probe_qwen_context.py\n?? tests/orchestration/test_activate_borrowed_inventory.py\n?? tests/orchestration/test_archive_repeat_batch.py\n?? tests/orchestration/test_borrowed_baseline_study.py\n?? tests/orchestration/test_qwen_context_deployment.py\n?? tests/orchestration/test_recover_borrowed_baseline.py\n?? tests/patient_adapter/test_case_builder.py\n?? tests/tooling/test_emergency_resource_guard.py\n?? tests/tooling/test_owned_vllm_services.py\n",
+  "completion_rule": "Original group completion or explicit verified targeted recovery; all 80 independent runs accounted for; original owned services released",
+  "maximum_wall_hours": 72,
+  "frozen_source_and_asset_hashes": {
+    ".vllm/1024/services.json": "9a70ba9abb957297752ec985bf72c987735ac18efac8044eb2aab100eaade51c",
+    "compress.py": "a975115484fdc1c7d06c1f8f70aeab3e4c7ac8f16e4cfadb2fbf664a4a38d13c",
+    "customization/depression_scale_agent/ExpertLLM.py": "98549bc664a13c1f9885002896a21287602044422195bb88f869dac19df79456",
+    "customization/depression_scale_agent/app.py": "329d1da81be1a30c76a07aa3c5d6d0c57069afada9f73775c397d4c082c49f1c",
+    "customization/depression_scale_agent/questions/scoring_prompts/BDI-II评估提示词.md": "e3e9c00d88965623615da01a90c783defb2cff50d3d5e8bbdc5316412edc1c53",
+    "customization/depression_scale_agent/questions/scoring_prompts/PHQ-9评估提示词.md": "7eb49c52f6c338a23c3a5c1a554a664a0951a8623f08763b81593ff9045aee02",
+    "customization/depression_scale_agent/questions/scoring_prompts/SDS评估提示词.md": "b602cc82f0bbcb70576fac524ded4a6cdedd8f359f9c6748d712149dab8caf2a",
+    "customization/depression_scale_agent/questions/scoring_prompts/总体抑郁水平及干扰程度量表评估提示词.md": "4421b05579de987b2eee794daf0c1992de65caa6062b8f60892ee8571d6fd368",
+    "customization/depression_scale_agent/questions/scoring_prompts/总体焦虑水平及干扰程度量表评估提示词.md": "b445c24dd8353899cf487a98251458055fa6d3d1865f8727fd85c64594fc52e3",
+    "customization/depression_scale_agent/questions/templates/30Q-1.jsonl": "98f4bef8595b5d1a850e9d6ff39355135b997a1146fa13779d9e2897730104f3",
+    "customization/depression_scale_agent/questions/templates/30Q-2.jsonl": "98f4bef8595b5d1a850e9d6ff39355135b997a1146fa13779d9e2897730104f3",
+    "customization/depression_scale_agent/questions/templates/30Q.jsonl": "98f4bef8595b5d1a850e9d6ff39355135b997a1146fa13779d9e2897730104f3",
+    "customization/depression_scale_agent/questions/templates/BDI-II-v2.jsonl": "0ec40826d046e4e07a116bf946d622e8fc1007b2f3b9e0b67a09309b4b4374fe",
+    "customization/depression_scale_agent/questions/templates/BDI-II.jsonl": "10ba949e3e11423282c329f2601983246fbf47af6dc8cca49a4cf7d2ba109c8f",
+    "customization/depression_scale_agent/questions/templates/PHQ-9-v2.jsonl": "29d9a99ee98c8301b834bb119d0d22b32e3978c4023ba5ef99feac13b8f35e8a",
+    "customization/depression_scale_agent/questions/templates/PHQ-9.jsonl": "108d82e2358fcd43ea623ac5993b64ce7a3164ddd3b0c486ae7be47914233ac6",
+    "customization/depression_scale_agent/questions/templates/SDS-v2.jsonl": "0798ca421dd34c1f8a5b6b4978449cd490e403baf530355fea051e6bef0d4763",
+    "customization/depression_scale_agent/questions/templates/SDS.jsonl": "58d711684fc57a151cd75987e3136c7b563c28b761f870c8ec0828162d79fa85",
+    "customization/depression_scale_agent/questions/templates/test80.jsonl": "238519aa5b60f05b671566edb5ccb630c712736b4c5d23d25eeb49d2eae87d74",
+    "customization/depression_scale_agent/questions/templates/tset5.jsonl": "c8682d5a1e3f3c92e639ab90cd21286cc720ec5c5e60e8e536ca1c031aa6f71b",
+    "customization/depression_scale_agent/questions/templates/总体抑郁水平及干扰程度量表.jsonl": "72767d178fe7e98628ad744a81b9dd564bb3b8fe4d40a959c90c0cdc141dcb72",
+    "customization/depression_scale_agent/questions/templates/总体抑郁水平及干扰程度量表_文字版.md": "8cc52f9b855baf561d9059c4ed126bbd64ebd699d116c3e4a7135ec50efbb53a",
+    "customization/depression_scale_agent/questions/templates/总体焦虑水平及干扰程度量表.jsonl": "e26056af76aa8067217f348fc5e8f3916310b4a0a1b290c36afbdf599e7ccc76",
+    "customization/depression_scale_agent/questions/templates/总体焦虑水平及干扰程度量表_文字版.md": "1bfdb7ce909dfb2bacf949326835a2530c52e28b3862d6a23253a56b08ad8ef8",
+    "customization/snapshot_ui_service.py": "9576eaae9769c5a2d1f19d307042a0a5be28c4c03986d2f506cbfe22850d4327",
+    "data/config.json": "ecccb3f7f409a09c1d1db1cd01a263573ca64583da3243dde1cfa8a65374ff8e",
+    "data/config_counsel_room.json": "844f495f27f82cd5729987bfd964fc7315f17badf8415734db3927517f7b0b12",
+    "data/deepseek_pricing.v1.json": "b51823939ebdf3f007a5eb436f0e6ac1f6a0bfe5018b47c249da7cda7a5e94f3",
+    "data/intervention/cbt_stage_subgoals.json": "68504b10a3613d93873dc264fcaa006e30cfb08fded8853c46701cdbf15bf66b",
+    "data/intervention/cbt_strategy_map.json": "b92ff4c5459d0e207bac32f50487434df23f416d8b7ab7c13b619917e5e36343",
+    "data/intervention/cbt_term_glossary.json": "ceb8a1c6efe0370dfda4310219ed1e77be8c9167fd1978da0993be43dc1effb4",
+    "data/intervention/memory_injections.json": "c58267a223332681e03ced58ff605c9b41cebec0715a47844a8db144e9fd27cb",
+    "data/intervention/memory_injections_cy.json": "5fb9559e843bca696b0af8c9445a3e21fdce901fcf506a88b0ca476b9ac9b4f1",
+    "data/intervention/memory_injections_gc.json": "8ef6debbe2dd8ca0debbab8a343b7aa2d3e11f9200dd3e37e60e5d5f802da291",
+    "data/intervention/memory_injections_kabuda2.json": "e13c426c10204d5ce04103b17ec458f28948b9570229ef6fb705d91d040a2c74",
+    "data/intervention/memory_injections_kabuda3.json": "6a8545a467d8706c012235a2d66a0530487cad1605cec2b9f4fa5ab985260024",
+    "data/intervention/memory_injections_kabuda4.json": "86b1759386ca170bc9b984da1a2aaa07f862cf588978d22f61e52163fd53d6fb",
+    "data/intervention/memory_injections_kabuda5.json": "f3c4bba2f88bfceeac0be24a79a2fff0bf587721bafb5a04160146ee8926a92b",
+    "data/intervention/memory_injections_kabuda6.json": "d1698f47119a248fee3a212dc35fb4172e8f927c9e9252aa86fa4ddc955fc172",
+    "data/intervention/memory_injections_kabuda7.json": "37e427595c672932ca57f37f8e20eddf2ad08acff914ce46e305d2093eb30164",
+    "data/intervention/memory_injections_kabuda8.json": "1d624ff65420b4e80b989389ebe303b8a593f4e271130f0398ca61d898b5cab6",
+    "data/intervention/memory_injections_kabuda9.json": "0115cf25709322e857a7130e910b0c73dbd4e1e274cdd8440b5a6821f2f45557",
+    "data/intervention/memory_injections_lrn.json": "fe9fb1dc7cf996747d96afaf99edd78cd138a8cd24d080ea83ec12f21e17cd81",
+    "data/intervention/memory_injections_sql.json": "3f548d4c6b5c93b207240ae0a6617ddd06cfc7ab4f41313243232099126257a4",
+    "data/intervention/memory_injections_tw.json": "538238a2d7e77a5ad19476163ab3fda9104947964e1956798ac6dc9abd0c5146",
+    "data/intervention/memory_injections_xfh.json": "bac0ec686f118df1a933c0df38b2596c4b0cc523018e7dca76e3313f8e1af658",
+    "data/intervention/memory_injections_zmy.json": "d35de7a410622fd136bdd674e4197000d2a1bcef83c1c74fc08d3e654a4bd742",
+    "data/intervention/memory_injections_zyh.json": "ba6f0e56644823979fd5028b6a9ecedc822dde988845c39dea4ad15c5aae9c4d",
+    "data/prompts/base_desc.txt": "99227428614922dea4b788a578141db6821ce0bbffbf4ea8e53f18b256c8dc40",
+    "data/prompts/decide_chat.txt": "a8abfe9e97d044df469b678b62db9261244d3964244b4730b6d0be9bce278e1f",
+    "data/prompts/decide_chat_terminate.txt": "b26586cef92a773dfc6ab73e397e5776f29751861c6d9f5db8f60393212ebe02",
+    "data/prompts/decide_wait.txt": "fe9afbada79f2511b87775cf535c467265a9997e39ef23065d72a299aeecd65a",
+    "data/prompts/decide_wait_example.txt": "d9bbf33238313194d3ccb72249871ca988886bf8df6f9215cd03d4a9a3ceef2b",
+    "data/prompts/depr_active_overrides.txt": "ca626167e751c0aacf8c8b3c8c8ed61eb456b41f75f2ea1987e85819859e630e",
+    "data/prompts/depr_chat_block_shell.txt": "41ec3f1c90c8f7e94753f22795a4ab0f5d7c786c83bc8ddf23f004e8e85971d1",
+    "data/prompts/depr_current_event.txt": "8861c0c1e0b3355eb8b970b0379dc7fad97238dec6cb8cb8455ede8ec9989f07",
+    "data/prompts/depr_init_current_event.txt": "7a0f674c729af2be6f1d061fb76ea4b331d1a920f5af13a1a0c483f72ec84a01",
+    "data/prompts/depr_long_term.txt": "de2059254065c79838ca042ccae21679e5babc5758dacc39538e96088c2e4488",
+    "data/prompts/depr_reflect_block_shell.txt": "a3c33113c842f533b750a95a0060dde92c21438a5deb9bd481f5d74b8b36d32c",
+    "data/prompts/depr_short_term.txt": "6dd2e6db4a031fff5563b7c9d741c77cee81857220d2e59d68b62eb320413f0b",
+    "data/prompts/depression/depression_prompt_config.json": "d835a72e168fd9edb0de844ca96685df14b9572363ed72dbc4dfca3ab9a0cc94",
+    "data/prompts/depression/domain_window_update.txt": "9be05c15199b87cbe6e18933dd43420edbcd5156df5aa93a7f2c25e9ec07fdcb",
+    "data/prompts/depression/dynamic_prompt_layers.txt": "bb582fdfce80bdfccd48427530d8a9cd8eb82697105506764f694c2c60f711a0",
+    "data/prompts/depression/emotion_inferencer.txt": "cc88869e81c1f174bbf704714badcb93438fc2e3d88489267734b9372bbd7a1c",
+    "data/prompts/depression/graph_branch_repair.txt": "e1427ac0979a64a8b0f6ca3ee18a944f12b5123610fca55eb752b944aa73264b",
+    "data/prompts/depression/graph_planner.txt": "df2249411072de6df189ca04954f341358d550b7f4216fe66dfdaf12ae8a4b0a",
+    "data/prompts/depression/graph_planner_legacy.txt": "ecf18bcbc3cf077cf577ce145603b2a6ca778184c00d95df640e4b5572f73f01",
+    "data/prompts/depression/graph_transition.txt": "9954bbe06286bafc7c6715b9228a2e1ae579a4a86b5d75844e4bcfcdddb8d489",
+    "data/prompts/depression/graph_transition_change.txt": "dd8d1e834ff46220cd97ba04526d0287c7452a6ee971042711996d6c8b618e71",
+    "data/prompts/depression/graph_transition_change_legacy.txt": "ddd762d7e9c85043385e28737e92a4a2cb0c172cb317d226d3f3d68a97bda0d6",
+    "data/prompts/depression/graph_transition_legacy.txt": "92adb6b99df7d533a59e11d56c9e91980534075b61ab809885023a44b18a1837",
+    "data/prompts/depression/scale_context_ablation_answer.txt": "f1f649328c29f7c19235ba7f9ff7d7202fd384a25e94f82e204290af8b67fc1e",
+    "data/prompts/describe_emoji.txt": "d6093dd226ad62646a7f4310ef1933e36323c4bf475d1ebbc6a8fd939b13462c",
+    "data/prompts/describe_event.txt": "e8fbd81905503e3d5a509e0f5ff81c388e5e59775eee4f742b477eb935f73513",
+    "data/prompts/describe_object.txt": "c406e7817de3aa1f57549cd4844b633b5d842bf9e6f43607bb8d3f70b886489f",
+    "data/prompts/determine_arena.txt": "7467e560e414ef9168d56af4a452d7adb502efc4611fb68f52141846c02f56de",
+    "data/prompts/determine_object.txt": "03eaa64ee40a8a4883e6cbc449da0e6314794ca225b8b9fde990dd65eeaa42e7",
+    "data/prompts/determine_sector.txt": "e31dd36e065e8b25da6768ed9e100280534824b37583986834ba6326d4359a64",
+    "data/prompts/doctor_adapter/state_tracker_progressive_d_observable.txt": "31d148ba226c6a9579f772ce1838ced15d70b99fef08b2e2f55a861403690cea",
+    "data/prompts/external_memory_ingest.txt": "df6002b59bb0a5b6e4b8626dd892ee3c411ea1ffa991155e9c1abae2f37336a8",
+    "data/prompts/extract_doctor_order.txt": "dc04bf48a2902889407c6291912003bfc6730f8ece19e1ad1e860204bb970dad",
+    "data/prompts/generate_chat.txt": "f76b64fb0a4c02e2701065104e9a45cbfc87d50826ea5d32bc6c53fae5370ae9",
+    "data/prompts/generate_chat_check_repeat.txt": "4dff8bddad726fc08f0b5460d7613ef3c7e93a692fb9615974eb8cf902f7cf2b",
+    "data/prompts/generate_chat_external_memory.txt": "5e06c35d6e60500340d4c18311cdee34e1a87b6408c04a499dbf70709dd83ccb",
+    "data/prompts/intervention/consult_history_gate.txt": "d0b86178e7110115700f80b27bfc1379cf7c0227de68f85aa8d50d7baa96742e",
+    "data/prompts/intervention/consult_history_summary.txt": "050126b00f72ed5cdc753dfc72463fa3754008d90a0607ad48f59deb5f9e2d74",
+    "data/prompts/intervention/consult_record_generate.txt": "632925142468b235806d4a9e59e50a3f0f82c2ac14dfa9aacd216025bec3f60c",
+    "data/prompts/intervention/consultation_memory_summary.txt": "2caceca82fe78156ca6fb6bf0c7d2765645be609597da669692850dbbac32e20",
+    "data/prompts/intervention/control_eval_progressive_d.txt": "fce14827204ea6584ccace04cf02560c4c4a32a956efc9acb7d89791ba889dd2",
+    "data/prompts/intervention/current_session_context_summary.txt": "b14c0dff58a64a509938a2541f09dfaf96b19766fa87b1b31e69c8d29b6ca416",
+    "data/prompts/intervention/dialog_judge-0627备份.txt": "c78bc0095a923932ff31b3590ca9d6e0092bd8d0c2d602ccd777bf37158a0dc2",
+    "data/prompts/intervention/dialog_judge.txt": "ec0f65b6f8c41ef8d541f081d915a624ee56884873ede37e76ab12b81536e760",
+    "data/prompts/intervention/dialog_judge_legacy.txt": "73d2649697d84ed0411cafd7f36b5f26e0ef35de2ce6f1d2e73854b08b094d34",
+    "data/prompts/intervention/dialog_judge_patient_state_summary.txt": "21ddd2d0ae4dfb410a815ac4fe4c1b4992225784760a41fdf84b81bb0a7e2f86",
+    "data/prompts/intervention/dialog_judge_progressive_d.txt": "ba17fa28293967c0741c14db48c2b5787d5405bb064326f5cba3d5cb0a88435c",
+    "data/prompts/intervention/dialog_judge_termination_rules_progressive_d.txt": "723f0be1df0550fabdd283b38fd5bc09b1c153c01f1b6d16f26fcb2d9ae7bba1",
+    "data/prompts/intervention/doctor_consult_record_injection.txt": "f4f7429759ef4a09185a96fd4092c8ae7efddf6869a72c0d1d534ff89c48560e",
+    "data/prompts/intervention/environment_task_outcome.txt": "d04c75ded69d81ad2f80ef6fde39bfc0e3927047968229b9b5c5b46d61cb5260",
+    "data/prompts/intervention/post_treatment_followup.txt": "9c163fadce86799fc05b7b6aef67bed29d083c1e19955018cf39572d0f56edb0",
+    "data/prompts/intervention/resident_chat_negative_support.txt": "6019e0d355e93337b9339cf5108901c6420f7044f7fb6a8143ffdb2aea97e9fa",
+    "data/prompts/intervention/resident_chat_neutral_social.txt": "39c9c44de7152308177024ca6a588b18d84a7a7071bef5f1311705350e54e7c9",
+    "data/prompts/intervention/resident_chat_positive_support.txt": "2704ee3abe3693f11035f73e81bcafba724afa59836f1273902d42fdd586ffb0",
+    "data/prompts/intervention/response_strategy_selector.txt": "aed65e94d80d5c87ae8e596eb5157ca4bb0611846aca3877103f304a2c2dc8c2",
+    "data/prompts/intervention/session_eval-0512备份.txt": "0a64eb9d8d3753f097487123421c35983cb23c3e3d3a27106db345bf8057e7cf",
+    "data/prompts/intervention/session_eval.txt": "53d78c725b0cabedcd4aab05b1bfd88d840f15a4afcac1ab692da4b80a0d5f0a",
+    "data/prompts/intervention/session_eval_legacy.txt": "c0c0964f6a3033a8f349613ceb18c34ce401ded87df1f855640db1ef82b8c60d",
+    "data/prompts/intervention/session_task_planner_progressive_d.txt": "4eb22ac045f9dec22102d99b05a4996bf5dd04c0d89deed28a3d3174cdf12925",
+    "data/prompts/intervention/state_tracker.txt": "b9244b8e09c13f1e1d725bfdca8b35ae28421819621d37163e4395c790f6eacd",
+    "data/prompts/intervention/state_tracker_progressive_d.txt": "14d9466159721b633929a08c5146f448f3f5305f24208b80a352e36b501402ab",
+    "data/prompts/intervention/supportive_counseling_doctor.txt": "d490b3ac18de26a334548faded8f3b03631bb87f4cd5947fd5abdf89aa4bbe3a",
+    "data/prompts/intervention_prompts.json": "2eb6ce08f4232e5eb0a97e3d46a2a7c7a60f320d41e34b4ac3314a5786aae35b",
+    "data/prompts/patient_adapter/patient_act_zh_v1.yaml": "79f105dde51d7145be25a8283ccede9956f2b08c7fd7962ea6b39f270aad33ca",
+    "data/prompts/patient_adapter/patient_psi_zh_v1.txt": "145b8d4e33de84c52eec70b9a089454fb6626a4f3dbd27ad5bc784e715e5e33b",
+    "data/prompts/patient_adapter/roleplay_doh_principles_source_mapping.json": "89f313acec641dd3f56cde4baf5f5e28f00f25ba5e4e6415efa2fd2188816527",
+    "data/prompts/patient_adapter/roleplay_doh_principles_v1.json": "0dc38a910193b946082f3f38055d6b15d717838a4213d388280dc5ae4df24a01",
+    "data/prompts/poignancy_chat.txt": "aad537413303c63f585267c2be9f5e848cd2ad8fb670b407fc039f0b40c2d6da",
+    "data/prompts/poignancy_event.txt": "45e1044ea3f158ba53066558e4231270cfb05ebe347402c5e12fe1828761865c",
+    "data/prompts/reflect_chat_memory.txt": "ee9fa0da723e2e1eef139b42ad4928e985bb2ad58cd92d2949735d75578c16f9",
+    "data/prompts/reflect_chat_planing.txt": "2e290d3879ff02becc989f0be9fccc0a54ad5d9c88ac369c643169d97bd7541b",
+    "data/prompts/reflect_focus.txt": "139792a828fdbd7cdb1d3740621e397d6ec700e8596a5af66d8a0fc201e13d84",
+    "data/prompts/reflect_insights.txt": "291965971952b43e2d70a9600ba4a6327fc679047c5714f017f7a36111441df4",
+    "data/prompts/retrieve_currently.txt": "8ba4eed7815e9672b46201caa3d55c26d9b1bc761fd720b9184b072edb2d2845",
+    "data/prompts/retrieve_plan.txt": "a011aa0731be3c48f71229f70a31dd0f9df3654495da8a0a7d84dccc0ae4e33f",
+    "data/prompts/retrieve_thought.txt": "e4b10b6b8f48ed94607f4f5c3bac98aff05d54dea22562ae7cd2b0cecfb57c5a",
+    "data/prompts/schedule_daily.txt": "83745fedaa7a9e03ea60fb90137c271e56a92a1b7bbfee6d0af6d04670878320",
+    "data/prompts/schedule_decompose.txt": "0ee4331c7090d9306df8363d79744f5060bda35fcc5a9d9585b1d55ac53df66e",
+    "data/prompts/schedule_init.txt": "62820e976f4eaf94a6efca00f1b5f65dcea4cbb22d37faca1973d4235db6a642",
+    "data/prompts/schedule_revise.txt": "9abd56ce29a2aa3de0b69986ec1affd3a3d003d20aa8371aedf669b5e34f6e92",
+    "data/prompts/summarize_chats.txt": "597e2f08b3b2625760c40c7f72f6e7537a1afd522b798c003b2fa32d810d65de",
+    "data/prompts/summarize_relation.txt": "6d4e3fa3134c5ea544e4e75b26a15bbb50a52cd1e460eb79a9e2aa255791efe8",
+    "data/prompts/wake_up.txt": "a92e930070daec0a9f6363db3637b3e8573d607ccc61ef11174cf6907d416682",
+    "experiments/config/groups/g10_spontaneous_neutral_resident_chat.json": "736672486175782878522b3a1622d2433b59f5569bc16b47f4385222752cd9b9",
+    "experiments/config/groups/g11_spontaneous_negative_resident_chat.json": "3c9369f309c6219212f5b9778aba34c81747841b8fa09b868086f22703920709",
+    "experiments/config/groups/g12_spontaneous_positive_resident_chat.json": "fdc066bfa8fed0ad04fe2ffe1540adbacee035357ff5647a1b404f92b2708369",
+    "experiments/config/groups/g1_doctor_intervention.json": "7b859195ba1359caeda28631c4f5d0c389d80030a16cb0fbf4eaa20a62ab58b2",
+    "experiments/config/groups/g2_no_intervention.json": "8477d5e981ba9944442b1759d741e088a3381034c5de90375064caeab92599bc",
+    "experiments/config/groups/g3_random_resident_chat.json": "0c89eb677496adc515d4bc5e8347dd162510dd400a86d6ff94896387b3812d76",
+    "experiments/config/groups/g5_negative_resident_chat.json": "fde037c1dd762c7835239014b2438742ff7c21185fc6883a316cc30b659b8791",
+    "experiments/config/groups/g6_supportive_counseling.json": "15ee4e4e1ac7b4781db52e427e94a732570cc22c9e97d37289e1b16748620b2a",
+    "experiments/config/groups/g7_memory_removed.json": "5f0c44bfb565d469eea400a0a70f2cfe846f40581c58d952e7580cecdb3b6254",
+    "experiments/config/groups/g9_positive_resident_chat.json": "6ee9a74ad3718bff0dd3dc3b730cb8ecd9b605b2de5749a4f4a14bb7a8b375ee",
+    "frontend/static/assets/counsel_room/agents/卡布达/agent.json": "eb88556bf5409caac4907bc20256826dbbdd630a997c8cedcb256deef8575888",
+    "frontend/static/assets/counsel_room/agents/蜻蜓队长/agent.json": "f083e25fa5ed6b0d4fe5e8aeee0edc1fcee3edffac89c80e45a463fe20d00d71",
+    "frontend/static/assets/counsel_room/maze.json": "b67e0f6c03c137f54709ae8bf784cf2f639d950296689329cea39665e0e05105",
+    "frontend/static/assets/village/agents/.DS_Store": "190397278ee2a6d658a61b2b31fbfcbf00e1888e662b245ba6994bb16f002848",
+    "frontend/static/assets/village/agents/sprite.json": "680ec33ad188293d002791941bfb379d8de6a03065b74baaeb1b890e3efa48ee",
+    "frontend/static/assets/village/agents/卡布达/agent.json": "1b9c38484d0df59ee2d1b2f5613ba6ebfbb1bde1dadeef554abd03b54fd258a8",
+    "frontend/static/assets/village/agents/卡布达/depression_config.json": "d5a350ea3f5514948b533a1db3f8f86539fab5ca4d93c34729a28c0578e6bd2c",
+    "frontend/static/assets/village/agents/卡布达/depression_config_mild.json": "8bef810eb68b743475ff7864bf28efa6d0891a056ec2dc937270828445f36a7d",
+    "frontend/static/assets/village/agents/卡布达/depression_config_moderate.json": "09ae37175ee33d625b812f1decaa20337e7ae35d9f268921d19ab19a546c9113",
+    "frontend/static/assets/village/agents/卡布达/depression_config_severe.json": "1e1666f7063b01db82fd2e03fe8c187478260454017eb57103ec53b7e725081e",
+    "frontend/static/assets/village/agents/卡布达/initial_dynamic_memories.json": "00bec60526f4b809e7f9a97e0393952f490c4a3fb3e047c691792cfd90b85672",
+    "frontend/static/assets/village/agents/卡布达/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达2/agent.json": "02f06d6b52cfaef49894220cfdf1013f26708da7a55cb55683c91ce94851b2e6",
+    "frontend/static/assets/village/agents/卡布达2/depression_config.json": "86789096fb2fc274157b91d46a1f96bfffd80e30aac0bec1808b903148bafa2d",
+    "frontend/static/assets/village/agents/卡布达2/depression_config_mild.json": "1957ab4e32d29da714fa7a68f00384d5541d23e9200d23846d38ff6ce888c4e4",
+    "frontend/static/assets/village/agents/卡布达2/depression_config_moderate.json": "642413e5bd1d1bf4918e5e73533505db416eab9a0a366d98ed33ded5468c451c",
+    "frontend/static/assets/village/agents/卡布达2/depression_config_severe.json": "a71ecb333b9e3afaf6bb3aed5fcd0e4ad33c9965a7971b2074dff89dd085e6e3",
+    "frontend/static/assets/village/agents/卡布达2/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达2/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达3/agent.json": "cae9468dd97c086ea48d648b0b396ec4c3b88f04407494cd269b86ee89ae49ca",
+    "frontend/static/assets/village/agents/卡布达3/depression_config.json": "7df7caa8b4bcdb8a2edc790ce1ce5c682e1be6f3df664191736e27819fd897ce",
+    "frontend/static/assets/village/agents/卡布达3/depression_config_mild.json": "8a93580ea532cb9ca47caeb56d8120198a9b6ef63243e78738edd559ff6a7ec2",
+    "frontend/static/assets/village/agents/卡布达3/depression_config_moderate.json": "9750f2c6cc87f572d75e9885d3d6a98ec8f539e65e234777b6088ba453c9d33f",
+    "frontend/static/assets/village/agents/卡布达3/depression_config_severe.json": "bc4ea5d2297a3095cd4ca811110ca655e6f3438883ad2207ae53f4cdb66391e5",
+    "frontend/static/assets/village/agents/卡布达3/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达3/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达4/agent.json": "e072b4eefd9b5fb9b516e66f54c7bd589b855021530af207957b6ebf5eac2a71",
+    "frontend/static/assets/village/agents/卡布达4/depression_config.json": "8e8a86e58ed0b8cb672af54d5f11b176e700161f4946bc03c9a9e1a69a53edfb",
+    "frontend/static/assets/village/agents/卡布达4/depression_config_mild.json": "a870a40e42f5bdf78abcc24eb2bbe804b1b5fc3c29d082b6f9b1f47655a5f330",
+    "frontend/static/assets/village/agents/卡布达4/depression_config_moderate.json": "8e8a86e58ed0b8cb672af54d5f11b176e700161f4946bc03c9a9e1a69a53edfb",
+    "frontend/static/assets/village/agents/卡布达4/depression_config_severe.json": "97864fc71817f8142935869197c729107f6bcd5a7e21acf668abede181a5f3f1",
+    "frontend/static/assets/village/agents/卡布达4/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达4/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达5/agent.json": "4db23f8787af0d331d4c4f237d571ef76e420a80cd88636fd2d986ec41d03f08",
+    "frontend/static/assets/village/agents/卡布达5/depression_config.json": "fbbc9e19be9cc1b2076899849f8f1eb6020cb4070ba90aa396a19009f780d7cd",
+    "frontend/static/assets/village/agents/卡布达5/depression_config_mild.json": "99e536966707206c402484879e65e1991880030d661f93563be98395f5aee7cf",
+    "frontend/static/assets/village/agents/卡布达5/depression_config_moderate.json": "fbbc9e19be9cc1b2076899849f8f1eb6020cb4070ba90aa396a19009f780d7cd",
+    "frontend/static/assets/village/agents/卡布达5/depression_config_severe.json": "6573477e3a5e31ba864e6e00a2ad54fa6198e1c4fed7997a9fe4bbfb92398b05",
+    "frontend/static/assets/village/agents/卡布达5/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达5/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达6/agent.json": "ad70d6b2c3e6ba194076e4aa48a66d5db0e70aab9cad7efd57c9a2b7dc01181e",
+    "frontend/static/assets/village/agents/卡布达6/depression_config.json": "0ea1758447b5cacc3bdef19dc3b401b2fed2f97c2094f90d5d625d1eaea2593a",
+    "frontend/static/assets/village/agents/卡布达6/depression_config_mild.json": "f3fa46975831b420f943995b05d557ed9be91299f07dc45f1b26e2105d86b17b",
+    "frontend/static/assets/village/agents/卡布达6/depression_config_moderate.json": "0ea1758447b5cacc3bdef19dc3b401b2fed2f97c2094f90d5d625d1eaea2593a",
+    "frontend/static/assets/village/agents/卡布达6/depression_config_severe.json": "5546c249406f85875a86fb49f3e0e3746c4af661d46d4c3701e1e637c2c38630",
+    "frontend/static/assets/village/agents/卡布达6/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达6/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达7/agent.json": "11c3994ee0a614e3b32d9208b592b8555516a7290cd2102d249b8f80c9927a11",
+    "frontend/static/assets/village/agents/卡布达7/depression_config.json": "9bca371692aff201bc13bae4cb4a5465f1fd093d233fdc7c6fa2a6591858c721",
+    "frontend/static/assets/village/agents/卡布达7/depression_config_mild.json": "c19d09a691e6c7d04a72fb038c98815faf840185f7dd0829322b49681cc926f4",
+    "frontend/static/assets/village/agents/卡布达7/depression_config_moderate.json": "9bca371692aff201bc13bae4cb4a5465f1fd093d233fdc7c6fa2a6591858c721",
+    "frontend/static/assets/village/agents/卡布达7/depression_config_severe.json": "c2ffd0364f2108de5c4ee2751c3263a130fee1f6b06d6921c4360a9a45da6fc3",
+    "frontend/static/assets/village/agents/卡布达7/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达7/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达8/agent.json": "66383fb0cbca3bf8d15102853244f84f5b9af5753892ed37313c6101460cff32",
+    "frontend/static/assets/village/agents/卡布达8/depression_config.json": "288155227e5576e3e7c2b50ad33c653e59cabd8b7bf9659b227b1d355f8c9316",
+    "frontend/static/assets/village/agents/卡布达8/depression_config_mild.json": "71221f26ab795a202e92138f588164dd9d0e3d3b4d60216e87b597fd24c160e5",
+    "frontend/static/assets/village/agents/卡布达8/depression_config_moderate.json": "288155227e5576e3e7c2b50ad33c653e59cabd8b7bf9659b227b1d355f8c9316",
+    "frontend/static/assets/village/agents/卡布达8/depression_config_severe.json": "a7cea40d141ccbaa03b9718eef3bf7cea351a084e7105068ed69c3935f5763ac",
+    "frontend/static/assets/village/agents/卡布达8/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达8/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/卡布达9/agent.json": "0a3496e5bf699168dca06342c326281b70d55a76ec411560bc1604266eae44dd",
+    "frontend/static/assets/village/agents/卡布达9/depression_config.json": "0bd7bb6cc51cef81a0cea2fb6cab703848d72b3650143d4ca5a127669a59d4c8",
+    "frontend/static/assets/village/agents/卡布达9/depression_config_mild.json": "220e20c4c434083925cd8d9f1dde77f3b8cb1081f7c3e5235a67d7431d5297a5",
+    "frontend/static/assets/village/agents/卡布达9/depression_config_moderate.json": "0bd7bb6cc51cef81a0cea2fb6cab703848d72b3650143d4ca5a127669a59d4c8",
+    "frontend/static/assets/village/agents/卡布达9/depression_config_severe.json": "46a0ce7265bb31c48e21243f214dad1f5c080e10b6fd11cc9d093a271ad06b31",
+    "frontend/static/assets/village/agents/卡布达9/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/卡布达9/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/周远航/agent.json": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+    "frontend/static/assets/village/agents/周远航/depression_config.json": "c7b83b7a09cb1c279d64109cf60c1d78a2950cb2909aeef80349403775512090",
+    "frontend/static/assets/village/agents/周远航/depression_config_moderate.json": "7dc42a2d49450077141fb5ad1a33b33e33325885609ee2ebe39d4f31f443c7b5",
+    "frontend/static/assets/village/agents/周远航/initial_dynamic_memories.json": "ad56c56c6d5547085a115ab561b728dc9ee9d3c918ccca7c4a55c6adb2ec742a",
+    "frontend/static/assets/village/agents/周远航/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/周远航/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/呱呱蛙/agent.json": "900c4267f0fffaac51cbaea84a68cd3356441e8cceffba5cd1f4c117dae80998",
+    "frontend/static/assets/village/agents/呱呱蛙/portrait.png": "5f5af6b9b58ebf04732b2cd4dbfc953c4e14f6eb7805356f1b5b2d319af97ece",
+    "frontend/static/assets/village/agents/呱呱蛙/texture.png": "321737d02185701ce1a9665433beb6a5e3b350ebc9efeac20919f35ca392e936",
+    "frontend/static/assets/village/agents/唐婉/agent.json": "23b9dd055c5ca55586a341c1258a4c60a574eb86e7f415d69306b4b79944358c",
+    "frontend/static/assets/village/agents/唐婉/depression_config.json": "011d5de98260bff324bcc0aa343c9caefd1415d2a36568205367ce3767589620",
+    "frontend/static/assets/village/agents/唐婉/depression_config_moderate.json": "5d43cdeeb88c797a3261953c78044d8f47f2ac437550c35ef1e9fc591c6d8676",
+    "frontend/static/assets/village/agents/唐婉/initial_dynamic_memories.json": "a386a917be145cac8facb3055b03859876a1dfbd8f136254b38d8fc39b64db6c",
+    "frontend/static/assets/village/agents/唐婉/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/唐婉/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/林若宁/agent.json": "b939a6328e743a479ab057dc673ea250c4e4936280007e91d10437a8b47deace",
+    "frontend/static/assets/village/agents/林若宁/depression_config.json": "3dcfab0a65a97c435c4e3d1c5648a1b933f153f6c17d30085fe93b85c8f55933",
+    "frontend/static/assets/village/agents/林若宁/depression_config_moderate.json": "3bf426ed6b988fa5604e9a9ec84917e357cf8dd95d0a277c0ececd820f508be9",
+    "frontend/static/assets/village/agents/林若宁/initial_dynamic_memories.json": "c126bfddfc5e38f047fff0dab5f2a241bd6d197a12f37d081affaba56d9fb2a6",
+    "frontend/static/assets/village/agents/林若宁/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/林若宁/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/田德莉娜/agent.json": "e2af4c5a3e559481bf14a5bf1421ec6d075ce80f2cd8fcbd00a401648d646364",
+    "frontend/static/assets/village/agents/田德莉娜/portrait.png": "14273a6f7bc4327645b84d6c6dfc329873beef6e6bbc1e12b821434b15dbcfd6",
+    "frontend/static/assets/village/agents/田德莉娜/texture.png": "684178e526869586c7fc94c455d0f4b5f1f9f56b7bc035cc9a6000920f4a0bf4",
+    "frontend/static/assets/village/agents/苏晴岚/agent.json": "3491c6add0a9f05e230128140a1a7a7fc9697bccc9202c22e0e20efd5814ca58",
+    "frontend/static/assets/village/agents/苏晴岚/depression_config.json": "f180e5ad7d726973b1462e790a52a96cbf5e177a3e6969aac0350ff38e4aad56",
+    "frontend/static/assets/village/agents/苏晴岚/depression_config_moderate.json": "400983ee11c49e5d2eb24cf560f4e31d22c10a040910ee8d69f0f2e77980417a",
+    "frontend/static/assets/village/agents/苏晴岚/initial_dynamic_memories.json": "865b8aa5bbab93e950198c69399a17481f111ad6b88003207766cf6fa24e807b",
+    "frontend/static/assets/village/agents/苏晴岚/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/苏晴岚/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/蜻蜓队长/agent.json": "217f1725aaacbe8b58daf22eeb2ef69bbda7c6545ae4415db564621d1214604b",
+    "frontend/static/assets/village/agents/蜻蜓队长/portrait.png": "62dbdd036b97d42dfdfefacbf023599a63019be7d770e7642d49dd692eb6d353",
+    "frontend/static/assets/village/agents/蜻蜓队长/texture.png": "91b53d4b6a60f35de13e68e6395d1ffc0e55e2666e24fe86b46c6041db02a228",
+    "frontend/static/assets/village/agents/蟑螂恶霸/agent.json": "96698677317e94cc701577ae9f3483d24597861e9eb4fc6726d2d680db70bb9d",
+    "frontend/static/assets/village/agents/蟑螂恶霸/portrait.png": "06b1196693173b20aedc7b2f4400a2fa310c39cba6f78ad3134e90ba00f98d3f",
+    "frontend/static/assets/village/agents/蟑螂恶霸/texture.png": "647d20ea095902c4953084550a537b39e46fe1223366c2785fed07cc487f8dcb",
+    "frontend/static/assets/village/agents/许芳华/agent.json": "54ac85e22f87378effafc3b7eb0077349ed9a7b85e6be904b1b6ade997dbdb98",
+    "frontend/static/assets/village/agents/许芳华/depression_config.json": "dcea38f805c75b219383787fe051aa1027c9628184be9cf840e70d0d643d5df3",
+    "frontend/static/assets/village/agents/许芳华/depression_config_moderate.json": "459c1922b572f86ee3e0dcff686b2c0dad744ab47ed9c638ff4516c667e02ecf",
+    "frontend/static/assets/village/agents/许芳华/initial_dynamic_memories.json": "786722903459d3f01d6cf5ccacd05bcf04dad3f1802f43278915747c24aa4e00",
+    "frontend/static/assets/village/agents/许芳华/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/许芳华/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/赵明远/agent.json": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+    "frontend/static/assets/village/agents/赵明远/depression_config.json": "6fa1c544f27204877c5e843280fdd6b8e04a272ed00c7b46275bce2a104ae320",
+    "frontend/static/assets/village/agents/赵明远/depression_config_moderate.json": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+    "frontend/static/assets/village/agents/赵明远/initial_dynamic_memories.json": "e4ffa81aeb0358ae1495d0960ec0bbff7c9f9d452480d77cdf7f22c3420e00c8",
+    "frontend/static/assets/village/agents/赵明远/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/赵明远/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/金龟次郎/agent.json": "5d42f72629cac105eac329daee8f8920c9f5d7b4e62943bfe66159815731bf30",
+    "frontend/static/assets/village/agents/金龟次郎/portrait.png": "08a367b245fbb6c7344de362444e02333e3af315676f2c81070e3e6606ca0c78",
+    "frontend/static/assets/village/agents/金龟次郎/texture.png": "3ba2ff723ab4df9eb93fd55621ae322889606ae50a6e124a7a4c308e311d0203",
+    "frontend/static/assets/village/agents/陈屿/agent.json": "d910f1ec4db0684bf47aea92427032c8fbeddc7a20bc452b8a4b8fa7114b9179",
+    "frontend/static/assets/village/agents/陈屿/depression_config.json": "8b0db8168dc3190cf03c5741d41e4ccffb847e653fa0fbded09af3dc6ccffb09",
+    "frontend/static/assets/village/agents/陈屿/depression_config_moderate.json": "362c83682a963e355c07c4bd8e0293142b4166ff0edcbbd813d2ccf4ef1467da",
+    "frontend/static/assets/village/agents/陈屿/initial_dynamic_memories.json": "a6189aef2a86502cc76a1fb5359d875ea2a118f717741c609041a138226263fd",
+    "frontend/static/assets/village/agents/陈屿/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/陈屿/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/agents/顾晨/agent.json": "2479a5dd46041d775e24bb92ff0e98be0080e716751af9929d1ef0595d606792",
+    "frontend/static/assets/village/agents/顾晨/depression_config.json": "124db28c98fb82ba852c8d4fe03c0485e6eafcda302b284cc3791a1d58ff6a44",
+    "frontend/static/assets/village/agents/顾晨/depression_config_moderate.json": "4eb264458ed7f1240b249d62d5e7b4a64e797cc1aefb26e66fb13fe2d22e66f5",
+    "frontend/static/assets/village/agents/顾晨/initial_dynamic_memories.json": "0365f7a5ea57be9d25596baa6d429dc234efdd23aaee9c8ddefbb565488e6e11",
+    "frontend/static/assets/village/agents/顾晨/portrait.png": "f2a2349d6d9f881b9c145ff2b94cee87c7480e7577a2fa089305cd8a18edaaed",
+    "frontend/static/assets/village/agents/顾晨/texture.png": "593921c3672f33bbecd622aa4906cce797e9595c3ee65e101c508165b5c957cf",
+    "frontend/static/assets/village/maze.json": "93bd8e0000c1d228b95d48c20ed2090836045ed07717318f262a75f5efec53cb",
+    "frontend/static/assets/village/tilemap/CuteRPG_Desert_B.png": "a3b77168f04d8c6bb3b14e6ba9b1aab315e033e238f42cdb292376409ca8a37b",
+    "frontend/static/assets/village/tilemap/CuteRPG_Desert_C.png": "78e15fd0bd608f7bb159cb581d0d8e810e6140bd816df767402d3a0f0733a2c9",
+    "frontend/static/assets/village/tilemap/CuteRPG_Field_B.png": "c2b4504f8613908865d2aa08b6afcd8ba1db1a0812924edbc048b45a8acdc6c7",
+    "frontend/static/assets/village/tilemap/CuteRPG_Field_C.png": "baed604f2a3af373171097c75888ab3e4d4cbeb224b057b79827ef236aa60431",
+    "frontend/static/assets/village/tilemap/CuteRPG_Forest_B.png": "e217184126100f342eaa1510b50b7b7d063b5322fd152d88612757d108132ae7",
+    "frontend/static/assets/village/tilemap/CuteRPG_Forest_C.png": "43fb62dcce64cb4d695bd2fd71c5c283c62cffbb642390bd5379616eed553d27",
+    "frontend/static/assets/village/tilemap/CuteRPG_Harbor_C.png": "c4e1e925972a7f1dce604b48524420f1ff5a650df8051c850e3720c6453e0b30",
+    "frontend/static/assets/village/tilemap/CuteRPG_Mountains_B.png": "f0144655cea00d6873d3862d550c4d6a836303aa43153eb8be23b912cbae5026",
+    "frontend/static/assets/village/tilemap/CuteRPG_Village_B.png": "af92963707bbd9e276f4dd8846c3cabf4c0d75f5d0e2acd89c0644a11897d312",
+    "frontend/static/assets/village/tilemap/Room_Builder_32x32.png": "a6bd5690110f94d8a431803b910423d2dd834ab5c9b42f04815d6ba2e056aa6f",
+    "frontend/static/assets/village/tilemap/blocks_1.png": "1cef1851b09819b7776a0d89703f7df34f02a64b26f04ecfcf41fcfd28b1024a",
+    "frontend/static/assets/village/tilemap/interiors_pt1.png": "67cdb13cd6977794d582c76cf1075e7bd978306ea79bb1e9441f6300d5abb0f8",
+    "frontend/static/assets/village/tilemap/interiors_pt2.png": "9fa6d54340f3c16d1e93d49250eb20e55ae79acaaded75e9f2e2d7dd550e0f19",
+    "frontend/static/assets/village/tilemap/interiors_pt3.png": "93d523ee6297d54cedba5cec4a2518855c06a68f7084dd259c8eec2769294c0d",
+    "frontend/static/assets/village/tilemap/interiors_pt4.png": "1ef07dde26c683136dce0d753b6e61db3fb8b771030f3ebc260f96c43ac742b9",
+    "frontend/static/assets/village/tilemap/interiors_pt5.png": "aae724a186f1d1eaf20143908fe1141ac0e1146209460d92e128a9e68f4e24aa",
+    "frontend/static/assets/village/tilemap/tilemap.json": "342637889e0e6267c7c6a3e20b968ed21db00390f94ecbbd28321b96f3689d2a",
+    "merge_consultation_dialogues.py": "f9126d190e4b0a61a871d9cfdb037c2aca8cca4438b2c846f5fefa97ee3c966c",
+    "modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "modules/agent.py": "58b0b97ad3ce24e518514fad7644ba0e13a070c6c6e96af1bb4ab83d0050d42d",
+    "modules/cbt_minimal_controller.py": "4926d1739509287e91c7d9370de93bef7abfb518d04c78dd2dd5eaa0805a2e24",
+    "modules/complaint_graph_trace.py": "13533af0f24745f08d2eb2efbd2d5dd7c7df22ec4524c905f4e8eb5bd555d87c",
+    "modules/depression/__init__.py": "9c393ccc79b626a81f5370eb099d31445e6112167e733d3e22d1f52825183860",
+    "modules/depression/complaint_context.py": "a19ac2099a304fb58ec93fa069cc3a8da241d4b7203106beee349ce3d3d1f620",
+    "modules/depression/context_analyzer.py": "84c523a8ab5f102516119a0a95647a4524f5bee6226c09bfdf8d1f5e704af1b0",
+    "modules/depression/emotion_inferencer.py": "b7282b8b664fa672508c9f87cde7d51ddf4a29d69ba820c1f5a22fac594a39da",
+    "modules/depression/engine.py": "73a1bd5de9399a6a6adf200d06eecfbd7ba496d369a3b90851ff1a0c23816dd2",
+    "modules/depression/evidence.py": "692ab48913630beb7eef8a43e44883287a7e632c6b70719f62ee4268728989c4",
+    "modules/depression/generation_view.py": "786bdb2b5fb4656a930e8007495762ca78e1990324d8682f158b6ad16a5f9a44",
+    "modules/depression/memory_system.py": "6e4f2ffbde718c59fd34ba5732f97a0ff04406106c701efe21369e02b83677d1",
+    "modules/depression/prompt_builder.py": "97be43111ecddda80a02b72a23aff6ab815ce08488bcdebde8036d07eea3ff36",
+    "modules/depression/prompt_templates.py": "d724aa5d665f59870ce88dbaf424e56823be0c9aa647c93c7d15cdfdcef779c6",
+    "modules/depression/state_machine.py": "6fd4312e262f9fc7d25a8e5b23d9388b5ac4257060f4465370847a4e6b944ec4",
+    "modules/doctor_adapter/__init__.py": "93f9be8dcf1fa6fd7cc077412c7a73e62b6e4afa9fc622e2b34f5dae8d953072",
+    "modules/doctor_adapter/accounted_model.py": "40038e5212dd722cc5c3beadacc9422708d11448b18a2d5ce633cb27b16f6123",
+    "modules/doctor_adapter/adapter.py": "e67718549c82b8e7c12cdb63e33ad0552e9fed8904b8fa67647d6976bfaa58d8",
+    "modules/doctor_adapter/api_cost.py": "60c846867dd0340e2f7f00c4d9a6b6dd52447a664fcda2a85e622c6331f846ee",
+    "modules/doctor_adapter/cbt_controller.py": "b570a816d86b22b4afe5327822330bd82e4061762a9b39fced1fc3265cf9baa9",
+    "modules/doctor_adapter/context.py": "05f80f4c1268074d4c75a886d8cf00f19f2ce6aaed34ae99bd57eada4833d9a8",
+    "modules/doctor_adapter/driver.py": "2675cef62d7ad4eef6f03ede6c916cc768dfa6fdc74fa4955ec66830fa06c7d4",
+    "modules/doctor_adapter/history.py": "73b4503a1e992f74e0c29756f319d028e0e8a8b70106da5ef5e9b20b033ffc3c",
+    "modules/doctor_adapter/llm_runtime.py": "90685fb44a28885b1b584ace2f9e4aeb951ace52e674248fcc37835b1d236407",
+    "modules/doctor_adapter/observable_state.py": "5f121389487a91207b588c2b9b30c99515a5aac4fc340a796caec326ca587174",
+    "modules/doctor_adapter/prompt_builder.py": "cf79c7d798dc927869598e16076c95c76799fcc7588dec3bf05fb9f458f9a980",
+    "modules/doctor_adapter/session_context.py": "32f63b1d95ec51a8ac6f7c80f5ba7af220d7b787f8de4287be5e55343dabc61a",
+    "modules/doctor_adapter/structured.py": "997110e96c982d94535fd1b77c52b89e77d270e1218a6529f66b9f7cfb511a4c",
+    "modules/doctor_adapter/termination.py": "ee89e4cdb88edab21f89e61d67598f0ebb705b960e95df71f0138187bfcf206e",
+    "modules/doctor_adapter/trace.py": "f857f5cdb4e31d8e9d9ee4b8491f8d1c1d21120b089726d53b947aa0a67d0109",
+    "modules/ec_doll_memory_service_client.py": "38d9264d8a65e7f8093c0084da6124c3141ea819a4ba10e0ee5659c376363196",
+    "modules/external_memory_bridge.py": "e800ee6f09240e42156464f5d595641197ae7d709a1e7b86d57e145d5515226d",
+    "modules/game.py": "7770a8f495b814205134947a42f05a9e96cd9a1b47ca24688b9e4798977f64a0",
+    "modules/intervention_consult_record.py": "88d73d3614262727e54672da7ca09363764f15026328a64a4cd6b642ee193f1b",
+    "modules/intervention_manager.py": "04bb6fc7eb0d0af79318ca8c6899cdef5acf9f58feff423b9f5435afa8fba917",
+    "modules/maze.py": "af2f54c2ff34bebac3cc5ebbeeae8a17b2f284a1a633790e214ca8d3d22daac5",
+    "modules/memory/__init__.py": "c9ea28af5a17d0234afdb5e70a2eabddcc5847486dd5d9acac3cf1418cf3eee1",
+    "modules/memory/action.py": "aba3804345fe7365f44fdfb23a4e7250215c396afe5255f762eb5d2bbd153dba",
+    "modules/memory/associate.py": "047afc86c95860dcfdb4fc3a1105a0de2b3a3b447ff9a3937f2d3a6a2f768d02",
+    "modules/memory/event.py": "824771d715956cea64eb638220baca3e8d7253b83c839bceb186325c6ca0e678",
+    "modules/memory/schedule.py": "b297cf625eead103f4bfe8d75f2c8df6b4928028a4031e7daf0dbc0af601580f",
+    "modules/memory/spatial.py": "34a85b102543f129a297cbdf8e1fe1796f82f8de35e41275766ca3ee23a24fb7",
+    "modules/memory_injection_manager.py": "a8ca2c773a3ff86f9ecf15421abfd80e3ecf8e8c87a44c8e442a26f681313a78",
+    "modules/model/__init__.py": "8d71dc36a7709458be7c2bbe4d13ed36802c05c8a015ee6ce5f627687c366a50",
+    "modules/model/api_cost.py": "c3ae0e13292cc5a139c1675ff9c5093e8633ae6b6b1f49170822c310932d22a1",
+    "modules/model/endpoint_pool.py": "b212dfa3df5c633a646297a12b23e6208d48a6fe44b2da18471d1508b1c9b756",
+    "modules/model/forced_config.py": "92cf4234266475ed0f9735ef0d8461d86fdf8160c8ce3c7916e007890c501e7b",
+    "modules/model/llm_model.py": "f76594cf1a3f19002b75fdd6b50ddf716275e8e6cb731516f8e0e8e2e0d4facd",
+    "modules/patient_adapter/__init__.py": "6553a4b8db72ea44e4928c51863b6c121c0de21b6ae8f504e33c824b0b410258",
+    "modules/patient_adapter/anna_base.py": "803f19a78040e37f2640cf0cf008c713bf4dd2097ab31f98216669326e4a3e00",
+    "modules/patient_adapter/base.py": "9a1d289a24d064cc9a7a7ddcef5bac1fbd3ee9f64b28ee37b22245bc201a6632",
+    "modules/patient_adapter/case_builder.py": "4d85f9e4a22dea198264900cf576ee36503c4e54f7a284fb4894cfd38c118350",
+    "modules/patient_adapter/case_mapping.py": "1c8da7e59ad871299dd4fcd664e2f70f087ee8ecee8b0f8906c570ecc3e90012",
+    "modules/patient_adapter/compat/__init__.py": "7ba8de615402195df4993de87103d0a2ea4795a90da4d888bd90d8cbe3458a28",
+    "modules/patient_adapter/compat/anna_dynamic/__init__.py": "7ba8de615402195df4993de87103d0a2ea4795a90da4d888bd90d8cbe3458a28",
+    "modules/patient_adapter/compat/anna_dynamic/anna_agent_template.py": "dc5ca66bd721c5660206563b9c77b54c50e4fa925bd7f1676521c42d5e02bafc",
+    "modules/patient_adapter/compat/anna_dynamic/backbone.py": "8695f5723eac2862e1c10e72a2812a4dd8d466fb095e1770447e5e428f882db9",
+    "modules/patient_adapter/compat/anna_dynamic/complaint_chain.py": "ec4270673324c26cb5c49d4777989cffdff54155d948de18a19ce635a32ee8a8",
+    "modules/patient_adapter/compat/anna_dynamic/complaint_elicitor.py": "bf1e76b6068976f10b2654e804dfaf4b047be88e7674ffc49242771952f8e63e",
+    "modules/patient_adapter/compat/anna_dynamic/emotion_modulator.py": "76feed6fa4af1c13c154c879bccdded589c3e41fc1ad574c8f080723a7faa918",
+    "modules/patient_adapter/compat/anna_dynamic/emotion_pertuber.py": "07bc0b104b4b4eb62b61b6043d2d24f88de7dea7b9c21fadeb55dc8e612879eb",
+    "modules/patient_adapter/compat/anna_dynamic/event_trigger.py": "0072bf24e2aa93c5f37d7e630cdee4b31c5a6e0678101ab2933e36bc81afaa96",
+    "modules/patient_adapter/compat/anna_dynamic/fill_scales.py": "d6ad3f6eb8f7d50576e8f9824d2fb897b493211cb413573e57580cde7c3894ca",
+    "modules/patient_adapter/compat/anna_dynamic/memory/__init__.py": "7ba8de615402195df4993de87103d0a2ea4795a90da4d888bd90d8cbe3458a28",
+    "modules/patient_adapter/compat/anna_dynamic/memory/chunking.py": "5e5b1ee81eb545d3772a0c983c29c4656834118a981819b5decd8aa933a29566",
+    "modules/patient_adapter/compat/anna_dynamic/memory/models.py": "84d0afe8393b0da05a15e13bf50d69d5c0fe7f7b3e0a57e4e37ec34d9fffe2a7",
+    "modules/patient_adapter/compat/anna_dynamic/memory/store.py": "4346af76eef9aebbfd5bc54da3d613bd39a0526dad6870161f5b78a2228a6c98",
+    "modules/patient_adapter/compat/anna_dynamic/querier.py": "154684f4a8cb66995e04240966774f25092cdf629ea36c2b766aba5f5979af6e",
+    "modules/patient_adapter/compat/anna_dynamic/scales/__init__.py": "7ba8de615402195df4993de87103d0a2ea4795a90da4d888bd90d8cbe3458a28",
+    "modules/patient_adapter/compat/anna_dynamic/session.py": "75632abd458ca0842a6cabb48f190f3dec66a3db4c975f745e403d298544d187",
+    "modules/patient_adapter/compat/anna_dynamic/short_term_memory.py": "d04a9c44540b3774d996ea4d814a44cf908b857642908ec48bb2cb43ff60e8d1",
+    "modules/patient_adapter/compat/anna_dynamic/style_analyzer.py": "46df8991bc8b5ef8eff155756cb23c4170d29cdade9dd91a683e64611d1d67bc",
+    "modules/patient_adapter/compat/anna_dynamic/tool_calls.py": "fbe697977bcdde6c615e445b208a8115bcc1e98a17d4341344be0ddce43f33e8",
+    "modules/patient_adapter/compat/mindvoyager_native.py": "28569ce8db0336e20beb9e49970a84eb6a2b095b1e0fc533c418b54d4ea00e81",
+    "modules/patient_adapter/compat/mindvoyager_schema.py": "e6a9957a25e1b527785c0b949c2b74494edc5ebfb27893e9aab7c15275a616a2",
+    "modules/patient_adapter/compat/patientact_constants.py": "58e5871f5cced51ffeddebce1a99216aca35a7b96eb24adf3ec179921896f7c1",
+    "modules/patient_adapter/compat/patientact_native.py": "390843d742856e0fed4c90d617950c74aab98e530ef2c6f9f57040f196dfdfa3",
+    "modules/patient_adapter/compat/patienthub_client.py": "19bf23f435aebdb6d0c0cc77677de4b9dadff7a3b4bb68259c1b7066df39a5f7",
+    "modules/patient_adapter/compat/roleplay_prompts.py": "aa91eef56345442d8ebd06bd5f0c224973d35c9c7d65a55621db1f96d783839a",
+    "modules/patient_adapter/contracts.py": "c7d6bbd57d46208bab850f6fc26e8987ed17c66c54659c9875e5fcbb0a8d57cf",
+    "modules/patient_adapter/driver.py": "b7d25451b5eeb983944817200c1f2ce933a8d73271a25727d82e9e89e15fa541",
+    "modules/patient_adapter/llm_runtime.py": "a5785776277c6cc90cb5e1818324760821ec6ccc5d50aa60379bd482f4bf2271",
+    "modules/patient_adapter/mind_voyager.py": "56c00823574658187afc483a241f4005f4e26a980ac19d3249ebb27b4f987da8",
+    "modules/patient_adapter/patient_act.py": "982ce16b3dd39b88da8d80ec3b81288414e9642a13642062b87a62cad868d39f",
+    "modules/patient_adapter/patient_psi.py": "20cda769a0d7c29c2cda3a6aae057fe0afc76320f82b89d3bd0f795cf912e70c",
+    "modules/patient_adapter/registry.py": "9ddcbe7ac36d99e09ec72b8bc702863bbf504c438df1715be914f8d19760fa31",
+    "modules/patient_adapter/roleplay_doh.py": "0a6c78d4fc84df779c8d1862c18d4f15b687c52a17d75780335d1bbdbde1dc04",
+    "modules/patient_adapter/routing.py": "b817f3258a3c25510426689a52aaf9dba05ea2f0e7be57a84d982382c952a67c",
+    "modules/prompt/__init__.py": "0680c94017b4a85a2fe5e2d1c8269d0f1d7634fbf75c8ea6e0f7954484cdcf9f",
+    "modules/prompt/scratch.py": "2e78fe2af2a0d9a76cbd741a7e2033980a4ed712e2628bbd7be2052fbd56805a",
+    "modules/resident_chat_scheduler.py": "c65a176a4cfb97dac802758a016df54b0e481481f6036270abf2e67e40e42404",
+    "modules/session_prompt_injection_manager.py": "53e8b374136c32b24802c0cd26408a25d1bb8ad7314edac36abebf6bce2d4f0b",
+    "modules/simulation_event_recorder.py": "4ed3f6a5e015de8926532b0d53480393a4bec827a420b3a0d82fcf40d2471939",
+    "modules/staged_eval_manager.py": "b3354464e1cbfb4b35cef22a36ff488b731bf56c1513886fd09725167faab646",
+    "modules/storage/__init__.py": "84e6c120078d9602a05b6900c6d4a5c5e9392494e623eacd9d2a40dec8a2803f",
+    "modules/storage/index.py": "6dcde179befa94f75c2a8316cacc96476009643ff3e3acbbb3c5d5c4f32190e0",
+    "modules/utils/__init__.py": "7d1e552067e76a9b9536b30d0c7ca4111c76e0c0b773d018ab51d5228148e9ca",
+    "modules/utils/arguments.py": "ae0c3e18e4bd0a7d178530d0b4284735ca13f13304b57b008fee9949ea98a18b",
+    "modules/utils/log.py": "5f2ba22648e93fdc2de18267ae20cafede86087b79c2cc17547dacda88aeb5d9",
+    "modules/utils/namespace.py": "17360c62b1712bb3fb8f70c2f63bde2a7f721fa6a95dd9aaf5be37edae34c8f8",
+    "modules/utils/timer.py": "24df7cbc5bcf5eb517c9948864ca1e358518e9f442adc9d7cedd831202176fc5",
+    "replay_protocol.py": "451a578f5cdc4a75161eeca3c4e7edcaad30fe87abb30810548cab55289a76ea",
+    "runshells/maintenance/archive_repeat_batch.py": "175f8a97e8bbfbf9242160ebded28610c718916a9f35ad5042f29cca50a40054",
+    "runshells/run_batch_then_repeat_eval.sh": "d184ab48fd8371cfedf755137a2d6dd87b564a6c867fccdd874c1261d0ff5c4d",
+    "runshells/simulation/baseline_recovery_transport.py": "61fc6639adc05a1dca3b62511cf5c2e4e22cf814d68b53bf0ba0ed8df28c08d9",
+    "runshells/simulation/common/artifact_digest.py": "20127d460e0714a16354036fffa8547f2991a935ad14f2f5354ff95dd57455f0",
+    "runshells/simulation/common/cbt_experiment_config.py": "dc5cd3f71fe2d614ac1005dbbfa555898ca3080b8e8efd975f8ca84545b0ebdf",
+    "runshells/simulation/common/dual_persona_protocol.py": "d88f8804bef3c640681f6478cfbd840bae6a429ae5d9f4faeebb6ef0c553e83d",
+    "runshells/simulation/common/emergency_resource_guard.py": "dd3cd6b36253bad7896363636179e6eef16aa2a1a027185de6d2c7fc035adf91",
+    "runshells/simulation/common/kabuda_variant_runtime.py": "a4ae1d080f2247d3fd0d18983bb013cb3aeec22f632bf92eafd2487736261cfb",
+    "runshells/simulation/common/owned_vllm_services.py": "afbceafa7570e796ab8709d3a29963345cb179798d36bc52f450e5864860ef32",
+    "runshells/simulation/followup/run_post_sim_followup.py": "8afec7f98f491cbf8ffb50a2df4014df8a8ff2998c8fb7fefcee50bcce401f87",
+    "runshells/simulation/followup/watch_followup_then_repeat_eval.py": "a9083b80e0b7c0fbdc430b1516f810d6fbf7e221a4d8db1ef247bb2cd307d96d",
+    "runshells/simulation/monitor_baseline_first_round.py": "f5c19675cacf944aae9d26985bc066f2e027b78212c6f902c454e08f31091485",
+    "runshells/simulation/probe_patientact_json_envelope.py": "a90183b04653aae63bfa072a832a6b2dcb56e258b21377b247fcd7caa6cc0c7c",
+    "runshells/simulation/probe_roleplay_check_backend.py": "81511971d994ec3bfb89dcb924341748d28a1388c9664172587439d9d5b6a11e",
+    "runshells/simulation/recover_baseline_first_round_services.py": "2a4fdbf4a9c5a9242fceced160fb80150603bdf2ba66908f82e9d2277fc86dd7",
+    "runshells/simulation/recover_baseline_formal_services.py": "962b38ae13186c7856bb889ecd4362043578dcdded8e7f8003c7a0890bbcec6e",
+    "runshells/simulation/recover_baseline_r02_services.py": "472ff6b63886bec513c61430a0463dc9348c73dfb05ff7aa605ce306699c08f8",
+    "runshells/simulation/recovery/detect_forced_llm_rollback.py": "e4f12f35462dacf7f634d4edd13ba6c6935d42c39721b939d77d408b436f3235",
+    "runshells/simulation/recovery/prepare_sparse_checkpoint_resume.py": "ae5265b23e7fa90340e50ab22be4845bc5fadb8337660f04338c0ff95a82bd88",
+    "runshells/simulation/recovery/refresh_resume_model_routing.py": "d0f55b25345a82a50e7572decd062bbc2e464aa303b9a576ff71323eaa03b4a6",
+    "runshells/simulation/resume_baseline_first_round.py": "40f8fbcd7308ad963ec3e022530703a71abf0ebbb6316f53380d3e3d2b35c01d",
+    "runshells/simulation/resume_baseline_formal.py": "8cae5e8a2d22fddb6c5a9958ae8873723dbb1d8cfb9ba5ed53120e8882f4f487",
+    "runshells/simulation/resume_baseline_r02.py": "2cff912d0da1bb81df587737db4f2adcbbe5fe768891e1e818d666c2735f59f9",
+    "runshells/simulation/roleplay_check_backend.py": "2fd9f4786e52977f04e9828c66fb54a44b9bee550a67092e204d5b3fe5ea42d5",
+    "runshells/simulation/run_1024_zhou_yuanhang.py": "63c17be5c9b68d8189a459f9678f7d3263f9f0545fa36b3f7ced90ce2e088cf2",
+    "runshells/simulation/run_1025_xu_fanghua.py": "a2dd252bba83f289b0642c212ef83d973725d0f8b8660447dbd2f896a61ebf86",
+    "runshells/simulation/run_1101_dual_persona.py": "89e5efabfcb3850600f0d1ee2ebe2a49dcdb37181824278e4902b51985db7ca7",
+    "runshells/simulation/run_baseline_first_round.py": "a5c7edab83f86b809a1c71172bf18b96ac4180c467151e6588fc6c63c0ae2ac6",
+    "runshells/simulation/run_baseline_r02.py": "5c5fee5fd433474e35abbe67614e366e17258351e8c8bfedf645913865439920",
+    "runshells/simulation/run_baseline_r02_services.py": "6af3f586f35d8441592effe1a431bf156440583e437303f247ff104f66ad4704",
+    "runshells/simulation/run_baseline_study.py": "eb96e2ed1426b2de4e9edcc412dc8ae5d27ca9920731cb624311b16d59897f99",
+    "runshells/simulation/run_batch_experiment.py": "7c247d4a5753c88dd2801a36a90fc98a2e61fa0be13f392282cfda798d971843",
+    "runshells/simulation/run_doctor_adapter.py": "7906db02fb5a03037224e2adab27cb139c410a27a0337c379dc339fd763c6a5e",
+    "runshells/simulation/run_one_experiment.py": "fb5cf37d39c28e03d3c43f5d496329bc541499851be89290843bd6b873b63ba4",
+    "runshells/simulation/run_patient_baseline_study.py": "52fd1751c8238fd14f999b2d4a570cbc5eb534f092e824b891ec20cca58db467",
+    "runshells/simulation/scales/recover_frozen_scale_context_ablation_phq9.py": "8d9e1d9a90bd4d3bc0c6e7efb55b9db4ce221433d008e5198f0ed585a3a3cf72",
+    "runshells/simulation/scales/recover_staged_eval_scores.py": "eb495099a89eddd2be1da34fa1e83638a4ef6b87c8eac98adbe6b769b93af66d",
+    "runshells/simulation/scales/run_archived_repeat_scale_eval.py": "5439d34ae374db0d1e0b02d3cee2e6cc9ca8e61eb516b9a1ab470ef1080cffcc",
+    "runshells/simulation/scales/run_extra_scale_compare.py": "c6d2048c302165a02c7b7108713d52ffc6613c8b010d3bb3e0ca161f0225b994",
+    "runshells/simulation/scales/run_extra_scale_eval.py": "4519d18c52f9904cbb61e2f383c386da8f8d5d69136b484536e3726f63721aee",
+    "runshells/simulation/scales/run_frozen_scale_context_ablation.py": "4832588bfb670629bf9d378233cda3a234fe9e3d3f44f1db315db2d268ad7d14",
+    "runshells/simulation/scales/run_frozen_scale_context_ablation_worker.py": "1c15fc3742996efbff375ed823c989bb994b7294eb68d41cd50d322d098fae75",
+    "runshells/simulation/scales/run_immediate_repeat_scale_eval.py": "f2f60709cb7c1d5f9949ef0c4b8ac4d3c899edbe2dfc0dd21797524d65c56387",
+    "runshells/simulation/scales/run_scale_worker.py": "422c9268e7f1139028318b8b637966f14ce9b4b68c781b8521c2a13c3a09136d",
+    "runshells/simulation/scales/run_score_worker.py": "e55d354924f4842cbc90db1be519eda487dcc05d98b4285ea3ac01deeb1dc56e",
+    "runshells/simulation/scales/run_staged_eval_worker.py": "8d3c3b2e5879c5308a52bc91f2157a79587b828abd9bae38551962d2c890bc02",
+    "runshells/simulation/scales/run_t0_repeat_eval.py": "b3825e2185d510f3e6ab420cfa364503a91d5a666523d19e47a517ae4e0f9892",
+    "runshells/simulation/scales/scale_protocol.py": "5d5a2edee4fd526033b116d5a8155379c63a5edb7b539e95208c783d09449694",
+    "runshells/simulation/scales/validate_scale_score_results.py": "60d90c62072804372ec82b449d75f85144464c8e531dd968fa05fd447ea8acf6",
+    "runshells/simulation/sim_batch.sh": "a1b9d679f10983b80b6db2c733f334f1ddabdbff673abd9f92aaf4e03df386da",
+    "runshells/simulation/sim_replay.sh": "fadcf84e7f81953b70a41d9b00aec71a62f9d9ecc7157c8ea41a7bbd4178b295",
+    "runshells/simulation/sim_run.sh": "34f2b66708bce69baa6e8932413f26161b2942dbed2325f2afe97de06c233185",
+    "runshells/simulation/sim_status.sh": "9d7a99a08233cde6f5bd24662aeb1b16c3f9e8242e7a3fc41da932b6db8ed8a3",
+    "scripts/analysis/visualize_agent_memory.py": "c56d0089985bf34485e5e59c25711c05e10d11ce25c5eb8d4895641438f85150",
+    "scripts/external_memory/visualize_external_memory_audit.py": "5e56804ffe1352b5f39afdc24d1458269f8e88bc947726926f808c52b4a54315",
+    "simulation_roster.py": "d952bf577fbc65cc5bb8f863ce5e4562d5e65bdcc89b4ff37912f65a20f9ef8a",
+    "start.py": "1dab7f5d5d6a873786567e3a8b8f905daf85955a9bc1d76e8226684fbce76370",
+    "tests/live/live_vllm_preflight.py": "7a6c1b5adf87d19c455ca0ff485335a72080428d1b666934b7ff8949b5b6c041"
+  },
+  "model_config_hashes": {
+    "/data/zyli/MODEL/Qwen3-8B/config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "/data/zyli/MODEL/bge-m3/config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa"
+  },
+  "prepared_at": "2026-11-01T04:31:10.515141+00:00",
+  "scheduler_pid": 2952719,
+  "scheduler_sid": 2952719,
+  "scheduler_identity": {
+    "pid": 2952719,
+    "pgid": 2952719,
+    "starttime": "156745269",
+    "state": "R"
+  },
+  "started_at": "2026-11-01T04:31:19.832985+00:00",
+  "disk_at_launch": {
+    "at": "2026-11-01T04:31:19.833024+00:00",
+    "free_bytes": 154223726592,
+    "free_gib": 143.63203811645508
+  },
+  "watchdog_pid": 2952729,
+  "api_preflight": {
+    "at": "2026-11-01T04:31:20.103323+00:00",
+    "status": "passed",
+    "http_status": 200,
+    "models": [
+      "deepseek-flash",
+      "deepseek-v4-pro"
+    ],
+    "paid_calls": 0,
+    "forced_llm": {
+      "enabled": true,
+      "provider": "openai",
+      "model": "deepseek-flash",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "retry": 5,
+      "temperature": 0.5,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "high",
+      "caller_overrides": {
+        "decide_chat_terminate_forced": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "consult_record_generate": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "environment_task_outcome": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "consult_history_summary_forced_llm": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "current_session_context_summary": {
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      },
+      "decide_chat_terminate_retry": 5,
+      "decide_chat_terminate_force_forced_llm": true
+    },
+    "credential_present": true
+  },
+  "service_deployment": {
+    "status": "ready",
+    "created_at": "2026-11-01T04:31:20.425296+00:00",
+    "owner_pid": 2952719,
+    "owner_identity": {
+      "pid": 2952719,
+      "state": "R",
+      "ppid": 1,
+      "pgid": 2952719,
+      "sid": 2952719,
+      "start_ticks": 156745269,
+      "uid": 22639
+    },
+    "source_services": "/home/zyli/generative_agents-2/.vllm/1024/services.json",
+    "source_sha256": "9a70ba9abb957297752ec985bf72c987735ac18efac8044eb2aab100eaade51c",
+    "runtime": "0929 original vLLM0.29.0+cu129 torch2.13.0+cu129 transformers5.17.0",
+    "environment_overrides": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "TOKENIZERS_PARALLELISM": "false",
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PATH": "/data/tanhao/envs-packed/vllm/bin:/data/zyli/conda/envs/llm-depression/bin:/home/zyli/.codex/tmp/arg0/codex-arg0LfAdbE:/home/zyli/.vscode-server/cli/servers/Stable-7e7950df89d055b5a378379db9ee14290772148a/server/bin/remote-cli:/data/zyli/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/zyli/.vscode-server/extensions/openai.chatgpt-26.51002.51308/bin/linux-x86_64",
+      "VLLM_CACHE_ROOT": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/cache",
+      "TORCHINDUCTOR_CACHE_DIR": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/torchinductor"
+    },
+    "gpu_preflight": {
+      "at": "2026-11-01T04:31:20.423715+00:00",
+      "devices": [
+        {
+          "index": 0,
+          "uuid": "GPU-fbd3f8b0-24b2-985f-b647-489556070b48",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24066,
+          "utilization": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-611c85d7-4967-f1f1-e20e-f8c1b74b9310",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24066,
+          "utilization": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-fd1cc35a-9b01-c861-5482-686b4990d70b",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24066,
+          "utilization": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-20dcdc11-adbb-3ea9-b582-1b89a020a543",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 22304,
+          "utilization": 24
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-930f9e84-5ed8-b68c-21b7-3c6759aeb7df",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24067,
+          "utilization": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-fe05fa44-16a5-5fdf-39cf-49803a1b90de",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24065,
+          "utilization": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-be4d9e18-9420-c656-3666-96dc0a45d42c",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24065,
+          "utilization": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-46a1bc7e-093f-ab76-2bf1-35b0ae1fd66e",
+          "name": "NVIDIA GeForce RTX 4090",
+          "total_mib": 24564,
+          "free_mib": 24056,
+          "utilization": 0
+        }
+      ],
+      "applications": [
+        {
+          "gpu_uuid": "GPU-20dcdc11-adbb-3ea9-b582-1b89a020a543",
+          "pid": 2874433,
+          "process_name": "/home/zhliu/UWM-3D-vision-correction/.venv_gpu_py312/bin/python",
+          "used_memory_mib": "1754"
+        }
+      ]
+    },
+    "selected_gpus": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "excluded_gpus": [
+      3
+    ],
+    "services": [
+      {
+        "kind": "qwen",
+        "port": 18000,
+        "gpu": 0,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18000",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18000.log",
+        "pid": 2952751,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.428599+00:00",
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156745354,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:12.929297+00:00"
+      },
+      {
+        "kind": "qwen",
+        "port": 18002,
+        "gpu": 1,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18002",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18002.log",
+        "pid": 2952752,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.431545+00:00",
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156745354,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:13.050871+00:00"
+      },
+      {
+        "kind": "qwen",
+        "port": 18004,
+        "gpu": 2,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18004",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18004.log",
+        "pid": 2952753,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.434744+00:00",
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156745354,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:13.141492+00:00"
+      },
+      {
+        "kind": "qwen",
+        "port": 18006,
+        "gpu": 4,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18006",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18006.log",
+        "pid": 2952754,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.437718+00:00",
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156745355,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:13.221541+00:00"
+      },
+      {
+        "kind": "qwen",
+        "port": 18008,
+        "gpu": 5,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18008",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18008.log",
+        "pid": 2952755,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.440813+00:00",
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156745355,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:13.342617+00:00"
+      },
+      {
+        "kind": "qwen",
+        "port": 18010,
+        "gpu": 6,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/Qwen3-8B",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "qwen3-8b-vllm",
+          "--port",
+          "18010",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.94",
+          "--max-model-len",
+          "32768"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/qwen_18010.log",
+        "pid": 2952756,
+        "status": "ready",
+        "started_at": "2026-11-01T04:31:20.444138+00:00",
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156745355,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:33:13.433649+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18001,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18001",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18001.log",
+        "pid": 2960464,
+        "status": "ready",
+        "started_at": "2026-11-01T04:33:13.437731+00:00",
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156756655,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:34:02.298093+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18003,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18003",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18003.log",
+        "pid": 2962538,
+        "status": "ready",
+        "started_at": "2026-11-01T04:34:02.300674+00:00",
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156761541,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:34:36.256847+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18005,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18005",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18005.log",
+        "pid": 2964911,
+        "status": "ready",
+        "started_at": "2026-11-01T04:34:36.259284+00:00",
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156764937,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:35:10.281329+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18007,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18007",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18007.log",
+        "pid": 2967597,
+        "status": "ready",
+        "started_at": "2026-11-01T04:35:10.284495+00:00",
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156768339,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:35:44.271401+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18009,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18009",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18009.log",
+        "pid": 2968452,
+        "status": "ready",
+        "started_at": "2026-11-01T04:35:44.274413+00:00",
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156771738,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:36:18.318074+00:00"
+      },
+      {
+        "kind": "bge",
+        "port": 18011,
+        "gpu": 7,
+        "command": [
+          "/data/tanhao/envs-packed/vllm/bin/python",
+          "-m",
+          "vllm.entrypoints.cli.main",
+          "serve",
+          "/data/zyli/MODEL/bge-m3",
+          "--host",
+          "127.0.0.1",
+          "--served-model-name",
+          "bge-m3-vllm",
+          "--port",
+          "18011",
+          "--dtype",
+          "half",
+          "--gpu-memory-utilization",
+          "0.12",
+          "--max-model-len",
+          "8192",
+          "--runner",
+          "pooling",
+          "--convert",
+          "embed"
+        ],
+        "log": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/bge_18011.log",
+        "pid": 2970868,
+        "status": "ready",
+        "started_at": "2026-11-01T04:36:18.321267+00:00",
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156775143,
+        "uid": 22639,
+        "ready_at": "2026-11-01T04:36:52.385053+00:00"
+      }
+    ],
+    "profile_note": "1024 commands unchanged except ports; six Qwen and six BGE replicas; BGE warmup is sequential",
+    "updated_at": "2026-11-02T09:45:11.763617+00:00",
+    "owned_process_identities": [
+      {
+        "pid": 2952751,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952752,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952753,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952754,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2952755,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2952756,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2953016,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156746110,
+        "uid": 22639
+      },
+      {
+        "pid": 2953019,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156746115,
+        "uid": 22639
+      },
+      {
+        "pid": 2953020,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156746116,
+        "uid": 22639
+      },
+      {
+        "pid": 2953022,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156746124,
+        "uid": 22639
+      },
+      {
+        "pid": 2953024,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156746149,
+        "uid": 22639
+      },
+      {
+        "pid": 2953038,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156746192,
+        "uid": 22639
+      },
+      {
+        "pid": 2953394,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747230,
+        "uid": 22639
+      },
+      {
+        "pid": 2953395,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747230,
+        "uid": 22639
+      },
+      {
+        "pid": 2953406,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747234,
+        "uid": 22639
+      },
+      {
+        "pid": 2953407,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747235,
+        "uid": 22639
+      },
+      {
+        "pid": 2953408,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156747236,
+        "uid": 22639
+      },
+      {
+        "pid": 2953409,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156747236,
+        "uid": 22639
+      },
+      {
+        "pid": 2953425,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747277,
+        "uid": 22639
+      },
+      {
+        "pid": 2953426,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747277,
+        "uid": 22639
+      },
+      {
+        "pid": 2953434,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156747288,
+        "uid": 22639
+      },
+      {
+        "pid": 2953435,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156747288,
+        "uid": 22639
+      },
+      {
+        "pid": 2953522,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156747396,
+        "uid": 22639
+      },
+      {
+        "pid": 2953525,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156747397,
+        "uid": 22639
+      },
+      {
+        "pid": 2953840,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747940,
+        "uid": 22639
+      },
+      {
+        "pid": 2953841,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747940,
+        "uid": 22639
+      },
+      {
+        "pid": 2953845,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747942,
+        "uid": 22639
+      },
+      {
+        "pid": 2953846,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747942,
+        "uid": 22639
+      },
+      {
+        "pid": 2953851,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747950,
+        "uid": 22639
+      },
+      {
+        "pid": 2953853,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747952,
+        "uid": 22639
+      },
+      {
+        "pid": 2954005,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748010,
+        "uid": 22639
+      },
+      {
+        "pid": 2954033,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748015,
+        "uid": 22639
+      },
+      {
+        "pid": 2954058,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748076,
+        "uid": 22639
+      },
+      {
+        "pid": 2954064,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748078,
+        "uid": 22639
+      },
+      {
+        "pid": 2954151,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156748098,
+        "uid": 22639
+      },
+      {
+        "pid": 2954373,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156748183,
+        "uid": 22639
+      },
+      {
+        "pid": 2954375,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156748186,
+        "uid": 22639
+      },
+      {
+        "pid": 2954381,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748205,
+        "uid": 22639
+      },
+      {
+        "pid": 2954402,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748231,
+        "uid": 22639
+      },
+      {
+        "pid": 2954449,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748273,
+        "uid": 22639
+      },
+      {
+        "pid": 2954458,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748298,
+        "uid": 22639
+      },
+      {
+        "pid": 2957687,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156752985,
+        "uid": 22639
+      },
+      {
+        "pid": 2960464,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156756655,
+        "uid": 22639
+      },
+      {
+        "pid": 2960965,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156757389,
+        "uid": 22639
+      },
+      {
+        "pid": 2961444,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156758596,
+        "uid": 22639
+      },
+      {
+        "pid": 2961445,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156758596,
+        "uid": 22639
+      },
+      {
+        "pid": 2961669,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759277,
+        "uid": 22639
+      },
+      {
+        "pid": 2961671,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759279,
+        "uid": 22639
+      },
+      {
+        "pid": 2961723,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759395,
+        "uid": 22639
+      },
+      {
+        "pid": 2962538,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156761541,
+        "uid": 22639
+      },
+      {
+        "pid": 2964323,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156762757,
+        "uid": 22639
+      },
+      {
+        "pid": 2964324,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156762757,
+        "uid": 22639
+      },
+      {
+        "pid": 2964561,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156763408,
+        "uid": 22639
+      },
+      {
+        "pid": 2964564,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156763415,
+        "uid": 22639
+      },
+      {
+        "pid": 2964911,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156764937,
+        "uid": 22639
+      },
+      {
+        "pid": 2965380,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766186,
+        "uid": 22639
+      },
+      {
+        "pid": 2965381,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766187,
+        "uid": 22639
+      },
+      {
+        "pid": 2965543,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766864,
+        "uid": 22639
+      },
+      {
+        "pid": 2965545,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766867,
+        "uid": 22639
+      },
+      {
+        "pid": 2965594,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156767037,
+        "uid": 22639
+      },
+      {
+        "pid": 2967597,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156768339,
+        "uid": 22639
+      },
+      {
+        "pid": 2967919,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156769535,
+        "uid": 22639
+      },
+      {
+        "pid": 2967920,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156769535,
+        "uid": 22639
+      },
+      {
+        "pid": 2968072,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770284,
+        "uid": 22639
+      },
+      {
+        "pid": 2968074,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770287,
+        "uid": 22639
+      },
+      {
+        "pid": 2968143,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770388,
+        "uid": 22639
+      },
+      {
+        "pid": 2968184,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770416,
+        "uid": 22639
+      },
+      {
+        "pid": 2968452,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156771738,
+        "uid": 22639
+      },
+      {
+        "pid": 2968786,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156772988,
+        "uid": 22639
+      },
+      {
+        "pid": 2968787,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156772989,
+        "uid": 22639
+      },
+      {
+        "pid": 2970197,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773710,
+        "uid": 22639
+      },
+      {
+        "pid": 2970216,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773713,
+        "uid": 22639
+      },
+      {
+        "pid": 2970548,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773812,
+        "uid": 22639
+      },
+      {
+        "pid": 2970561,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773840,
+        "uid": 22639
+      },
+      {
+        "pid": 2970868,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156775143,
+        "uid": 22639
+      },
+      {
+        "pid": 2971164,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156776421,
+        "uid": 22639
+      },
+      {
+        "pid": 2971165,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156776421,
+        "uid": 22639
+      },
+      {
+        "pid": 2971392,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777161,
+        "uid": 22639
+      },
+      {
+        "pid": 2971396,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777164,
+        "uid": 22639
+      },
+      {
+        "pid": 2971460,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777262,
+        "uid": 22639
+      }
+    ],
+    "local_inference_preflight": {
+      "at": "2026-11-01T04:36:53.969290+00:00",
+      "status": "passed",
+      "paid_api_calls": 0,
+      "services": [
+        {
+          "port": 18000,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507812,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-ae16725a6bd5a302",
+                "object": "model_permission",
+                "created": 1793507812,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:52.394946+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18000.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18000.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18000.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.260064119938761,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:52.658463+00:00"
+          }
+        },
+        {
+          "port": 18002,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507812,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-b6eb9b11ed62c5a3",
+                "object": "model_permission",
+                "created": 1793507812,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:52.669000+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18002.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18002.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18002.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.15859737107530236,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:52.829776+00:00"
+          }
+        },
+        {
+          "port": 18004,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507812,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-8c3b14115a49d90b",
+                "object": "model_permission",
+                "created": 1793507812,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:52.839079+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18004.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18004.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18004.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.16319493600167334,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:53.004272+00:00"
+          }
+        },
+        {
+          "port": 18006,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-8d76f79f460bd35e",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.012959+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18006.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18006.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18006.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.15208201413042843,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:53.166858+00:00"
+          }
+        },
+        {
+          "port": 18008,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-a6bafab340b42473",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.176714+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18008.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18008.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18008.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.1623618369922042,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:53.340972+00:00"
+          }
+        },
+        {
+          "port": 18010,
+          "kind": "qwen",
+          "model": {
+            "id": "qwen3-8b-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/Qwen3-8B",
+            "parent": null,
+            "max_model_len": 32768,
+            "permission": [
+              {
+                "id": "modelperm-abc6c002801092d1",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "json_probe_passed": true,
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 27,
+            "total_tokens": 33,
+            "completion_tokens": 6,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": null
+          },
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.349892+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18010.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18010.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/qwen_18010.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.1537376360502094,
+            "response_bytes": 697,
+            "usage": {
+              "prompt_tokens": 27,
+              "total_tokens": 33,
+              "completion_tokens": 6,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "finish_reason": "stop",
+            "validated_at": "2026-11-01T04:36:53.505580+00:00"
+          }
+        },
+        {
+          "port": 18001,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-a5f1b63fd91370f0",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.513506+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18001.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18001.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18001.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.05448567005805671,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.570191+00:00"
+          }
+        },
+        {
+          "port": 18003,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-b916fa2d91dc3c5f",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.577998+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18003.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18003.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18003.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.047720465110614896,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.627846+00:00"
+          }
+        },
+        {
+          "port": 18005,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-831ecc215c607458",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.635638+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18005.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18005.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18005.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.05076335510239005,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.688507+00:00"
+          }
+        },
+        {
+          "port": 18007,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-8889171211562ce9",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.696193+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18007.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18007.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18007.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.04385248105973005,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.742061+00:00"
+          }
+        },
+        {
+          "port": 18009,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-af96d4933af525f5",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.750039+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18009.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18009.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18009.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.044183352030813694,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.796316+00:00"
+          }
+        },
+        {
+          "port": 18011,
+          "kind": "bge",
+          "model": {
+            "id": "bge-m3-vllm",
+            "object": "model",
+            "created": 1793507813,
+            "owned_by": "vllm",
+            "root": "/data/zyli/MODEL/bge-m3",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+              {
+                "id": "modelperm-a54cb20dc24b4e49",
+                "object": "model_permission",
+                "created": 1793507813,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          },
+          "version": {
+            "version": "0.29.0"
+          },
+          "embedding_dimensions": 1024,
+          "probe_receipt": {
+            "at": "2026-11-01T04:36:53.803904+00:00",
+            "status": "passed",
+            "request_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18011.request.json",
+            "raw_response_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18011.response.json",
+            "metadata_path": "/data/zyli/CODE/generative_agents-2/.vllm/1101_dual_persona_attempt02/local_probes/bge_18011.metadata.json",
+            "synthetic_text_only": true,
+            "paid_api_calls": 0,
+            "http_status": 200,
+            "elapsed_seconds": 0.04356663394719362,
+            "response_bytes": 21971,
+            "usage": {
+              "prompt_tokens": 7,
+              "total_tokens": 7,
+              "completion_tokens": 0,
+              "prompt_tokens_details": null,
+              "completion_tokens_details": null
+            },
+            "validated_at": "2026-11-01T04:36:53.849729+00:00"
+          }
+        }
+      ]
+    },
+    "ready_at": "2026-11-01T04:36:53.970978+00:00",
+    "last_health_check": {
+      "at": "2026-11-02T09:45:11.763595+00:00",
+      "status": "healthy",
+      "services": [
+        {
+          "port": 18000,
+          "status": "healthy"
+        },
+        {
+          "port": 18002,
+          "status": "healthy"
+        },
+        {
+          "port": 18004,
+          "status": "healthy"
+        },
+        {
+          "port": 18006,
+          "status": "healthy"
+        },
+        {
+          "port": 18008,
+          "status": "healthy"
+        },
+        {
+          "port": 18010,
+          "status": "healthy"
+        },
+        {
+          "port": 18001,
+          "status": "healthy"
+        },
+        {
+          "port": 18003,
+          "status": "healthy"
+        },
+        {
+          "port": 18005,
+          "status": "healthy"
+        },
+        {
+          "port": 18007,
+          "status": "healthy"
+        },
+        {
+          "port": 18009,
+          "status": "healthy"
+        },
+        {
+          "port": 18011,
+          "status": "healthy"
+        }
+      ]
+    }
+  },
+  "local_inference_preflight": {
+    "at": "2026-11-01T04:36:55.241002+00:00",
+    "command": [
+      "/data/zyli/conda/envs/llm-depression/bin/python",
+      "tests/live/live_vllm_preflight.py",
+      "--config",
+      "data/config.json"
+    ],
+    "exit_code": 0,
+    "log": "preflight.log"
+  },
+  "simulations_started_at": "2026-11-01T04:36:55.328526+00:00",
+  "service_health": {
+    "at": "2026-11-02T09:45:11.763595+00:00",
+    "status": "healthy",
+    "services": [
+      {
+        "port": 18000,
+        "status": "healthy"
+      },
+      {
+        "port": 18002,
+        "status": "healthy"
+      },
+      {
+        "port": 18004,
+        "status": "healthy"
+      },
+      {
+        "port": 18006,
+        "status": "healthy"
+      },
+      {
+        "port": 18008,
+        "status": "healthy"
+      },
+      {
+        "port": 18010,
+        "status": "healthy"
+      },
+      {
+        "port": 18001,
+        "status": "healthy"
+      },
+      {
+        "port": 18003,
+        "status": "healthy"
+      },
+      {
+        "port": 18005,
+        "status": "healthy"
+      },
+      {
+        "port": 18007,
+        "status": "healthy"
+      },
+      {
+        "port": 18009,
+        "status": "healthy"
+      },
+      {
+        "port": 18011,
+        "status": "healthy"
+      }
+    ]
+  },
+  "heartbeat_at": "2026-11-02T09:45:11.880513+00:00",
+  "active_groups": [],
+  "active_run_slots": 0,
+  "pending_groups": 0,
+  "disk_current": {
+    "at": "2026-11-02T09:45:11.880562+00:00",
+    "free_bytes": 232502206464,
+    "free_gib": 216.53455352783203
+  },
+  "finished_at": "2026-11-02T09:45:11.886442+00:00",
+  "worker_shutdown": {
+    "at": "2026-11-02T09:45:11.886560+00:00",
+    "groups": []
+  },
+  "resource_release": {
+    "at": "2026-11-02T09:45:16.160897+00:00",
+    "status": "released",
+    "cleanup_verified": true,
+    "actions": [
+      {
+        "pgid": 2970868,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012061+00:00"
+      },
+      {
+        "pgid": 2968452,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012123+00:00"
+      },
+      {
+        "pgid": 2967597,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012168+00:00"
+      },
+      {
+        "pgid": 2964911,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012208+00:00"
+      },
+      {
+        "pgid": 2962538,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012253+00:00"
+      },
+      {
+        "pgid": 2960464,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012293+00:00"
+      },
+      {
+        "pgid": 2952756,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012335+00:00"
+      },
+      {
+        "pgid": 2952755,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012378+00:00"
+      },
+      {
+        "pgid": 2952754,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012416+00:00"
+      },
+      {
+        "pgid": 2952753,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012455+00:00"
+      },
+      {
+        "pgid": 2952752,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012491+00:00"
+      },
+      {
+        "pgid": 2952751,
+        "signal": "SIGTERM",
+        "at": "2026-11-02T09:45:12.012529+00:00"
+      }
+    ],
+    "errors": [],
+    "remaining_owned_pids": [],
+    "remaining_owned_gpu_pids": [],
+    "remaining_open_ports": [],
+    "owned_process_identities": [
+      {
+        "pid": 2952751,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952752,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952753,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156745354,
+        "uid": 22639
+      },
+      {
+        "pid": 2952754,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2952755,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2952756,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156745355,
+        "uid": 22639
+      },
+      {
+        "pid": 2953016,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156746110,
+        "uid": 22639
+      },
+      {
+        "pid": 2953019,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156746115,
+        "uid": 22639
+      },
+      {
+        "pid": 2953020,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156746116,
+        "uid": 22639
+      },
+      {
+        "pid": 2953022,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156746124,
+        "uid": 22639
+      },
+      {
+        "pid": 2953024,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156746149,
+        "uid": 22639
+      },
+      {
+        "pid": 2953038,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156746192,
+        "uid": 22639
+      },
+      {
+        "pid": 2953394,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747230,
+        "uid": 22639
+      },
+      {
+        "pid": 2953395,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747230,
+        "uid": 22639
+      },
+      {
+        "pid": 2953406,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747234,
+        "uid": 22639
+      },
+      {
+        "pid": 2953407,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747235,
+        "uid": 22639
+      },
+      {
+        "pid": 2953408,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156747236,
+        "uid": 22639
+      },
+      {
+        "pid": 2953409,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156747236,
+        "uid": 22639
+      },
+      {
+        "pid": 2953425,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747277,
+        "uid": 22639
+      },
+      {
+        "pid": 2953426,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747277,
+        "uid": 22639
+      },
+      {
+        "pid": 2953434,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156747288,
+        "uid": 22639
+      },
+      {
+        "pid": 2953435,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156747288,
+        "uid": 22639
+      },
+      {
+        "pid": 2953522,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156747396,
+        "uid": 22639
+      },
+      {
+        "pid": 2953525,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156747397,
+        "uid": 22639
+      },
+      {
+        "pid": 2953840,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747940,
+        "uid": 22639
+      },
+      {
+        "pid": 2953841,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747940,
+        "uid": 22639
+      },
+      {
+        "pid": 2953845,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156747942,
+        "uid": 22639
+      },
+      {
+        "pid": 2953846,
+        "pgid": 2952752,
+        "sid": 2952752,
+        "start_ticks": 156747942,
+        "uid": 22639
+      },
+      {
+        "pid": 2953851,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747950,
+        "uid": 22639
+      },
+      {
+        "pid": 2953853,
+        "pgid": 2952756,
+        "sid": 2952756,
+        "start_ticks": 156747952,
+        "uid": 22639
+      },
+      {
+        "pid": 2954005,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748010,
+        "uid": 22639
+      },
+      {
+        "pid": 2954033,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748015,
+        "uid": 22639
+      },
+      {
+        "pid": 2954058,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748076,
+        "uid": 22639
+      },
+      {
+        "pid": 2954064,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748078,
+        "uid": 22639
+      },
+      {
+        "pid": 2954151,
+        "pgid": 2952751,
+        "sid": 2952751,
+        "start_ticks": 156748098,
+        "uid": 22639
+      },
+      {
+        "pid": 2954373,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156748183,
+        "uid": 22639
+      },
+      {
+        "pid": 2954375,
+        "pgid": 2952755,
+        "sid": 2952755,
+        "start_ticks": 156748186,
+        "uid": 22639
+      },
+      {
+        "pid": 2954381,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748205,
+        "uid": 22639
+      },
+      {
+        "pid": 2954402,
+        "pgid": 2952753,
+        "sid": 2952753,
+        "start_ticks": 156748231,
+        "uid": 22639
+      },
+      {
+        "pid": 2954449,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748273,
+        "uid": 22639
+      },
+      {
+        "pid": 2954458,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156748298,
+        "uid": 22639
+      },
+      {
+        "pid": 2957687,
+        "pgid": 2952754,
+        "sid": 2952754,
+        "start_ticks": 156752985,
+        "uid": 22639
+      },
+      {
+        "pid": 2960464,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156756655,
+        "uid": 22639
+      },
+      {
+        "pid": 2960965,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156757389,
+        "uid": 22639
+      },
+      {
+        "pid": 2961444,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156758596,
+        "uid": 22639
+      },
+      {
+        "pid": 2961445,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156758596,
+        "uid": 22639
+      },
+      {
+        "pid": 2961669,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759277,
+        "uid": 22639
+      },
+      {
+        "pid": 2961671,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759279,
+        "uid": 22639
+      },
+      {
+        "pid": 2961723,
+        "pgid": 2960464,
+        "sid": 2960464,
+        "start_ticks": 156759395,
+        "uid": 22639
+      },
+      {
+        "pid": 2962538,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156761541,
+        "uid": 22639
+      },
+      {
+        "pid": 2964323,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156762757,
+        "uid": 22639
+      },
+      {
+        "pid": 2964324,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156762757,
+        "uid": 22639
+      },
+      {
+        "pid": 2964561,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156763408,
+        "uid": 22639
+      },
+      {
+        "pid": 2964564,
+        "pgid": 2962538,
+        "sid": 2962538,
+        "start_ticks": 156763415,
+        "uid": 22639
+      },
+      {
+        "pid": 2964911,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156764937,
+        "uid": 22639
+      },
+      {
+        "pid": 2965380,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766186,
+        "uid": 22639
+      },
+      {
+        "pid": 2965381,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766187,
+        "uid": 22639
+      },
+      {
+        "pid": 2965543,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766864,
+        "uid": 22639
+      },
+      {
+        "pid": 2965545,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156766867,
+        "uid": 22639
+      },
+      {
+        "pid": 2965594,
+        "pgid": 2964911,
+        "sid": 2964911,
+        "start_ticks": 156767037,
+        "uid": 22639
+      },
+      {
+        "pid": 2967597,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156768339,
+        "uid": 22639
+      },
+      {
+        "pid": 2967919,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156769535,
+        "uid": 22639
+      },
+      {
+        "pid": 2967920,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156769535,
+        "uid": 22639
+      },
+      {
+        "pid": 2968072,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770284,
+        "uid": 22639
+      },
+      {
+        "pid": 2968074,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770287,
+        "uid": 22639
+      },
+      {
+        "pid": 2968143,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770388,
+        "uid": 22639
+      },
+      {
+        "pid": 2968184,
+        "pgid": 2967597,
+        "sid": 2967597,
+        "start_ticks": 156770416,
+        "uid": 22639
+      },
+      {
+        "pid": 2968452,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156771738,
+        "uid": 22639
+      },
+      {
+        "pid": 2968786,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156772988,
+        "uid": 22639
+      },
+      {
+        "pid": 2968787,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156772989,
+        "uid": 22639
+      },
+      {
+        "pid": 2970197,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773710,
+        "uid": 22639
+      },
+      {
+        "pid": 2970216,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773713,
+        "uid": 22639
+      },
+      {
+        "pid": 2970548,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773812,
+        "uid": 22639
+      },
+      {
+        "pid": 2970561,
+        "pgid": 2968452,
+        "sid": 2968452,
+        "start_ticks": 156773840,
+        "uid": 22639
+      },
+      {
+        "pid": 2970868,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156775143,
+        "uid": 22639
+      },
+      {
+        "pid": 2971164,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156776421,
+        "uid": 22639
+      },
+      {
+        "pid": 2971165,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156776421,
+        "uid": 22639
+      },
+      {
+        "pid": 2971392,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777161,
+        "uid": 22639
+      },
+      {
+        "pid": 2971396,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777164,
+        "uid": 22639
+      },
+      {
+        "pid": 2971460,
+        "pgid": 2970868,
+        "sid": 2970868,
+        "start_ticks": 156777262,
+        "uid": 22639
+      }
+    ],
+    "only_recorded_owned_processes_targeted": true
+  },
+  "original_scheduler_manifest": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/experiment_manifest.json",
+  "original_scheduler_status": "failed",
+  "recovery_supervisor_manifest": "/home/zyli/generative_agents-2/results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/recovery_manifest.json",
+  "effective_status_at": "2026-11-02T09:45:21.202966+00:00"
+}

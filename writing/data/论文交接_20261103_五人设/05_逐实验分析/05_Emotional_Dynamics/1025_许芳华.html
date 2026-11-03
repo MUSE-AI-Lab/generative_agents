@@ -1,0 +1,257 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>许芳华（1025）— 情绪效价与会谈内动态</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../../开始阅读.html">实验导航</a> · <a href="1025_许芳华.md">Markdown原文</a></nav><h1>许芳华（1025）— 情绪效价与会谈内动态</h1>
+<p>研究身份：<code>xfh_1025_formal5_20261026</code>；对应 baseline 生成实验 <code>baseline_xfh_1025_formal5_20261026</code>。G1/G4/G7为同人设归档的三类系统条件，另含五个baseline，各5个独立outer run、每run 12场；480场属于40条模拟轨迹，不是480名真人患者。苏晴岚没有对应正式评估，不能以零分替代缺失。</p>
+<h2>问题、标签与准入</h2>
+<p>本实验刻画完整单场中的positive/neutral/negative分布与转移，及与真人参考的效价距离。它复用PTC的≥8合并患者turn准入，但独立用最近4条历史消息标注当前回复的主导效价；负面情绪不等于无反思，正面情绪不等于高阶IM。每场结束后重置序列，不把两场末尾/开头接成一次转移。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>候选场</th>
+<th>≥8轮准入场</th>
+<th>短场排除</th>
+<th>原患者turn</th>
+<th>准入患者turn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>60</td>
+<td>56</td>
+<td>4</td>
+<td>667</td>
+<td>640</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>60</td>
+<td>54</td>
+<td>6</td>
+<td>693</td>
+<td>653</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>60</td>
+<td>56</td>
+<td>4</td>
+<td>712</td>
+<td>684</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>60</td>
+<td>50</td>
+<td>10</td>
+<td>693</td>
+<td>628</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>60</td>
+<td>51</td>
+<td>9</td>
+<td>831</td>
+<td>779</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>60</td>
+<td>55</td>
+<td>5</td>
+<td>784</td>
+<td>753</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>60</td>
+<td>57</td>
+<td>3</td>
+<td>1110</td>
+<td>1097</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>60</td>
+<td>59</td>
+<td>1</td>
+<td>919</td>
+<td>918</td>
+</tr>
+</tbody>
+</table>
+<h2>实质计算步骤</h2>
+<ol>
+<li>单场T个标签：<code>p_k=count(k)/T</code>；转移率<code>Σ1[y_t≠y_(t−1)]/(T−1)</code>；熵<code>−Σp_k log2 p_k</code>（bit）；最长连续负面比例=最长负面串/T。</li>
+<li>用<code>u_t=(t−0.5)/T</code>将当前会谈切成early/middle/late三等份；每段先求效价比例，<code>Δp_k=p_late−p_early</code>。这些阶段是单场内部，完全不同于IMCS疗程的S1–4/S9–12。</li>
+<li>单场指标在run内等权平均，再对5run等权平均与95%outer-run bootstrap CI；不能把长场按turn权重吞并短场。标签不全则保留缺失，不补neutral或0。</li>
+<li>另报首8轮统一窗口转移率，以及直接N→P、early_sustained_positive等诊断。更少或更多转移都不天然更类人；须看真人参考及具体原文。</li>
+</ol>
+<p>本病例G1的<code>Δpositive</code>五run为-0.227、-0.008、0.024、-0.018、0.001；等权均值=-0.046。<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/process/emotional_session.csv">emotional_session</a>中full/phases/transition_count/edge_count可重建会谈→run过程。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>positive [95%CI]</th>
+<th>neutral [95%CI]</th>
+<th>negative [95%CI]</th>
+<th>转移率 [95%CI]</th>
+<th>熵bit [95%CI]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>0.099 [0.083, 0.115]</td>
+<td>0.526 [0.481, 0.561]</td>
+<td>0.376 [0.330, 0.430]</td>
+<td>0.475 [0.459, 0.496]</td>
+<td>1.132 [1.090, 1.172]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>0.091 [0.056, 0.123]</td>
+<td>0.519 [0.421, 0.607]</td>
+<td>0.390 [0.270, 0.510]</td>
+<td>0.417 [0.372, 0.463]</td>
+<td>1.006 [0.952, 1.056]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>0.078 [0.048, 0.105]</td>
+<td>0.400 [0.363, 0.436]</td>
+<td>0.522 [0.475, 0.569]</td>
+<td>0.430 [0.385, 0.468]</td>
+<td>1.085 [1.055, 1.116]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>0.159 [0.119, 0.198]</td>
+<td>0.353 [0.330, 0.382]</td>
+<td>0.488 [0.449, 0.527]</td>
+<td>0.480 [0.439, 0.517]</td>
+<td>1.287 [1.191, 1.382]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>0.023 [0.012, 0.039]</td>
+<td>0.191 [0.173, 0.214]</td>
+<td>0.786 [0.760, 0.809]</td>
+<td>0.306 [0.281, 0.336]</td>
+<td>0.748 [0.667, 0.828]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>0.114 [0.099, 0.132]</td>
+<td>0.354 [0.335, 0.372]</td>
+<td>0.531 [0.504, 0.557]</td>
+<td>0.502 [0.464, 0.542]</td>
+<td>1.218 [1.162, 1.269]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>0.005 [0.001, 0.009]</td>
+<td>0.818 [0.797, 0.839]</td>
+<td>0.177 [0.156, 0.199]</td>
+<td>0.210 [0.186, 0.238]</td>
+<td>0.573 [0.515, 0.632]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>0.134 [0.107, 0.160]</td>
+<td>0.355 [0.325, 0.385]</td>
+<td>0.512 [0.504, 0.519]</td>
+<td>0.450 [0.429, 0.468]</td>
+<td>1.276 [1.231, 1.321]</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>Δpositive [95%CI]</th>
+<th>Δnegative [95%CI]</th>
+<th>最长负串/T [95%CI]</th>
+<th>效价首8 JS/Eeyore</th>
+<th>效价首8 JS/HOPE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1 村庄CBT</td>
+<td>-0.046 [-0.138, 0.010]</td>
+<td>-0.190 [-0.294, -0.088]</td>
+<td>0.232 [0.191, 0.275]</td>
+<td>0.176 [0.156, 0.203]</td>
+<td>0.175 [0.155, 0.197]</td>
+</tr>
+<tr>
+<td>G4 咨询室CBT</td>
+<td>-0.017 [-0.121, 0.070]</td>
+<td>-0.195 [-0.278, -0.112]</td>
+<td>0.271 [0.198, 0.359]</td>
+<td>0.209 [0.160, 0.257]</td>
+<td>0.199 [0.147, 0.251]</td>
+</tr>
+<tr>
+<td>G7 去新增记忆写入</td>
+<td>0.060 [0.002, 0.117]</td>
+<td>-0.281 [-0.321, -0.206]</td>
+<td>0.377 [0.328, 0.417]</td>
+<td>0.195 [0.162, 0.223]</td>
+<td>0.245 [0.209, 0.275]</td>
+</tr>
+<tr>
+<td>Patient-Ψ</td>
+<td>0.275 [0.214, 0.358]</td>
+<td>-0.497 [-0.544, -0.438]</td>
+<td>0.339 [0.308, 0.371]</td>
+<td>0.218 [0.202, 0.234]</td>
+<td>0.295 [0.280, 0.313]</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td>0.030 [-0.001, 0.056]</td>
+<td>-0.150 [-0.220, -0.101]</td>
+<td>0.542 [0.492, 0.591]</td>
+<td>0.354 [0.332, 0.380]</td>
+<td>0.416 [0.392, 0.442]</td>
+</tr>
+<tr>
+<td>AnnaAgent-base</td>
+<td>0.179 [0.120, 0.213]</td>
+<td>-0.401 [-0.467, -0.331]</td>
+<td>0.323 [0.303, 0.342]</td>
+<td>0.206 [0.194, 0.219]</td>
+<td>0.281 [0.267, 0.296]</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td>0.005 [0.000, 0.013]</td>
+<td>-0.055 [-0.106, -0.003]</td>
+<td>0.116 [0.105, 0.125]</td>
+<td>0.344 [0.318, 0.370]</td>
+<td>0.259 [0.240, 0.277]</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td>0.283 [0.191, 0.359]</td>
+<td>-0.391 [-0.435, -0.347]</td>
+<td>0.365 [0.354, 0.378]</td>
+<td>0.248 [0.239, 0.258]</td>
+<td>0.313 [0.292, 0.329]</td>
+</tr>
+</tbody>
+</table>
+<h2>该病例的解读</h2>
+<p>G1全场负面比例0.376 [0.330, 0.430]，会谈内负面late−early=-0.190 [-0.294, -0.088]；积极late−early=-0.046 [-0.138, 0.010]。把负面下降分解到neutral和positive，可避免把“转为中性”写成“积极恢复”；CI跨0时保留方向不确定性。这是模拟文本中的会谈内效价形态，不能写作12次治疗后抑郁改善、真人临床响应或稳定康复。</p>
+<p>效价参考仍为同一266片段/HOPE58，语域、语言、治疗时点与人设背景并不完全匹配；参考是一组比较对象，不是目标最优曲线。标签终态错误0不等于语义无错。</p>
+<h2>质量、排除与解释边界</h2>
+<p>许芳华前三项固定24场原文审查：96项 PatientHub 中95 ok/1 NA；21场满足8轮，审阅126个PTC/Valence标签。发现事实理由借用profile而非患者披露、事实量/质混淆，以及 Anna 第10场患者转用治疗师口吻但自然度仍为5的明确反例。原标签未改。 全部病例均由同一冻结Judge自动评价；现有单人原文审查没有专业人工gold或双编码一致性。生成阶段各人设均有1个Doctor模块错误run，主集保留n=5，原报告另有整run排除敏感性；不可静默删除错误场或以零替换NA。</p>
+<p><a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/reports/xfh_1025_formal5_20261026/a20261026_01/SEMANTIC_REVIEW.md">该病例原文语义审查</a>。</p>
+<h2>原始依据与复算入口</h2>
+<p><a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/reports/xfh_1025_formal5_20261026/a20261026_01/HUMANLIKENESS_COMPARISON_REPORT.md">原始报告</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/rubric.json">冻结PatientHub量规/Prompt</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/judge_metadata.json">PatientHub Judge身份</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/private/protocol.py">冻结PTC/Valence Prompt实现</a>；<a href="../../06_%E6%96%B9%E6%B3%95%E4%B8%8E%E5%8E%9F%E5%A7%8B%E6%8A%A5%E5%91%8A/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/config.json">PTC/Valence Judge参数</a>。模型均为deepseek-flash，thinking disabled、temperature=0；PatientHub max_tokens=4096，PTC/Valence=64，最多两次原协议尝试；这些重试不是独立重复。</p>
+<p><a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/dynamics_group.csv">dynamics_group</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/run_dynamics.csv">run_dynamics</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/humanlike/alignment_group.csv">alignment_group</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/process/emotional_session.csv">emotional_session</a>、<a href="../../02_%E6%95%B0%E6%8D%AE%E8%A1%A8/process/human_reference_session.csv">human_reference_session</a>；<a href="../../01_%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8/F08_valence_reference.png">论文图 F08_valence_reference</a>、<a href="../../01_%E8%AE%BA%E6%96%87%E5%9B%BE%E8%A1%A8/F09_emotional_dynamics.png">论文图 F09_emotional_dynamics</a>。</p>
+<p>完整的原话→标签/评分→会谈→run实算及参数来源见<a href="../00_四类验证共同分析流程.html">共同流程</a>。</p>
+</body></html>

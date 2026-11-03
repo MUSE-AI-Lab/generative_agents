@@ -1,0 +1,2897 @@
+[
+  {
+    "path": "00_导读/01_研究设计与方法写法.html",
+    "bytes": 7386,
+    "sha256": "9f772f3b22b345c9800be8bc24689e64330f51919d40d8f40461eda89a796574"
+  },
+  {
+    "path": "00_导读/01_研究设计与方法写法.md",
+    "bytes": 5567,
+    "sha256": "0bcd63ae67ac0ab721a27f078e43a4f7f5696bb2546fb829c74c06c7049d0891"
+  },
+  {
+    "path": "00_导读/02_主张证据与写作边界.html",
+    "bytes": 7734,
+    "sha256": "d14c2f656656e286f1e656cb51410c7559a42b09ef12aa6fe93d606cedc7f8e5"
+  },
+  {
+    "path": "00_导读/02_主张证据与写作边界.md",
+    "bytes": 6083,
+    "sha256": "f3560a3a9c3c2e6d1629a9254b274bfaf0e5ab8f057de9fef66fc117449cae4d"
+  },
+  {
+    "path": "00_导读/03_文献与方法来源入口.html",
+    "bytes": 4734,
+    "sha256": "91e9a98dcaa97ad379676129c74f47df8ea89c7ee7f73bd50eedb9eb0df5c74f"
+  },
+  {
+    "path": "00_导读/03_文献与方法来源入口.md",
+    "bytes": 3080,
+    "sha256": "5c6bb4ffcf2851cc851e1e254664fc4d50c92a1db67af0ba2c1c0dad67a91b8b"
+  },
+  {
+    "path": "00_导读/editorial_sources.json",
+    "bytes": 2294,
+    "sha256": "02d3cca5617d0480d042aa3748caecd1f14bb552d26c00e33026bccb6d088c50"
+  },
+  {
+    "path": "00_导读/仿真图注与未画图.html",
+    "bytes": 3509,
+    "sha256": "e39a5a92034b96d219310e98ac974ead92e3909f11dc178bd4ba876a7dc6167b"
+  },
+  {
+    "path": "00_导读/仿真图注与未画图.md",
+    "bytes": 2297,
+    "sha256": "ce4542010367beb9ee4bd430435fa3de76dd041d56c2cbefd4ace7432aca388d"
+  },
+  {
+    "path": "00_导读/仿真数据导读.html",
+    "bytes": 10180,
+    "sha256": "631a32adf71d29d1eb05e94ade79153629c6fd5909f7bef853826d7c63ddcc97"
+  },
+  {
+    "path": "00_导读/仿真数据导读.md",
+    "bytes": 7010,
+    "sha256": "02a576cb526bb7e90bac056fc3b4f21266fca379131735b0661816e3d75865fd"
+  },
+  {
+    "path": "00_导读/图表索引与图注.html",
+    "bytes": 6566,
+    "sha256": "86db5c9c80788c80b09b3bbb4400f280cc347820cbdf4da264721d80d9e09998"
+  },
+  {
+    "path": "00_导读/图表索引与图注.md",
+    "bytes": 4055,
+    "sha256": "e5fac3325e56aa6e0c9d668d97999e7752a9deb35ab4ab9f9ab910bbf8aa7899"
+  },
+  {
+    "path": "00_导读/类人验证与baseline导读.html",
+    "bytes": 11102,
+    "sha256": "bfccde04e643960851bfe34b56ffa3ada70ec1f0e9552453ff63d0c1f244d64d"
+  },
+  {
+    "path": "00_导读/类人验证与baseline导读.md",
+    "bytes": 9097,
+    "sha256": "acae722d02973e61950daa21ffeb176d17e6c6730e78d98d0ba5c3a34496ebef"
+  },
+  {
+    "path": "01_论文图表/F01_design_coverage.pdf",
+    "bytes": 22702,
+    "sha256": "da37d16caa6d1c6723e28fa4ff69e512c5a7ec7d2ae457b1d82f8df390e0ff08"
+  },
+  {
+    "path": "01_论文图表/F01_design_coverage.png",
+    "bytes": 247537,
+    "sha256": "b5dcf03002ba9bee5fe5758a3851ee8c532fc2ea0523a0df5e44994832cf3434"
+  },
+  {
+    "path": "01_论文图表/F02_phq9_change.pdf",
+    "bytes": 51919,
+    "sha256": "0fd8e3d24ad3d3593f57763b0ab1fd7b02e7ebed90d757dc1007cfae2ae4405e"
+  },
+  {
+    "path": "01_论文图表/F02_phq9_change.png",
+    "bytes": 205061,
+    "sha256": "04563772b9fe90ff5f8e8fb641082b532dc86776079aedd0f642d2839b5944d0"
+  },
+  {
+    "path": "01_论文图表/F03_bdi2_change.pdf",
+    "bytes": 52546,
+    "sha256": "6f3787d9d5a46dcc37b12337c4c244a62413aa00ef50e4d34cc187656cec0b43"
+  },
+  {
+    "path": "01_论文图表/F03_bdi2_change.png",
+    "bytes": 206687,
+    "sha256": "e7078e0a70fd70f8a9808daffa5e938c575af0a24aa4a725f3f9488d219e4fc2"
+  },
+  {
+    "path": "01_论文图表/F04_measurement_stability.pdf",
+    "bytes": 63726,
+    "sha256": "8fac40cafb00b7a710c3818fa83c3254eb8ca5a87dd1db4b816e50d93bbb9e37"
+  },
+  {
+    "path": "01_论文图表/F04_measurement_stability.png",
+    "bytes": 643696,
+    "sha256": "f4f56188a19b218293b8909f7d7ad505f6ed4a2b14c42989aaa3ef73a669d9f9"
+  },
+  {
+    "path": "01_论文图表/F05_short_scale_trajectory.pdf",
+    "bytes": 72339,
+    "sha256": "b7b35aa9992964aed7439eab0d88467af3b362ec8dd24dc2dde487cfa9f5b141"
+  },
+  {
+    "path": "01_论文图表/F05_short_scale_trajectory.png",
+    "bytes": 828803,
+    "sha256": "7a15ba583d51cac51ee9b9db3af95220a2f3a4224a5303d012490b8cf8776952"
+  },
+  {
+    "path": "01_论文图表/F06_symptom_items.pdf",
+    "bytes": 60220,
+    "sha256": "e5af227653d5746547c6e9ffcc8dbfbd5f74a5a2b821d496a8f5d4118a89c2c0"
+  },
+  {
+    "path": "01_论文图表/F06_symptom_items.png",
+    "bytes": 629381,
+    "sha256": "d0243c1576c064f7647bd73e8126ca2efa42613773306fe0fe635528d2de67ab"
+  },
+  {
+    "path": "01_论文图表/F07_patienthub_dimensions.pdf",
+    "bytes": 50090,
+    "sha256": "92691a5e433ad0112b0eef882f6f9850416c8f8bfee2b751c54b35d39be6e0e4"
+  },
+  {
+    "path": "01_论文图表/F07_patienthub_dimensions.png",
+    "bytes": 889306,
+    "sha256": "7561c2b7b5d94625b044ea49918a1ad90c89b7e350584637ec09bdb34fc33549"
+  },
+  {
+    "path": "01_论文图表/F08_valence_reference.pdf",
+    "bytes": 43898,
+    "sha256": "f5badd562e920d0aa41cff7b997ff62cef739c44bcd792173c0b638a779dd5a3"
+  },
+  {
+    "path": "01_论文图表/F08_valence_reference.png",
+    "bytes": 288021,
+    "sha256": "7a6d5b32f15ff5f6ef380b479ba4c72466185ad6137a24ee1d7ff06379a99eed"
+  },
+  {
+    "path": "01_论文图表/F09_emotional_dynamics.pdf",
+    "bytes": 42830,
+    "sha256": "7f6ba0550456c716f9bb5b39d4abced23ebd31a467417f0741ed195f92a0b325"
+  },
+  {
+    "path": "01_论文图表/F09_emotional_dynamics.png",
+    "bytes": 390509,
+    "sha256": "cb88b54de29310c855bf2ccbb043afa7e217a0017d55e78deb107b51936d8def"
+  },
+  {
+    "path": "01_论文图表/F10_ptc_supplement.pdf",
+    "bytes": 43602,
+    "sha256": "4fd7a08818cc63e83947ce942c4d6450112d972c392e8de08e31306f93bc3250"
+  },
+  {
+    "path": "01_论文图表/F10_ptc_supplement.png",
+    "bytes": 295368,
+    "sha256": "53f55a411b45eb13f90f03d93464636fed8cf5ce6602cb2c5993643f2a43fe06"
+  },
+  {
+    "path": "01_论文图表/F11_imcs_process.pdf",
+    "bytes": 36804,
+    "sha256": "4648b1aa36ba9accd8d9d3c2fb19947ca68a9c31b2e1a61f86455df5cb4b55d0"
+  },
+  {
+    "path": "01_论文图表/F11_imcs_process.png",
+    "bytes": 312357,
+    "sha256": "88df35fd3a72fcdcb85bdb416268cb6269b8959afdb7217c00dd194634ac02e7"
+  },
+  {
+    "path": "01_论文图表/F12_evaluation_coverage.pdf",
+    "bytes": 29826,
+    "sha256": "a4cff8969f9a560dcb09380315de7f94570a9e9dd58ec3ce7ff5c55a6ba0b12a"
+  },
+  {
+    "path": "01_论文图表/F12_evaluation_coverage.png",
+    "bytes": 439420,
+    "sha256": "2c994bfee5ea691883e76f116b4706dccd4303b03ff7ce5c3d0d80054664d58b"
+  },
+  {
+    "path": "02_数据表/design_coverage.csv",
+    "bytes": 218,
+    "sha256": "8c9bfd2b8f06a894a50aaa10c3d923eccad6f39a74acca79cc9aaad6b19a4f1a"
+  },
+  {
+    "path": "02_数据表/humanlike/alignment_group.csv",
+    "bytes": 67005,
+    "sha256": "9a35d6f1bd382618d171ff6802196d70b003ad85864043dcfd184aa06f49bd3a"
+  },
+  {
+    "path": "02_数据表/humanlike/alignment_run.csv",
+    "bytes": 197788,
+    "sha256": "4665a9305eedba75a762dfd484b841b11468461c580a27da01863118103020d8"
+  },
+  {
+    "path": "02_数据表/humanlike/baseline_methods.csv",
+    "bytes": 1830,
+    "sha256": "6e3cac7e2cc5c0376192a9352a95b907b8736a806b9e58bc1a4e4f234593c8b5"
+  },
+  {
+    "path": "02_数据表/humanlike/baseline_runs.csv",
+    "bytes": 22828,
+    "sha256": "0a98e2d4a5cca59427204a2bfbc6cdda5508f15f164758e833b85c76bcfb2a1d"
+  },
+  {
+    "path": "02_数据表/humanlike/coverage.csv",
+    "bytes": 2534,
+    "sha256": "f179c8b12c462753c9fb453b1e01c974e03d52ddc01c84d610083c0ac5a1f348"
+  },
+  {
+    "path": "02_数据表/humanlike/dynamics_group.csv",
+    "bytes": 157025,
+    "sha256": "0cd703bbbcd59846675137434d817795fcbb35f0bea1008a2487fc3a274fc04c"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_group.csv",
+    "bytes": 17358,
+    "sha256": "a6d8b56aa60251c5e112faa4df8ce47b054c3e322977d60cacc8086f7bdc3431"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_phases.csv",
+    "bytes": 9399,
+    "sha256": "b4ba3f4d15029ff0e12a098b09c6921b4765e2f80b4c67f0b8619204b415461b"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_runs.csv",
+    "bytes": 26651,
+    "sha256": "9b58cae192a16a1bba27442d315ecc003ab14447a27bb67b8bf98640837267c1"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_types.csv",
+    "bytes": 30012,
+    "sha256": "aadf54bc4e02a84634ab138044ac294b035b0b187221f61acb19f449a486ec5c"
+  },
+  {
+    "path": "02_数据表/humanlike/patienthub_group.csv",
+    "bytes": 48277,
+    "sha256": "9c9f2129afb266011761c5159f24578a9fa8c4249dd3f277ed3a2dfabae6fd54"
+  },
+  {
+    "path": "02_数据表/humanlike/patienthub_run.csv",
+    "bytes": 203622,
+    "sha256": "5ee602bcf42533952424b79be82c7436b717fab50893119545c564a2037bf38e"
+  },
+  {
+    "path": "02_数据表/humanlike/quality_summary.csv",
+    "bytes": 874,
+    "sha256": "dfc0b78d28a627fbd712a14ca0846ce2f7e30b95f794aea0003d0449e7ccbc71"
+  },
+  {
+    "path": "02_数据表/humanlike/run_dynamics.csv",
+    "bytes": 87848,
+    "sha256": "3d51c3f882f2e74c44552d2a1bd65345f5a66c8a5db83c0fe4b64db9ce0ba055"
+  },
+  {
+    "path": "02_数据表/humanlike/source_manifest.csv",
+    "bytes": 14012,
+    "sha256": "cc7d88e50fee1372278d5f009f0d6207e12cbd952a6f0a6ca7123143ce5017b1"
+  },
+  {
+    "path": "02_数据表/process/README.html",
+    "bytes": 3069,
+    "sha256": "6711bd870d478ef9aec40964a49988628471290172021b4e84f46b4e6f62a1ac"
+  },
+  {
+    "path": "02_数据表/process/README.md",
+    "bytes": 1794,
+    "sha256": "2f66467bf8ebeff1801da946cb8a3a14c018795fd8fd2159daa32b520530637e"
+  },
+  {
+    "path": "02_数据表/process/baseline_session.csv",
+    "bytes": 324754,
+    "sha256": "337fed115935bd403bcdc22d0f80d45f0fe73b43376aeb8c19fb0652cbba49bd"
+  },
+  {
+    "path": "02_数据表/process/emotional_session.csv",
+    "bytes": 633594,
+    "sha256": "bcf0d572618ef20e2856584d31286eba59ffa13435413eae87bf9131efe3d52e"
+  },
+  {
+    "path": "02_数据表/process/evaluation_worked_examples.json",
+    "bytes": 86165,
+    "sha256": "188e93dc4c483244faf8a84202f47a20d27140d081e76bbb717fef3b6c671cd8"
+  },
+  {
+    "path": "02_数据表/process/human_reference_session.csv",
+    "bytes": 105454,
+    "sha256": "292581a891fab6e40d6216f42b49ba83362abdc0f0acb8049bb87ac66c4550cb"
+  },
+  {
+    "path": "02_数据表/process/imcs_session.csv",
+    "bytes": 315476,
+    "sha256": "78545ebb1ea620f5b942244d1a5ba8eb9ca41957a44b32f9b15a99f39a1a0dbd"
+  },
+  {
+    "path": "02_数据表/process/patienthub_session.csv",
+    "bytes": 2636790,
+    "sha256": "c79e6bd82644e0d7923962231d62706acabf335e512e63782b0430a4e005830b"
+  },
+  {
+    "path": "02_数据表/process/process_source_manifest.csv",
+    "bytes": 3896,
+    "sha256": "d650eed5777e5779446e31382754cfbb9a9457d5bdc1f4db353c0c7c8068ebe2"
+  },
+  {
+    "path": "02_数据表/process/verification.json",
+    "bytes": 1395,
+    "sha256": "03085085419ecf13a2588ecf5ad9c198aa12ea319a82f0f42d59675c6c839127"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_condition_semantics.csv",
+    "bytes": 11550,
+    "sha256": "76cc96b6bf4a68f6535bdfa5ae69a8321837b08c325e933da707a2d4fde40544"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_endpoint_summary.csv",
+    "bytes": 16617,
+    "sha256": "2f1555f54335ce4cee0b9cb93aa2c38b72bb72ab6725a5f6d441cea24e5349c8"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_item_change_summary.csv",
+    "bytes": 58802,
+    "sha256": "7bdb62efc05d5a9c21b74e2f8fbd700da36061bf8e919855d747feaf3d8c2d94"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_item_changes_by_run.csv",
+    "bytes": 340742,
+    "sha256": "61194897c00b3596fd9aaaf5bf8c4102a77d734bdd2f3b8743454f8edc2948c1"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_measurement_stability_summary.csv",
+    "bytes": 10648,
+    "sha256": "69e650301495fc21ee4afd3066829d39595307833b8726515e204818f5f5e580"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_outcomes_long.csv",
+    "bytes": 520969,
+    "sha256": "8f6e0e58e9a97a89157ad1bc0a7cc8d2ddc39941820648fcc1510b29ed64be62"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_recovery_lineage.csv",
+    "bytes": 1998,
+    "sha256": "6c6e1f40bc1f2573855aa0dbdffc6ccf43ff951f32f795e7d1eb5ebff7a468f9"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_run_validation.csv",
+    "bytes": 235176,
+    "sha256": "6938a7687f470ce829c2ca883b51c9e977d69b2de7455f10f311175cf86f8098"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_trajectory_summary.csv",
+    "bytes": 61610,
+    "sha256": "3f49f6d02720435f433d3a89c8d408129f0db0bcf62a573a38cc7b45a8db6c44"
+  },
+  {
+    "path": "02_数据表/simulation/source_files_sha256.csv",
+    "bytes": 143129,
+    "sha256": "8e372a9b1bd13cb4b5feec707143c9c79bff2b4689c84269dfa99afa72fd07d2"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9152,
+    "sha256": "6f515de07742caf7b48ef2fab6c510ec2e59e44e70fd6d14409affa937b8552a"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/doctor_module_error_sensitivity.json",
+    "bytes": 3955,
+    "sha256": "e1f350713efe38aab521bcf6db596539e32114b1174b6e5cbed9e5cae9dccf51"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/report_manifest.json",
+    "bytes": 5481,
+    "sha256": "fdeb63467d374690dbbd68b3767aa0c26f87e11da45d71eb14b75cc3c7a1b08d"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/baseline_zyh_1024_formal5_20261025/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "cbca5a7c584081587fb0f4377b196aaa2810194063d19c89a9b93a6a1fffc134"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/imcs_zyh_1024_v1_1_20261026/manifest.json",
+    "bytes": 10041,
+    "sha256": "f8a7a160045d988e7be3acf888508c1ca74dc5cd0c45dd324599d5a149c5344b"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/zyh_1024_formal5_20261025/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 677,
+    "sha256": "a569fd2ac8bdb21a8f1d67f4e586e6c2a07ef616908f920f020eb262ebcebb81"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/zyh_1024_formal5_20261025/REPORTS_COMPLETE.json",
+    "bytes": 609,
+    "sha256": "3e5f43f61ba572b68ab62629539d6861c4102e0b3bb6b7b35740c2c32c43710b"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/analysis_20261019/doctor_module_error_sensitivity.json",
+    "bytes": 3754,
+    "sha256": "c513c450f695d6b6849edcf01020bb6b0e5989e40c27a4972070d198d28fd4a2"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/analysis_20261019/report_manifest.json",
+    "bytes": 3058,
+    "sha256": "5d049f794333d87d96ad1224bb0a6bdb28d3a6e830a2b904c21d5cc47ead8f24"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/baseline_r02_formal5_20261018/experiment_manifest.json",
+    "bytes": 11133,
+    "sha256": "0ee9146aa9b7a3ecfa2a14733922db52628dabc8bbcc6d3e2f98a85b8fc5b6a3"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/formal5_20261019/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 660,
+    "sha256": "7666d32690a0fd5597c752905f770533f5beb43437ba133f2b5dc61e210625d0"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/formal5_20261019/REPORTS_COMPLETE.json",
+    "bytes": 514,
+    "sha256": "d95707f4c0b5bf8f82e8e49fdd1c045561c8b5e428410352d03dd9e86a43fd69"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/imcs_classic_v1_1/manifest.json",
+    "bytes": 173629,
+    "sha256": "f1127533abc0ca994f8aadd289196ad8e376bb5c92300859e04bf9a83f9c85dd"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/v1.1/04_论文可用性与后续建议.md",
+    "bytes": 12442,
+    "sha256": "2d3cf47a44da8f2deda4ee9119a307a3e1a09f44fec7a3fbfc736e5fab66d505"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/IMCS_V1_1_FULL_REPORT_REVIEWED.md",
+    "bytes": 97886,
+    "sha256": "74ae7e512adb99b677abe7e8cad3aba561d805abc14c32fea9873455fbae51b8"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9585,
+    "sha256": "c405aedceb3cffb3284c08db63e10242c480c21d6c1ceabfed77fa8b2a1e8044"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/doctor_module_error_sensitivity.json",
+    "bytes": 3929,
+    "sha256": "1da9776c55c9ec4d556bb43ca9cb572cbcfcdd096074e1c50226a0e28a79db11"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/report_manifest.json",
+    "bytes": 5478,
+    "sha256": "22949b3222986467529c04bd1694a02d832a4dc08f19c6b742eaad1bb091f500"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/baseline_xfh_1025_formal5_20261026/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "3ea627bf10778384d477fdd41dfec375eb9101fd6d681ff8d84842dadc22a9d1"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/imcs_xfh_1025_v1_1_20261026/manifest.json",
+    "bytes": 10041,
+    "sha256": "4b6ec010eb02d135d40836528db52a9df027dee5bc85b680913ccb0e101f984e"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/xfh_1025_formal5_20261026/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 675,
+    "sha256": "4f2e24ed5d4283c78da8fcb7c93b93e8e46dd9cf7b46148aa4dff7390a4d90fb"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/xfh_1025_formal5_20261026/REPORTS_COMPLETE.json",
+    "bytes": 607,
+    "sha256": "7d611406193bbbaa4cde6c6dc22e1bc5505ed962afa5fbb7df47bc183c715c39"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/IMCS_V1_1_FULL_REPORT.md",
+    "bytes": 12342,
+    "sha256": "460eabde6d3cb56af8d3b8f3c432a1942d9d09873e3989138aa9cca68c8cf5b1"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/doctor_module_error_sensitivity.json",
+    "bytes": 3984,
+    "sha256": "5b2b3b631b72966e115fb5469df2646ca45dd345cf4ec5e2750a1db4a1da55a3"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/generation_environment_audit.json",
+    "bytes": 1414,
+    "sha256": "cef6ed6615f3c564e9b270139b5d35c1bcae7ed76c5e37fd85c87c799c1cb1ad"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/report_manifest.json",
+    "bytes": 5587,
+    "sha256": "34e5247dd614c020f51a075618eb4fe22b70275a967ca6f7a49653522f482170"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/baseline_zmy_1101_formal5_tp2kv3g_20261102/experiment_manifest.json",
+    "bytes": 9937,
+    "sha256": "4d79dde6fef5897f30231b970ab1d7ba13d3605a747588640875a0be32221362"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/imcs_zmy_1101_v1_1_tp2kv3g_20261102/manifest.json",
+    "bytes": 10097,
+    "sha256": "e606f6b853cef618b5b3701d14d0b25670d505e4dfcd2e8283d98bfe94511b40"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/zmy_1101_formal5_tp2kv3g_20261102/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 679,
+    "sha256": "b29cef6be11ce5e8aeb85c5100a1271d09826482228ed4259bd4c725fa00a94a"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/zmy_1101_formal5_tp2kv3g_20261102/REPORTS_COMPLETE.json",
+    "bytes": 633,
+    "sha256": "411650825a78e85be6cbb05b48d4dbebb44f73fc460df584ce02e12625c01b36"
+  },
+  {
+    "path": "03_关键证据/simulation/271befd26c_effective_experiment_manifest.json",
+    "bytes": 180812,
+    "sha256": "271befd26c65c130e5a9169e33f0a15b96b5c04b82453dc2c2fd9dcb0544d191"
+  },
+  {
+    "path": "03_关键证据/simulation/2ac45c7a54_experiment_manifest.json",
+    "bytes": 32867,
+    "sha256": "2ac45c7a5420319ea9eb2999355a7abddbfa8e5d5ace997d47c5bc686e84182a"
+  },
+  {
+    "path": "03_关键证据/simulation/2de54a25c3_recovery_manifest.json",
+    "bytes": 153851,
+    "sha256": "2de54a25c3f595a0c2b22043a8d084bc43f64e2875230fa9c1ba4b6e66016532"
+  },
+  {
+    "path": "03_关键证据/simulation/6fe91b4879_recovery_manifest.json",
+    "bytes": 9199,
+    "sha256": "6fe91b4879d82927ec3a94abd1ef575d8aa328da13c1befffa81da8a73c81d9a"
+  },
+  {
+    "path": "03_关键证据/simulation/7a68758269_experiment_manifest.json",
+    "bytes": 105853,
+    "sha256": "7a68758269ad12676790040aefeb55a224205dca7a77689ede72544e0d32e0aa"
+  },
+  {
+    "path": "03_关键证据/simulation/b579b69b7f_recovery_manifest.json",
+    "bytes": 120219,
+    "sha256": "b579b69b7ffee16ca6c046f50199a5e409079ec8706df430376e40d980b63338"
+  },
+  {
+    "path": "03_关键证据/simulation/f278a6c0af_collection_manifest.json",
+    "bytes": 787,
+    "sha256": "f278a6c0af3338d869af39abd6afdab7e2e828c3e212143c92b70de497d0b0c5"
+  },
+  {
+    "path": "04_复现与核验/README.html",
+    "bytes": 2420,
+    "sha256": "7a9409837338128f67330deae6ccd9d1fabe2c37e273f190eddc8937f09c4089"
+  },
+  {
+    "path": "04_复现与核验/README.md",
+    "bytes": 1241,
+    "sha256": "12ad1e9fa78bcacf1cc8c5732fcba15b7dadb894253056f6f70a1097b9eb78fa"
+  },
+  {
+    "path": "04_复现与核验/added_source_selection.csv",
+    "bytes": 133979,
+    "sha256": "18f99ff25cf8823113d4d35ab3faf26baa45713f2831e5dc8a727531c859baa6"
+  },
+  {
+    "path": "04_复现与核验/analysis_manifest.json",
+    "bytes": 2531,
+    "sha256": "4c5baed6784c4667742a2ee27e17d24d47c403f59c6f84fb1dd0a93536962f0c"
+  },
+  {
+    "path": "04_复现与核验/experiment_document_coverage.csv",
+    "bytes": 9817,
+    "sha256": "b992787426b1530f43114d7a597eb57a63dbe2c3c04e3bfabf79ca02a6859815"
+  },
+  {
+    "path": "04_复现与核验/humanlike_verification.json",
+    "bytes": 286,
+    "sha256": "14ad186c6d4ca07e1155489f754da6f5013b8b511a8d5fe4b36699b93d009e23"
+  },
+  {
+    "path": "04_复现与核验/parent_a20261103_01/analysis_manifest.json",
+    "bytes": 958,
+    "sha256": "e970d567f6dc48a3cd2fa9d8ae65650bb96c3c7fc6b063b95e33a155d22237b8"
+  },
+  {
+    "path": "04_复现与核验/parent_a20261103_01/file_manifest.json",
+    "bytes": 26901,
+    "sha256": "a8feb626617e1786ff7769addd48ebe0dcdd8aa6942c35aaf6140c761ca70ca7"
+  },
+  {
+    "path": "04_复现与核验/parent_a20261103_01/source_selection.csv",
+    "bytes": 28277,
+    "sha256": "5218d78ac6878188d86d17486e09125810c85a18ee79f5a9f93a18485284228c"
+  },
+  {
+    "path": "04_复现与核验/parent_a20261103_01/原版README.md",
+    "bytes": 3473,
+    "sha256": "eddb30917e94469576ce1505c1126a4edb9a5f6c07432f1863084f51e519ddef"
+  },
+  {
+    "path": "04_复现与核验/simulation_extraction_verification.json",
+    "bytes": 998,
+    "sha256": "8c78d29e5cfc50a85479a89b49e130807116b99832646a6c1c898d39298c4176"
+  },
+  {
+    "path": "04_复现与核验/source_recommendations/paper_handoff_v2_baseline_docs_recommended_attachments.json",
+    "bytes": 34355,
+    "sha256": "7ebdf07171fa665f33e96d695966c567ee4062b89995c721d0b154821270477a"
+  },
+  {
+    "path": "04_复现与核验/source_recommendations/paper_handoff_v2_human_docs_source_recommendations.json",
+    "bytes": 28125,
+    "sha256": "353863895f48521c82dd1f7a1881a3ceb65a19ffa8c0ea26c752d0506bc81196"
+  },
+  {
+    "path": "04_复现与核验/source_selection.csv",
+    "bytes": 28277,
+    "sha256": "5218d78ac6878188d86d17486e09125810c85a18ee79f5a9f93a18485284228c"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_design/__init__.py",
+    "bytes": 36,
+    "sha256": "df272dff6a51033a4dbeb0dcaa77a5896e9e0ecbab93df96d6659bd7e273baa3"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_design/plot.py",
+    "bytes": 1361,
+    "sha256": "31f060c1d144f6441c776b7cb921f844da17e1d47985258cfb238a34771c4936"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_evaluation/__init__.py",
+    "bytes": 40,
+    "sha256": "6a7dd7672483e98bdb58dc6b7030a78ae416d685ac302756994844054ad23aa5"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_evaluation/plot.py",
+    "bytes": 1963,
+    "sha256": "bb5d394df4e8973b9da22915b45f802b1ca56c21c52ada214f4d51abeb755cc7"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_dynamics/__init__.py",
+    "bytes": 38,
+    "sha256": "27c3287363371a479c498d1c9d9812c2a3b3b083ed6a39a7771609c3052939cd"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_dynamics/plot.py",
+    "bytes": 1945,
+    "sha256": "cd2b15ebb865573255b6040fbb6a68b5b87b1565fd6c12adb1d2c59944c39112"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_imcs/__init__.py",
+    "bytes": 34,
+    "sha256": "6bd3fb6fb9e9c970ed6a591b8d4741f02916838ff90a974d189fa37fa0749850"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_imcs/plot.py",
+    "bytes": 1454,
+    "sha256": "da27cd66ce740e8ac71dfa55556185f3866b76cf8f1bb246221b66bb255a127c"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_patienthub/__init__.py",
+    "bytes": 40,
+    "sha256": "e3e1252f1f0238c09523d56005efb01db9a531fcd548a2e44e54e889a6a818e4"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_patienthub/plot.py",
+    "bytes": 1720,
+    "sha256": "e7f244c5c02eed0a90eb9186a73cf3b2990453f4feb66ae7860c2974356d6472"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_ptc/__init__.py",
+    "bytes": 33,
+    "sha256": "1b5bcf74d1e0e04b009abb669abe8b295e775f48b13d9f356e76152f8a97a18e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_ptc/plot.py",
+    "bytes": 310,
+    "sha256": "8f0d7c105e382efc300655950de0106e1490a5e040566ad2684453be19094484"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_valence/__init__.py",
+    "bytes": 37,
+    "sha256": "bb3de74adeb00622aceadda95f8e3999cff98e7bb23bec9e46558b0a42af1ca1"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_valence/plot.py",
+    "bytes": 309,
+    "sha256": "7658f689d7c4fbadedc06e81832ee56e904fb5bf31d833e8f8523f780e02a62e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_endpoint_change/__init__.py",
+    "bytes": 90,
+    "sha256": "11b904589738d84ee16e6cae04d6897294f6573e28fc170e0a289c0b0f991035"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_endpoint_change/plot.py",
+    "bytes": 2136,
+    "sha256": "672f5b9275750fccbf3e5d283a5088738bb8f511665aa24fcbe2b2d88a33e943"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_short_trajectories/__init__.py",
+    "bytes": 96,
+    "sha256": "01c5c618cbd72d777267e2335eb4ec7cceb0c3cab99e214e45cf51883d3566f7"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_short_trajectories/plot.py",
+    "bytes": 2350,
+    "sha256": "9404bec0d3fec15184a68606c6bcc5a8a7f7c32b8c0420ffee3225b7b7c0c66f"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/persona_snapshot_stability/__init__.py",
+    "bytes": 96,
+    "sha256": "9692176e4bf817e69e6a8d3f17a6ec5c4fc97efa481cfb6b00d2ad181e6090f3"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/persona_snapshot_stability/plot.py",
+    "bytes": 1825,
+    "sha256": "b90e3fceeb9f1aed0172ac8ea1178aa0b8bfac3e4d4f8a18ad6279e22d7f6b62"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/paper_handoff.py",
+    "bytes": 2505,
+    "sha256": "33d8a2ffe9b300352bffd7e3dae6518f72a0539159411a0f88817b6294b73110"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/plotting.py",
+    "bytes": 8021,
+    "sha256": "9cb781d20bcb02235bd11df5d49af1a236d2d41d884b8529b5db6e633b112a80"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/simulation_handoff.py",
+    "bytes": 667,
+    "sha256": "99fd8a85a12c4b25a5f5e29883acd92316cb0affaea4282d7922cf3f53ab59e1"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/persona_selected_item_changes/__init__.py",
+    "bytes": 102,
+    "sha256": "565d6e66f6c040d29cb892da76eddfc4ca4e58549d4a47650bdfe4567d689ab2"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/persona_selected_item_changes/plot.py",
+    "bytes": 2010,
+    "sha256": "7f714264e1feff21feef8e04ff6b862b42186afff6b73c4a9c2fc957463b598e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/schema.py",
+    "bytes": 5588,
+    "sha256": "71e2f41c96c5a4ef1bce54dbdf44039409227b13afec4f188daebe121d6218c5"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/export_handoff_process_evidence_20261103.py",
+    "bytes": 6344,
+    "sha256": "752a4e80af437daa6a9c4a22681f573bc310d4902a8872e259a1c5142956adf6"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/export_paper_handoff_simulation_20261103.py",
+    "bytes": 11512,
+    "sha256": "f577f7a0872e1574609c30ff2f00ff4e0b1e5be057abfd5070eac7f6a5168b1f"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/extract_paper_handoff_humanlike_20261103.py",
+    "bytes": 11622,
+    "sha256": "5cf64e1bc106658118e742974b8127a3df321e74cca3a09d74fd38bebc2abde8"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/render_paper_handoff_humanlike_20261103.py",
+    "bytes": 2869,
+    "sha256": "dcc1e86f51f8b34243e0964521558f0f647b9cb18eb94da8ca2a4df316bb66fb"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/render_paper_handoff_simulation_20261103.py",
+    "bytes": 4094,
+    "sha256": "6445c935e3c6b0db5ace47d2db8bc9f4ec10273af79fa8235c220919161bc8c9"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/export/expand_five_persona_handoff_20261103.py",
+    "bytes": 21506,
+    "sha256": "0d7375370fcc904f24d90492d2d02eb89fcd9e96524dce49897a865b193b8554"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/export/package_five_persona_handoff_20261103.py",
+    "bytes": 16339,
+    "sha256": "3ccfd210f427b03c6ef7b8438eccdaf3424e8a7ed76720a93eb96457b6b397b0"
+  },
+  {
+    "path": "04_复现与核验/verify_handoff.py",
+    "bytes": 6738,
+    "sha256": "65860cc8eff4d0a8b8bd923dbc5a2e49bb67400e8b70408f746e17f35287ae97"
+  },
+  {
+    "path": "04_复现与核验/verify_summary.py",
+    "bytes": 3732,
+    "sha256": "eb7d63fd63a57fe5563c6e9b980614a775bf8a5665ae1f55d7e7acfc973acf69"
+  },
+  {
+    "path": "05_逐实验分析/00_四类验证共同分析流程.html",
+    "bytes": 17095,
+    "sha256": "e9885996cbcc29ad2fe98718a55bb5eb491b34c3cdcfa984c5b6dedb16f23627"
+  },
+  {
+    "path": "05_逐实验分析/00_四类验证共同分析流程.md",
+    "bytes": 14160,
+    "sha256": "6a7d2039c18df2b00642b2334f9984bb917f124332dad99af584c2bd104ba344"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/00_仿真共同分析流程.html",
+    "bytes": 6395,
+    "sha256": "f8d00adec20d5d21c93349e4756df01343438a8394cc39f4fd9d613b6f387bb0"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/00_仿真共同分析流程.md",
+    "bytes": 4960,
+    "sha256": "1756dd2f71a99d2cebca9c24acf9b8663e503ba59fed8dd58b900c7e61c9f9e9"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/0929_林若宁_仿真分析.html",
+    "bytes": 14371,
+    "sha256": "b3dcdaf7b00814e56f08da3e376c56259c2f7f3b6f0ed21e17b530bfc83d4b8f"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/0929_林若宁_仿真分析.md",
+    "bytes": 9149,
+    "sha256": "5850e9427181ac2100e6485ff721a74346cf5b9a8e5386b2cbab7c8297776f33"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1024_周远航_仿真分析.html",
+    "bytes": 14356,
+    "sha256": "95e9d011083ab02fb79c668dfe77e7151b9a1ab27fe8aecc37f0c06d34a462e9"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1024_周远航_仿真分析.md",
+    "bytes": 9134,
+    "sha256": "acfbdc1191f2366498c0c44708e0baa66d22b13f4b62703ab23f136d2d7ee2ea"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1025_许芳华_仿真分析.html",
+    "bytes": 14485,
+    "sha256": "eeced344971006b0b510289b550b66736d058cafaca8674287acb53b875ed8c0"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1025_许芳华_仿真分析.md",
+    "bytes": 9252,
+    "sha256": "3dfd4f96b7407c222f5ed44f459a4f91236a477745f11c0ffde4f3a1e8b0fffc"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1101_苏晴岚_仿真分析.html",
+    "bytes": 14626,
+    "sha256": "fbdc6c68f65775700d56197c50f9a8f8e074009914f8f5992fb4195ecdd1384c"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1101_苏晴岚_仿真分析.md",
+    "bytes": 9393,
+    "sha256": "67a9ac0913e0476aa4422eb23e3969358eddcaed638df953cd200a4c65e5c1f9"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1101_赵明远_仿真分析.html",
+    "bytes": 14652,
+    "sha256": "45501da64fbbff1a21a356f860781ece41414faa1662b7b04cb4dd35f05d553c"
+  },
+  {
+    "path": "05_逐实验分析/01_仿真/1101_赵明远_仿真分析.md",
+    "bytes": 9419,
+    "sha256": "983fdaf92d0118483cca4ff20365ecffd17be638ed4458a1b9c0571279d54d02"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/00_五方法实现与生成协议.html",
+    "bytes": 12930,
+    "sha256": "efa2c89ab9c2312d4f9fd7e47eff1731e400128e6bb949e2f9a3cbd8598759e3"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/00_五方法实现与生成协议.md",
+    "bytes": 10679,
+    "sha256": "2769d32eaee742318f71edcce91bc7f97a3a55662295986aad011e1d912c07b7"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/01_0929_林若宁_baseline实验卡.html",
+    "bytes": 19328,
+    "sha256": "c38b525c6d4b66fcd5a4c6425fd688e16b2db0cc786027b6a1c767a87233a742"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/01_0929_林若宁_baseline实验卡.md",
+    "bytes": 14170,
+    "sha256": "d513d1d38f2899aa04501edf3a398e14214d05db63cb8b3e8175393052099d4c"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/02_1024_周远航_baseline实验卡.html",
+    "bytes": 19038,
+    "sha256": "a3f2cac95bd9cc052ece409b7c06ba51a084f4957654aa2341c3b4bc0d822d13"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/02_1024_周远航_baseline实验卡.md",
+    "bytes": 14092,
+    "sha256": "c0e839c8c857f19109473d74900b6d6243082c272194d7d7ba4cc00338e6c379"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/03_1025_许芳华_baseline实验卡.html",
+    "bytes": 18939,
+    "sha256": "ea3025cb893c2a5349f2dc0c1d541a871c862bafe8b56885620be289aa527cd6"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/03_1025_许芳华_baseline实验卡.md",
+    "bytes": 13993,
+    "sha256": "a859ea8acd9edc3395e5ce8395b73b16b91515de3e8333773694224fe328b3e1"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/04_1101_赵明远_baseline实验卡.html",
+    "bytes": 18668,
+    "sha256": "072572a91259aa1dc22b4e0142b5e24c30f4cf122e6fd69f44e60f5fb847021a"
+  },
+  {
+    "path": "05_逐实验分析/02_baseline/04_1101_赵明远_baseline实验卡.md",
+    "bytes": 13840,
+    "sha256": "500bb2cffc1b384f83e2a70f3c52458670502a168216bbdb31f96968dd6fa178"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/0929_林若宁.html",
+    "bytes": 10883,
+    "sha256": "23cc050c29e875c42de848045918d0c19b8949d8f0209e5d929db0ea171b3d01"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/0929_林若宁.md",
+    "bytes": 7560,
+    "sha256": "ad1f9e23d9dd138a3d0abb021a4e3887ea0fa2a4492f1d9a0924b0322e2c87b4"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1024_周远航.html",
+    "bytes": 11090,
+    "sha256": "2c6ab5864e8491438da4a3ecdc4157b2bb0963981fbb9c477de7f235092fe338"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1024_周远航.md",
+    "bytes": 7773,
+    "sha256": "5f7dff15b539c6d74f5fcb34044a76345a0741b96ca6eb633fb4b6beb7490d36"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1025_许芳华.html",
+    "bytes": 11107,
+    "sha256": "f99fea2e853cf3d0eee89cbf92a8f6f1275a174f0c6b53abe6a1d6770a37ac1a"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1025_许芳华.md",
+    "bytes": 7790,
+    "sha256": "90f65c793435dc46f2fd05ac5f358dec3673e8ccc5ca2265692135d2b551b68b"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1101_赵明远.html",
+    "bytes": 10932,
+    "sha256": "190fd29628f8ab7c85b141b0e99a29c73687435a7f605d03cd853c92aeb27b3b"
+  },
+  {
+    "path": "05_逐实验分析/03_PatientHub/1101_赵明远.md",
+    "bytes": 7675,
+    "sha256": "1150df6b7aa2c7bb0fa79ce8b8ebd593d7227e307a86d4c11858b27788db1074"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/0929_林若宁.html",
+    "bytes": 8587,
+    "sha256": "1aa24b393aa7b03c550d17457fa4862b761caa744810d2c0de170a3e2e04f1d2"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/0929_林若宁.md",
+    "bytes": 6000,
+    "sha256": "d5c252c8e5a7f6e81d31121278c336aa3a04f88adedd6cefa51e500963cd8e41"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1024_周远航.html",
+    "bytes": 8797,
+    "sha256": "46f1081782d6127afc27cda90f6fa0286e4cca75661368e0df43b7ca41bdfd35"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1024_周远航.md",
+    "bytes": 6216,
+    "sha256": "7d4af7cc95fdbf50d4e4947ce6a97382832eb6ad338cfe43c896aa08656011df"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1025_许芳华.html",
+    "bytes": 8824,
+    "sha256": "e7659c5b27efa36530b8a71f1ec2a2b9c6656bd2039d7c16d6bd061adca059e1"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1025_许芳华.md",
+    "bytes": 6243,
+    "sha256": "a76d09e843a65080df5d2c9bf496b9cc49217f0e907536b3a3c15a1d933a0a6a"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1101_赵明远.html",
+    "bytes": 8641,
+    "sha256": "231ca5f973cb5b582fd6d3127bbac481b85a69a99b7150419dc1eeb6eb2e9969"
+  },
+  {
+    "path": "05_逐实验分析/04_PTC/1101_赵明远.md",
+    "bytes": 6120,
+    "sha256": "e58cd5e79f4f3fc689132fe7dfd112a539db31115edf1be2823d10ee7fbb731d"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/0929_林若宁.html",
+    "bytes": 10807,
+    "sha256": "872d6bddd1dfa4673b3e2b703cc3a0dc47c97e734acfd7cc325af07f3d2cf3dc"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/0929_林若宁.md",
+    "bytes": 7528,
+    "sha256": "4ef3807a0dc4445088e9418dabfa6302272daf9dfbe692814e56ac3e3829ed9c"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1024_周远航.html",
+    "bytes": 11011,
+    "sha256": "c3595711b07dfb7941327913a0a11ccfbb01febf334edfca849a24e998e2092e"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1024_周远航.md",
+    "bytes": 7738,
+    "sha256": "834806abba4467f56837810107738895111bf75a63e45ad9897159a41d404cd6"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1025_许芳华.html",
+    "bytes": 11046,
+    "sha256": "6491620ac6704ce0892f97f7be6e0cf7da70a92c01bb906a6fac9dd902e4cf2c"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1025_许芳华.md",
+    "bytes": 7773,
+    "sha256": "77cbed4d0bf2668b3b499a87b1930f728d28e1e04499c62603b1561070ddddb4"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1101_赵明远.html",
+    "bytes": 10853,
+    "sha256": "0b2d6c95b25caba521c520d443a8319c6f92932439a249dbcb9218937cb78c5d"
+  },
+  {
+    "path": "05_逐实验分析/05_Emotional_Dynamics/1101_赵明远.md",
+    "bytes": 7640,
+    "sha256": "f26a7d2dd554064b6c87ba5476067a156c867300ca36fb93ef40af5471bbce4e"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/0929_林若宁.html",
+    "bytes": 9853,
+    "sha256": "f66fa025426e071a6c3b8b5aa1170744a399218de4e95dbbfe46d448ad7d3c3f"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/0929_林若宁.md",
+    "bytes": 6857,
+    "sha256": "b810e95e8a29d4be2ce5709a6316c59281acfe6fc89c1c419c1e69e9f92d7db2"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1024_周远航.html",
+    "bytes": 9244,
+    "sha256": "89c0d6dfe155415410b4dbe6214a981a802125004936874b96a3c4ecb7ffc9c9"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1024_周远航.md",
+    "bytes": 6619,
+    "sha256": "b03d71074a7a587a4c292f16ffe9a5837d8923185051e9b0ac31fd524cee2ef2"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1025_许芳华.html",
+    "bytes": 9802,
+    "sha256": "a5f5e2be00522d20c9debb92c83fd2a71a5a73ebd048d838962be52531035990"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1025_许芳华.md",
+    "bytes": 7112,
+    "sha256": "2ad67f163d0d8d2adc7b7d1533735b83d3979021b0f1463063ed0b03e90b7d13"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1101_赵明远.html",
+    "bytes": 9333,
+    "sha256": "be9e4dd98116d9659e1777510db04efb2483f791a5155588932dfb2f614deeed"
+  },
+  {
+    "path": "05_逐实验分析/06_IMCS/1101_赵明远.md",
+    "bytes": 6708,
+    "sha256": "36d35fb3403d13225e122e0c38c76913c36653ce0894e8b8b23ad3decf171ce4"
+  },
+  {
+    "path": "05_逐实验分析/README.html",
+    "bytes": 1193,
+    "sha256": "6ee3da3adc78a2a0d545230b844512ea474cbb18c94b1ffb255872bce17a324b"
+  },
+  {
+    "path": "05_逐实验分析/README.md",
+    "bytes": 137,
+    "sha256": "9e221dddd0f24ab746cd335c44279f991a75ee30e556639462c7f2d3f6398b24"
+  },
+  {
+    "path": "06_方法与原始报告/README.md",
+    "bytes": 95036,
+    "sha256": "297ff4af94549e75be8225d61ec81599197434f954dddbe2c4f562d06de4c51d"
+  },
+  {
+    "path": "06_方法与原始报告/data/prompts/patient_adapter/roleplay_doh_principles_source_mapping.json",
+    "bytes": 64128,
+    "sha256": "89f313acec641dd3f56cde4baf5f5e28f00f25ba5e4e6415efa2fd2188816527"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/IMCS_经典版纵向验证/v1.1/02_v1.1全量实验结果.md",
+    "bytes": 9340,
+    "sha256": "115dee6584e76acd2c6536d65d1a88921498acabcf7e780a9a4d4caaac0728f4"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/IMCS_经典版纵向验证/v1.1/04_论文可用性与后续建议.md",
+    "bytes": 12442,
+    "sha256": "2d3cf47a44da8f2deda4ee9119a307a3e1a09f44fec7a3fbfc736e5fab66d505"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/BASELINE_RUNTIME_REPORT.md",
+    "bytes": 9595,
+    "sha256": "dcf109c15eddf1bc7e65b5cddf09c45edfdbe5b4953397781a88c06da1706fd1"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/FORMAL_5_REPEAT_FREEZE_PLAN.md",
+    "bytes": 12048,
+    "sha256": "c06092ec10cf3abefcf406bfefc3a597acf261919e2f13d38baea4ba0e265fd6"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/FORMAL_EXECUTION_LOG.md",
+    "bytes": 14108,
+    "sha256": "e6a9b17f3f033624fb17e9d9f022bb10b5b8a7f77b4fb1da0103ccc2961ec613"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "bytes": 27767,
+    "sha256": "ed3051c1738614c33562db5b4646d2b8a34bf182213a8ed55c63e0c0afa18694"
+  },
+  {
+    "path": "06_方法与原始报告/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/analysis_20261019/doctor_module_error_sensitivity.json",
+    "bytes": 3754,
+    "sha256": "c513c450f695d6b6849edcf01020bb6b0e5989e40c27a4972070d198d28fd4a2"
+  },
+  {
+    "path": "06_方法与原始报告/experiments/config/doctor_adapter/progressive_d_0929_observable.json",
+    "bytes": 5434,
+    "sha256": "427fd440cc6108255c07f7c72030847a9fe820ece826ce6276ce92b80f4f6359"
+  },
+  {
+    "path": "06_方法与原始报告/experiments/config/patient_adapter/common_case_xfh_1025_v1.spec.json",
+    "bytes": 10861,
+    "sha256": "426ec2aabde779c37838ad69324b6f3e0b39cd90ce72f9b91e4c6e6d4d6a1ee2"
+  },
+  {
+    "path": "06_方法与原始报告/experiments/config/patient_adapter/common_case_zmy_1101_v1.spec.json",
+    "bytes": 11303,
+    "sha256": "58507f584d3153b70dc26025a1693537d2830c6710b568410d15d9441a42e0f7"
+  },
+  {
+    "path": "06_方法与原始报告/experiments/config/patient_adapter/common_case_zyh_1024_v1.spec.json",
+    "bytes": 10312,
+    "sha256": "43fde3de9234fa5047422ad7982c6b24e3cc4060bfd6d0a28b3c6d8619afba85"
+  },
+  {
+    "path": "06_方法与原始报告/experiments/config/patient_adapter/legacy_lrn_projection_v1.json",
+    "bytes": 1135,
+    "sha256": "37b355b422f0b8c8ca2711010883d59ebb28bcd214791499d14d0e92d1520e58"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/auxiliary_v3/analysis.py",
+    "bytes": 14966,
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/emotional_dynamics.py",
+    "bytes": 54699,
+    "sha256": "1a9be04c1fa283a61488eb840c38904921b8bdfbb93ec20cebe82362a81843cc"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/formal_baseline/analysis.py",
+    "bytes": 20096,
+    "sha256": "fe08e33e15ab015a559bd831d53542c8de067875846e17d5c34641feb8fd2100"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/patienthub_analysis.py",
+    "bytes": 60022,
+    "sha256": "ce93568daac8cade2cb2399b3cbaf794a44f2365dc6417e274b7b15be3227eef"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/therapy_process/imcs/metrics.py",
+    "bytes": 5189,
+    "sha256": "7260312973ea6fd3f2bf54e66a4217ed5cbc7162df31582f7f16c9b3d9cfe024"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/therapy_process/imcs_v1_1/full_analysis.py",
+    "bytes": 15740,
+    "sha256": "c0c0aff41bea77d79d40dc0599c84a3495075a49eb108544b5ad30bcbe03d00f"
+  },
+  {
+    "path": "06_方法与原始报告/humanlike_validation/therapy_process/imcs_v1_1/protocol.py",
+    "bytes": 8154,
+    "sha256": "a11b91b86e1f2086d9dd9b4f9c84c3640ea7f0a8f9a6ca61597c9a8102300348"
+  },
+  {
+    "path": "06_方法与原始报告/modules/patient_adapter/README.md",
+    "bytes": 15523,
+    "sha256": "8b7fcdb6a13bef90f2167cb1c33e4aab0c48eddfb423b8056a4517ea8a4e7334"
+  },
+  {
+    "path": "06_方法与原始报告/modules/patient_adapter/compat/SOURCE_MAP.json",
+    "bytes": 6612,
+    "sha256": "903450224a5bc585adbe7f4dbb82853972f5d9f0a7be3b1fd308e67807d623cb"
+  },
+  {
+    "path": "06_方法与原始报告/results/analysis/xfh_1025_formal5_20261026/a20261026_01/doctor_module_error_sensitivity.json",
+    "bytes": 3929,
+    "sha256": "1da9776c55c9ec4d556bb43ca9cb572cbcfcdd096074e1c50226a0e28a79db11"
+  },
+  {
+    "path": "06_方法与原始报告/results/analysis/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/doctor_module_error_sensitivity.json",
+    "bytes": 3984,
+    "sha256": "5b2b3b631b72966e115fb5469df2646ca45dd345cf4ec5e2750a1db4a1da55a3"
+  },
+  {
+    "path": "06_方法与原始报告/results/analysis/zyh_1024_formal5_20261025/a20261025_01/doctor_module_error_sensitivity.json",
+    "bytes": 3955,
+    "sha256": "e1f350713efe38aab521bcf6db596539e32114b1174b6e5cbed9e5cae9dccf51"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/GENERATION_COMPLETE_AND_RELEASED.json",
+    "bytes": 219,
+    "sha256": "649c10b02ac5256fc766eb524116910283e70e019f02cb8e03f33b7ca0565620"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/cases/lrn_t0_0929_v1/common_case.json",
+    "bytes": 18980,
+    "sha256": "90a74b623e0af65aebf2fb977434ab9d7db5ea6bc116035095fe5768472bf59a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/experiment_manifest.json",
+    "bytes": 11133,
+    "sha256": "0ee9146aa9b7a3ecfa2a14733922db52628dabc8bbcc6d3e2f98a85b8fc5b6a3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/anna_base.json",
+    "bytes": 1987,
+    "sha256": "caf4b022c5382599d511f4decffc25feffabf2fd83871c3dcb5fbc348d9e427f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/conditions.json",
+    "bytes": 15729,
+    "sha256": "2f9b10110757c86a93d390ed1f58ee6ea40ba830c12cb511171cc6037fa7acae"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/deepseek_pricing.v1.json",
+    "bytes": 1365,
+    "sha256": "b51823939ebdf3f007a5eb436f0e6ac1f6a0bfe5018b47c249da7cda7a5e94f3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/mindvoyager.json",
+    "bytes": 1381,
+    "sha256": "4212a61a435acbf5f8b6f1503083c43ee2ecf1a07a04ecd96fe35763e5098aa3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/patient_psi.json",
+    "bytes": 1271,
+    "sha256": "37378d90507f40abda1d65203897d98078f2a7cb00bbfe1d11c17918e1ff8fd4"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/patientact.json",
+    "bytes": 1570,
+    "sha256": "1bd8fc329d796c3891b9a3a1bc54e0d83d45357acc3555924f9ac61f00e8ce7f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/roleplaydoh.json",
+    "bytes": 1972,
+    "sha256": "b9e7a779ddeb2a5da14d152715122bf787f2dc163772172b58c67ce963029b21"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/launch_receipt.json",
+    "bytes": 482,
+    "sha256": "1e53d4bcda80f78d65ae67f10488f0f20be4d763c1f0e242431b07060f6fa0b8"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261018T062530/accepted_prefixes.json",
+    "bytes": 21316,
+    "sha256": "9067e5f178ecc206095cdf33058b46df4b10e15ebc5af67c256ba229a342bd12"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261018T062530/attempt.json",
+    "bytes": 6079,
+    "sha256": "7be72d0b750befd45011c811f1bcb3b7755b6c35ff4cc51528c0ea9f86ec0cd2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261019T031046/accepted_prefixes.json",
+    "bytes": 336695,
+    "sha256": "1a1bcb17de336ec43d5a787b4eb4c7557207401b9cfeee52425d97302c62f2ea"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261019T031046/attempt.json",
+    "bytes": 51358,
+    "sha256": "f5b2bab17129fdb2af8439b0edf115cb9bf850e4fc47ba81b9ff95367d4a4775"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/patient_projection.json",
+    "bytes": 5460,
+    "sha256": "dc70cca237197e6b33b29a72e114c809ae57a9d730bf7fcc54857feaa3a58038"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/public_intake.json",
+    "bytes": 325,
+    "sha256": "293a3b0a4248a2ec64a4da1f4f24ad5f5e8b9406b3ce5e4949d9654599b64a20"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/resolved_patient_config.json",
+    "bytes": 1987,
+    "sha256": "caf4b022c5382599d511f4decffc25feffabf2fd83871c3dcb5fbc348d9e427f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/patient_projection.json",
+    "bytes": 5519,
+    "sha256": "3557b548a9747daca5255691c0827ac13b4e6529d00ba1fbb059743394b5ba25"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/public_intake.json",
+    "bytes": 325,
+    "sha256": "293a3b0a4248a2ec64a4da1f4f24ad5f5e8b9406b3ce5e4949d9654599b64a20"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/resolved_patient_config.json",
+    "bytes": 1381,
+    "sha256": "4212a61a435acbf5f8b6f1503083c43ee2ecf1a07a04ecd96fe35763e5098aa3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/baseline_run_manifest.json",
+    "bytes": 13383,
+    "sha256": "ce54c07f0cc2e6bcf6c369061a2debc9f505bbe76c7a67443f235972e32d8e41"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/resolved_patient_config.json",
+    "bytes": 1381,
+    "sha256": "24f42837d2360d45f165d9e7ac6d46f8a8fd9add734f5f4811427e563609490c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/run_manifest.json",
+    "bytes": 9601,
+    "sha256": "847e0890eb7e0e106156ca0418f1822abc53488f13e540c382585e5e66a8d62a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/patient_projection.json",
+    "bytes": 5515,
+    "sha256": "03ec1d5eea3a2d83a4ace03f0109ff2d89174e64e3f49595681eb38adafb1994"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/public_intake.json",
+    "bytes": 325,
+    "sha256": "293a3b0a4248a2ec64a4da1f4f24ad5f5e8b9406b3ce5e4949d9654599b64a20"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/resolved_patient_config.json",
+    "bytes": 1271,
+    "sha256": "37378d90507f40abda1d65203897d98078f2a7cb00bbfe1d11c17918e1ff8fd4"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/patient_projection.json",
+    "bytes": 9830,
+    "sha256": "cca3ae2b1a77aa3eee95dafb6ee3f473a5e79a074568163152781f958fc4fe6a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/public_intake.json",
+    "bytes": 325,
+    "sha256": "293a3b0a4248a2ec64a4da1f4f24ad5f5e8b9406b3ce5e4949d9654599b64a20"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/resolved_patient_config.json",
+    "bytes": 1570,
+    "sha256": "1bd8fc329d796c3891b9a3a1bc54e0d83d45357acc3555924f9ac61f00e8ce7f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/effective_check_backend_policy.json",
+    "bytes": 894,
+    "sha256": "5b9b32c41ced88a690b4b3b70f768fa28a2b8650c415e778bd7e1fbc4253ac01"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/effective_generation_policy.json",
+    "bytes": 1323,
+    "sha256": "cde40884aab036626561987d3b8d59597a06c36cd32996623e5064b46e31d291"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/patient_projection.json",
+    "bytes": 36969,
+    "sha256": "69e177aecd725d20ad1635d2330d5eefa25085a4336acd2d6c1bd8f13a0ab15b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/public_intake.json",
+    "bytes": 325,
+    "sha256": "293a3b0a4248a2ec64a4da1f4f24ad5f5e8b9406b3ce5e4949d9654599b64a20"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/resolved_doctor_config.json",
+    "bytes": 5367,
+    "sha256": "ae0ccacb65c40d641e2a11783033022508c582549d1f1e80dc887a16e50631e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/resolved_patient_config.json",
+    "bytes": 1972,
+    "sha256": "b9e7a779ddeb2a5da14d152715122bf787f2dc163772172b58c67ce963029b21"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_02/roleplaydoh_r02_0bc173eaaf/effective_check_backend_policy.json",
+    "bytes": 894,
+    "sha256": "72b65f1558be855d68b9f5427b1fc6e003209c16f3393af50e3ee5c4a438be15"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_02/roleplaydoh_r02_0bc173eaaf/effective_generation_policy.json",
+    "bytes": 1323,
+    "sha256": "6c4e1deca829e335f66d0aa138fb425c7e9ee2cc64f26378e5ebe7b2c1661803"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_03/roleplaydoh_r03_95a88fc33e/effective_check_backend_policy.json",
+    "bytes": 894,
+    "sha256": "312a7d3a6cc98b5ec7697bc773c3f5716456d83da8b6c5103f2c35c8d2ac82d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_03/roleplaydoh_r03_95a88fc33e/effective_generation_policy.json",
+    "bytes": 1323,
+    "sha256": "9a16cdde65b31a81d4c8fd1b9a7d24c1389eaa31f3fd115b24f226a393790675"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_04/roleplaydoh_r04_9467e94e5c/effective_check_backend_policy.json",
+    "bytes": 894,
+    "sha256": "95838685cfefefe2cd94539e4669ac985c554a70a2783144819b0460ee02ac04"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_04/roleplaydoh_r04_9467e94e5c/effective_generation_policy.json",
+    "bytes": 1323,
+    "sha256": "d2003c71e103e6df41be379d1046e16b592a88129b83f9a129e38f1d443a01b1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_05/roleplaydoh_r05_b1008a0245/effective_check_backend_policy.json",
+    "bytes": 894,
+    "sha256": "f192afa4493ea2839b4d955aeea5191b1a04b9d08e62ac15126ba8646c19948c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_05/roleplaydoh_r05_b1008a0245/effective_generation_policy.json",
+    "bytes": 1323,
+    "sha256": "87ef09b5dbc009547e0ac5c02f0a6cabe825ccf7e3eec336286bc09ad296f8dc"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/GENERATION_COMPLETE.json",
+    "bytes": 278,
+    "sha256": "cbbcd3b2a741ae501918f5beab47b101c8813f3a2fdeff108fba4900f5494bcc"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/cases/xfh_t0_1025_v1/common_case.json",
+    "bytes": 22839,
+    "sha256": "cd179411803d885fe087cd35ab36d8f90806c19600d3f52f915fb6543b2506f4"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "3ea627bf10778384d477fdd41dfec375eb9101fd6d681ff8d84842dadc22a9d1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/anna_base.json",
+    "bytes": 1990,
+    "sha256": "10edf1551c841b6bb20962d069332efd9c56b2e7b9b9729e6b92a97344287345"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/conditions.json",
+    "bytes": 50916,
+    "sha256": "88fa584d2da14cf88ad4ced558c89cc2d6ca4316c8d61b35c57011669d60d381"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/deepseek_pricing.v1.json",
+    "bytes": 1365,
+    "sha256": "b51823939ebdf3f007a5eb436f0e6ac1f6a0bfe5018b47c249da7cda7a5e94f3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/generation_config.json",
+    "bytes": 806,
+    "sha256": "12a269f8ed6374c8fe6dcf7925d77ff705d2ea5c62d9ac444db33f16d87657ac"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/mindvoyager.json",
+    "bytes": 1382,
+    "sha256": "13ab9bf64683d8a323c5c3fba551e18daa621b13bc554f1fd8918da01b4d0549"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/patient_psi.json",
+    "bytes": 1272,
+    "sha256": "7f2f91dcf3a15c5af1bd9a0f18899901f7ade1bfa3d3b77d997adc3d36a844f5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/patientact.json",
+    "bytes": 1571,
+    "sha256": "7a57c1184aa4246675229ad072ab82acb92d4e5d685b791da03438c24de704ec"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/roleplaydoh.json",
+    "bytes": 1973,
+    "sha256": "a9ac4db92e1ec300b796763b4f0f2ac976380952e4ab5d2d6e2cbfa98a9e0204"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/services.json",
+    "bytes": 7197,
+    "sha256": "2c8d88df8bd6fa599a84226fe546dc3e493c629b5ae6c950c1feecde6b51e3d5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/patient_projection.json",
+    "bytes": 5685,
+    "sha256": "44d0f451ecba5ab9ba53de2484ed0a5e934e339b96036c8e01f7af9c7ad42df3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/public_intake.json",
+    "bytes": 363,
+    "sha256": "32a1092944ade184022625b8c93f55414c4ad4219903b97af4fc473acfa8a8b2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/resolved_patient_config.json",
+    "bytes": 1990,
+    "sha256": "10edf1551c841b6bb20962d069332efd9c56b2e7b9b9729e6b92a97344287345"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/patient_projection.json",
+    "bytes": 5812,
+    "sha256": "504cd3f63693f918eb93358bd3cf0d79637c7f495823ba1c37cb7a5e246ee715"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/public_intake.json",
+    "bytes": 363,
+    "sha256": "32a1092944ade184022625b8c93f55414c4ad4219903b97af4fc473acfa8a8b2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json",
+    "bytes": 1382,
+    "sha256": "13ab9bf64683d8a323c5c3fba551e18daa621b13bc554f1fd8918da01b4d0549"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/patient_projection.json",
+    "bytes": 5808,
+    "sha256": "193ce178703ba3ba1ef24c68a932fc26483e6cd9a026bf845aa8e103afbffa2a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/public_intake.json",
+    "bytes": 363,
+    "sha256": "32a1092944ade184022625b8c93f55414c4ad4219903b97af4fc473acfa8a8b2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/resolved_patient_config.json",
+    "bytes": 1272,
+    "sha256": "7f2f91dcf3a15c5af1bd9a0f18899901f7ade1bfa3d3b77d997adc3d36a844f5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/baseline_run_manifest.json",
+    "bytes": 13197,
+    "sha256": "3924d99fcdb558eb6fad298d263b38140450f4e7f3a511c000a1a5e2e9ba0e07"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/resolved_patient_config.json",
+    "bytes": 1272,
+    "sha256": "3a44c65a928bc79d2f12c608a7a8ca0e3179012b25dbaae3b2eb618aaf50f400"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/run_manifest.json",
+    "bytes": 9507,
+    "sha256": "9828862f771ae795c2b97d7ef1ed8106abb975933bd202528f9fc36cb0a1f29f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/patient_projection.json",
+    "bytes": 10485,
+    "sha256": "53a0b0a1e108f5ed6d4245f4636f1a3b36593f27bab39c5cae9069cd49df3ca2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/public_intake.json",
+    "bytes": 363,
+    "sha256": "32a1092944ade184022625b8c93f55414c4ad4219903b97af4fc473acfa8a8b2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/resolved_patient_config.json",
+    "bytes": 1571,
+    "sha256": "7a57c1184aa4246675229ad072ab82acb92d4e5d685b791da03438c24de704ec"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "9d035826d913a934fa7476e70cb29defe0091a655d223c306198faad51207add"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "f00dc587204b35c536405bbea80e6b1e62dc61e5d966d6554736bd878b748f29"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/patient_projection.json",
+    "bytes": 39148,
+    "sha256": "0f124b558dfcd07bdb99a3aaa7329997fd05ff042403da0ba90b9e556d352dbf"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/public_intake.json",
+    "bytes": 363,
+    "sha256": "32a1092944ade184022625b8c93f55414c4ad4219903b97af4fc473acfa8a8b2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json",
+    "bytes": 1973,
+    "sha256": "a9ac4db92e1ec300b796763b4f0f2ac976380952e4ab5d2d6e2cbfa98a9e0204"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "370bafca9bf159ef4c993ae6ac73ed29fc39ab5cb6e7eec7cf67ecd00e99783d"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "928eddbc063b76c978937bd0489fd53be22226916502289fe201267107ce9f4b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "917e93c891f03c27d1ded66bfbd8d723b33bbcd82c58b53104908c99f0d80916"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "020cdaa1833d1ec5e14d55e2fac47334f884a080ea27151dc9b89680a0d6e76c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "afb918a0a9c2dbb112c5fd8de23635feb0df2650379c4de264a337c36be86229"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "e4ac9b0ea95d1e7b9e0714cc29b541906da97dde7c36ecf46318cb157762e262"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "72a45c194aa35f1848b7fd7f3897a66dcfb9de4cdd31bc9fd909c2552a398edc"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "86b840c00cdd344c34d7b85e98039fc8879ae8e92632df163b6705b0f915a710"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/GENERATION_COMPLETE.json",
+    "bytes": 278,
+    "sha256": "0ee87b9388d4f6f96d7e969e2a2db89be130f3944d551b04b354822b38cb02b5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/cases/zmy_t0_1101_v1/common_case.json",
+    "bytes": 23808,
+    "sha256": "0d762d7c0211da1cc190089f17349af79489039e9e9124771fce0262e3b5a684"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/experiment_manifest.json",
+    "bytes": 9937,
+    "sha256": "4d79dde6fef5897f30231b970ab1d7ba13d3605a747588640875a0be32221362"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/anna_base.json",
+    "bytes": 1952,
+    "sha256": "bec8b36a4156c5837fc5daf6ec1ec21fea0c4e055d63ecc43ab648021904783a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/conditions.json",
+    "bytes": 48736,
+    "sha256": "2ee1f13de2456bc1ba3c426466ae1726d9622e022995b84decd0c82aad5e0b4c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/deepseek_pricing.v1.json",
+    "bytes": 1365,
+    "sha256": "b51823939ebdf3f007a5eb436f0e6ac1f6a0bfe5018b47c249da7cda7a5e94f3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/generation_config.json",
+    "bytes": 753,
+    "sha256": "5e11aec8c4044924ef325182d97737adab3d77bdc4409f5ed79fe2d6c43d952e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/mindvoyager.json",
+    "bytes": 1344,
+    "sha256": "e15959bb3bea53aa2044780b7ef0bf71c9b0e36482aa497f871436a575e13e7a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/patient_psi.json",
+    "bytes": 1234,
+    "sha256": "9ccf45fa80c2fb0bad6b83fe2b1093648286d10b7f9811f7368ad02bc7477381"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/patientact.json",
+    "bytes": 1533,
+    "sha256": "78d2f32983405306d5562474f4434f15a91e929f954fe189bada74c28056d8f2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/roleplaydoh.json",
+    "bytes": 1935,
+    "sha256": "4add596631ed7d30c18189efaace406afa91a1f60c75289b74d294ec3b22552a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/services.json",
+    "bytes": 3554,
+    "sha256": "0ac47cf8ccb2cad3c6abfba3d67892ec39b57047286b6813eed69eabe88fa313"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/launch_receipt.json",
+    "bytes": 1217,
+    "sha256": "5f38b8b7ec2e614db08f823750ae44c500cac9023daae7b8ac97619eddf15acf"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/patient_projection.json",
+    "bytes": 5836,
+    "sha256": "2fb78672fc00ee132836c52e66dac06bb98d6bf2d47f157789e56cbfe06f0c17"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/public_intake.json",
+    "bytes": 372,
+    "sha256": "7e63d6606960ef7901c9c856a708883ddd588331989d41abffb7e76beb409d90"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/resolved_patient_config.json",
+    "bytes": 1952,
+    "sha256": "bec8b36a4156c5837fc5daf6ec1ec21fea0c4e055d63ecc43ab648021904783a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/baseline_run_manifest.json",
+    "bytes": 13687,
+    "sha256": "9e7962f411304eb3404e7e9c1ed8c9573631fb291674d149fd1ed9ab43b9c960"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/resolved_patient_config.json",
+    "bytes": 1952,
+    "sha256": "117fd73deb06434753b186447a21baaecfa91f31a3821513b4128b4dfbd48cf8"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/run_manifest.json",
+    "bytes": 9380,
+    "sha256": "35444c0d1a85c680b1273211670f03e919cab96facd6d3000a0035e72475157a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/patient_projection.json",
+    "bytes": 6014,
+    "sha256": "3db8dab8a53c121ccb441cd011d6dea69d2aff9257f4db743ebc174f926b65f7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/public_intake.json",
+    "bytes": 372,
+    "sha256": "7e63d6606960ef7901c9c856a708883ddd588331989d41abffb7e76beb409d90"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json",
+    "bytes": 1344,
+    "sha256": "e15959bb3bea53aa2044780b7ef0bf71c9b0e36482aa497f871436a575e13e7a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/patient_projection.json",
+    "bytes": 6010,
+    "sha256": "a5c4541e375b6f2ff8a5f1939c17cae51593b3b336597d59aa52a44fe69789e3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/public_intake.json",
+    "bytes": 372,
+    "sha256": "7e63d6606960ef7901c9c856a708883ddd588331989d41abffb7e76beb409d90"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/resolved_patient_config.json",
+    "bytes": 1234,
+    "sha256": "9ccf45fa80c2fb0bad6b83fe2b1093648286d10b7f9811f7368ad02bc7477381"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/patient_projection.json",
+    "bytes": 10853,
+    "sha256": "b0ebdf54d3d9a698269e56cf07f95c7918e98dfe604a02b4affcb6a26aef678e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/public_intake.json",
+    "bytes": 372,
+    "sha256": "7e63d6606960ef7901c9c856a708883ddd588331989d41abffb7e76beb409d90"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/resolved_patient_config.json",
+    "bytes": 1533,
+    "sha256": "78d2f32983405306d5562474f4434f15a91e929f954fe189bada74c28056d8f2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "9d035826d913a934fa7476e70cb29defe0091a655d223c306198faad51207add"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "f00dc587204b35c536405bbea80e6b1e62dc61e5d966d6554736bd878b748f29"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/patient_projection.json",
+    "bytes": 39562,
+    "sha256": "e78f242867d7f4a4274248c0f5c1c5753557571f22465f47e0fdfc5fcc0860c3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/public_intake.json",
+    "bytes": 372,
+    "sha256": "7e63d6606960ef7901c9c856a708883ddd588331989d41abffb7e76beb409d90"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json",
+    "bytes": 5350,
+    "sha256": "7238998143832cb1bd1f10d52c4933431764f35f848dd2ec90a77cca03186723"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json",
+    "bytes": 1935,
+    "sha256": "4add596631ed7d30c18189efaace406afa91a1f60c75289b74d294ec3b22552a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "370bafca9bf159ef4c993ae6ac73ed29fc39ab5cb6e7eec7cf67ecd00e99783d"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "928eddbc063b76c978937bd0489fd53be22226916502289fe201267107ce9f4b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "917e93c891f03c27d1ded66bfbd8d723b33bbcd82c58b53104908c99f0d80916"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "020cdaa1833d1ec5e14d55e2fac47334f884a080ea27151dc9b89680a0d6e76c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "afb918a0a9c2dbb112c5fd8de23635feb0df2650379c4de264a337c36be86229"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "e4ac9b0ea95d1e7b9e0714cc29b541906da97dde7c36ecf46318cb157762e262"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "72a45c194aa35f1848b7fd7f3897a66dcfb9de4cdd31bc9fd909c2552a398edc"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "86b840c00cdd344c34d7b85e98039fc8879ae8e92632df163b6705b0f915a710"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/GENERATION_COMPLETE.json",
+    "bytes": 278,
+    "sha256": "3bec75af36c7dffb1bad7b333cdb1b7b006faab3d5ec778e33def140f4f2b8f2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/cases/zyh_t0_1024_v1/common_case.json",
+    "bytes": 22475,
+    "sha256": "91ce737a1da4fe3d534c66d114c2edffdbe8366db3adb7441bd8dc98656d506f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "cbca5a7c584081587fb0f4377b196aaa2810194063d19c89a9b93a6a1fffc134"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/anna_base.json",
+    "bytes": 1990,
+    "sha256": "10edf1551c841b6bb20962d069332efd9c56b2e7b9b9729e6b92a97344287345"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/conditions.json",
+    "bytes": 50516,
+    "sha256": "90a7448372624570af4ed0e41ca6456ea70745d5992c5ea80875c296ccb74ecd"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/deepseek_pricing.v1.json",
+    "bytes": 1365,
+    "sha256": "b51823939ebdf3f007a5eb436f0e6ac1f6a0bfe5018b47c249da7cda7a5e94f3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/generation_config.json",
+    "bytes": 762,
+    "sha256": "b443ad9ff98a5f6697ddf93bbc65431ca5b1292efff7820e3bf65df65ee2f8a3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/mindvoyager.json",
+    "bytes": 1382,
+    "sha256": "13ab9bf64683d8a323c5c3fba551e18daa621b13bc554f1fd8918da01b4d0549"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/patient_psi.json",
+    "bytes": 1272,
+    "sha256": "7f2f91dcf3a15c5af1bd9a0f18899901f7ade1bfa3d3b77d997adc3d36a844f5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/patientact.json",
+    "bytes": 1571,
+    "sha256": "7a57c1184aa4246675229ad072ab82acb92d4e5d685b791da03438c24de704ec"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/roleplaydoh.json",
+    "bytes": 1973,
+    "sha256": "a9ac4db92e1ec300b796763b4f0f2ac976380952e4ab5d2d6e2cbfa98a9e0204"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/services.json",
+    "bytes": 7224,
+    "sha256": "fd36680f1fc4dbf83ce7f1e6cbd813df7b6965395445f806bf79619a93efa95b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/patient_projection.json",
+    "bytes": 5554,
+    "sha256": "125afd495b67f9d4bdb3a05c5e5d67192b67ce2d71e72e3b039ae825d3d15899"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/public_intake.json",
+    "bytes": 336,
+    "sha256": "d02576989f86fc738065640250f228c224935cec60f0622a6b9a39063106823f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/resolved_patient_config.json",
+    "bytes": 1990,
+    "sha256": "10edf1551c841b6bb20962d069332efd9c56b2e7b9b9729e6b92a97344287345"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/patient_projection.json",
+    "bytes": 5693,
+    "sha256": "a3ad900b3975c104a5d63308c9db29559b710b6844852cacc01bd2b03605cc67"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/public_intake.json",
+    "bytes": 336,
+    "sha256": "d02576989f86fc738065640250f228c224935cec60f0622a6b9a39063106823f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json",
+    "bytes": 1382,
+    "sha256": "13ab9bf64683d8a323c5c3fba551e18daa621b13bc554f1fd8918da01b4d0549"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/baseline_run_manifest.json",
+    "bytes": 13320,
+    "sha256": "0ddefff91a38f067fcd0616f4d27bb30aa2ca1ab1a233df4c284ac9312735f11"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/resolved_patient_config.json",
+    "bytes": 1382,
+    "sha256": "b42715e4ce71cb13e7500c2a74d8d7fe99d57447fb2724779f166e05418329e0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/run_manifest.json",
+    "bytes": 9496,
+    "sha256": "fb75c71562ffc99844ec7a52dfd398784a3044d87251a2c4df7277e0d4a5eeb2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/patient_projection.json",
+    "bytes": 5689,
+    "sha256": "10a28fdaadeb9c80858488b8ffa3205c444ce750440b3966c6eab42bfa7f9547"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/public_intake.json",
+    "bytes": 336,
+    "sha256": "d02576989f86fc738065640250f228c224935cec60f0622a6b9a39063106823f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/resolved_patient_config.json",
+    "bytes": 1272,
+    "sha256": "7f2f91dcf3a15c5af1bd9a0f18899901f7ade1bfa3d3b77d997adc3d36a844f5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/patient_projection.json",
+    "bytes": 10247,
+    "sha256": "cd9b5e3a4930fc89e736f64e91ace92013a91394326e9ab0ea0f77abbf32ade7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/public_intake.json",
+    "bytes": 336,
+    "sha256": "d02576989f86fc738065640250f228c224935cec60f0622a6b9a39063106823f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/resolved_patient_config.json",
+    "bytes": 1571,
+    "sha256": "7a57c1184aa4246675229ad072ab82acb92d4e5d685b791da03438c24de704ec"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "9d035826d913a934fa7476e70cb29defe0091a655d223c306198faad51207add"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "f00dc587204b35c536405bbea80e6b1e62dc61e5d966d6554736bd878b748f29"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/patient_projection.json",
+    "bytes": 38804,
+    "sha256": "dc89a1c88d0e425a2bd28e0b0b219805a594c52e5c2e70c2325ac04c28ebdca9"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/public_intake.json",
+    "bytes": 336,
+    "sha256": "d02576989f86fc738065640250f228c224935cec60f0622a6b9a39063106823f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json",
+    "bytes": 5401,
+    "sha256": "a0c2fb303e59d2f5894a74eff9aaa98744df0f926192f3160f37a13dd473199b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json",
+    "bytes": 1973,
+    "sha256": "a9ac4db92e1ec300b796763b4f0f2ac976380952e4ab5d2d6e2cbfa98a9e0204"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "370bafca9bf159ef4c993ae6ac73ed29fc39ab5cb6e7eec7cf67ecd00e99783d"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "928eddbc063b76c978937bd0489fd53be22226916502289fe201267107ce9f4b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "917e93c891f03c27d1ded66bfbd8d723b33bbcd82c58b53104908c99f0d80916"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "020cdaa1833d1ec5e14d55e2fac47334f884a080ea27151dc9b89680a0d6e76c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "afb918a0a9c2dbb112c5fd8de23635feb0df2650379c4de264a337c36be86229"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "e4ac9b0ea95d1e7b9e0714cc29b541906da97dde7c36ecf46318cb157762e262"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json",
+    "bytes": 883,
+    "sha256": "72a45c194aa35f1848b7fd7f3897a66dcfb9de4cdd31bc9fd909c2552a398edc"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json",
+    "bytes": 1312,
+    "sha256": "86b840c00cdd344c34d7b85e98039fc8879ae8e92632df163b6705b0f915a710"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/patienthub/code/patienthub_eval.py",
+    "bytes": 38704,
+    "sha256": "d75999c29e0277775984bc471f3e37cd8093347978d0e22669e14783bfa22c0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/patienthub/judge_metadata.json",
+    "bytes": 327,
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/patienthub/manifest.json",
+    "bytes": 1004,
+    "sha256": "26ac2d0b5dc4b926e20fad302fe2943e6477aff2798b8ef3840b97ecd6289baf"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/patienthub/rubric.json",
+    "bytes": 8800,
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/config.json",
+    "bytes": 299,
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/judge_metadata.json",
+    "bytes": 255,
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/manifest.json",
+    "bytes": 2580,
+    "sha256": "164a7a359f7207c541b0abcea9b2f43d2aa973e5894cce19c3bf4ed114b5fb0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/private/analysis.py",
+    "bytes": 14966,
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/private/protocol.py",
+    "bytes": 12327,
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/formal5_20261019/ptc_valence/reference_sampling.json",
+    "bytes": 4429,
+    "sha256": "37aedbea4c02fa8d625b91dde101ac8bff87ff1f261c7a93c0709e81f0c6e440"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/code/patienthub_eval.py",
+    "bytes": 38704,
+    "sha256": "d75999c29e0277775984bc471f3e37cd8093347978d0e22669e14783bfa22c0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/judge_metadata.json",
+    "bytes": 327,
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/manifest.json",
+    "bytes": 987,
+    "sha256": "526834a0825010bce97e1f91b34fe27df71a8279bbaf831bc3c90624dd10cd15"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/rubric.json",
+    "bytes": 8800,
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/sessions/R001_S01/consistency/attempt_001.json",
+    "bytes": 32760,
+    "sha256": "771064d31a42fe77c054c6c84799919b195482c56ae5fdaee320b57a3c089934"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03516efa36598507e6e9.json",
+    "bytes": 120,
+    "sha256": "d2ba5c22dad38e74d265a0120943aed0ade5d025c0fa143c74b6c120b8093b0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03fee80488188649f8ef.json",
+    "bytes": 113,
+    "sha256": "2e2020d6b93b09ff51041483319a0b317aa1c5ead92adf335cb5383af3ae19f5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q0f176cc65e5e04bae48a.json",
+    "bytes": 113,
+    "sha256": "51b0617b622fdaf07c51596c7a9a03d24a5a7e92c2baf20dc72e69f0beb3feda"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q143e70712c0565302ae5.json",
+    "bytes": 113,
+    "sha256": "8585f6f45a099210202e1fe3ac5fd52c4a6c594e6473e26ca457f7f4a21ed21c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q1e9f33ccd07147588db1.json",
+    "bytes": 120,
+    "sha256": "d875581dbc5d8f4e600def18d9cb299cc86c37747abc5cf6600d60dbee84c027"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q20b9f0dfd8583c97e723.json",
+    "bytes": 113,
+    "sha256": "4261ed50604f04cf95554024d10c7f8bde99580cbd6f91e1c4b92df34a7c06b1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q2daabaf1e1c1908e4a33.json",
+    "bytes": 113,
+    "sha256": "7c1da6bba6c32086173f708f2731dbd0ddd106e989ce0d161e78933675ab3c14"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q31afde77711358bda5e0.json",
+    "bytes": 119,
+    "sha256": "a400499db6c7ff6d054e3aace99fe17236c6dd2ec604a49da2cb78484f531afd"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q3627288ab312cb78ed9c.json",
+    "bytes": 113,
+    "sha256": "ef7bcb2ac91b4bcb293a8ccdc9d4734235b70d620652b76ee50b0b49b8e802d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5676882fcf405a9ee203.json",
+    "bytes": 120,
+    "sha256": "5ff17ae31114d73f0c29e2fcc0dc6d31dc3a29d02a55ae5afc1fc3c47771a277"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5dc51d155d3f3f0608f7.json",
+    "bytes": 120,
+    "sha256": "712ad37ac3f0ae3d34ddeeefdfd127c9381d7505f28ca483664b5183d7eef36f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5e5105cd04a2770b39e3.json",
+    "bytes": 120,
+    "sha256": "e49869196e2b07dccf994c398706ad0f5e77acef604a288333c599e3414eacdf"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5ec962c08335dffe7f5f.json",
+    "bytes": 113,
+    "sha256": "6658dcf0d5776eb48c4f23ea883c4c377791e3adc55924884261afe98db7a2b7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q67a1256405fa86645505.json",
+    "bytes": 113,
+    "sha256": "2e65836c2c8cd80cf2a7208390149431ae016a9d2d52b139f746fc507e687e0e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q78b7a28e459ff885c4d7.json",
+    "bytes": 120,
+    "sha256": "8ddbc24400231580aa30ba73db290ca1163ec0512c2d1624a9b5b3c4d713c10a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q829bc10ce117a6cd35ba.json",
+    "bytes": 120,
+    "sha256": "6402d3acb88ec10149edad8c3d90dc0e8667cf37234f0ab683a62e1c2d34547e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q837fb2ca3da40318b8d5.json",
+    "bytes": 113,
+    "sha256": "d4d659e574a9c3851f801b9e3c7bb99755b9b2845b4f2bacd37a4e99c9dc8c26"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q843cde3ecec8ca55d39e.json",
+    "bytes": 113,
+    "sha256": "d5c3e060dffe3641b2372cb1072bed7454e90bd4ac48b68e7b3e793326540caa"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q87bfb7c683685f259341.json",
+    "bytes": 113,
+    "sha256": "740bcc72d8dd41a96dc9701517ca7d9fcdc70bb75fc76e0b7f61d44198a8d0b5"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q943888c6d124dfb8f9e7.json",
+    "bytes": 120,
+    "sha256": "802adb27150fd8c2657f45d16c478f5eb39d23f195f5b2402e4a8202edaec1ec"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q97d9011568b85a60f082.json",
+    "bytes": 120,
+    "sha256": "6bb953b867c328f95be95bfc04f730f59f044e0670a071fc2fdfe8462e95a3b8"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q984688fe9fbd7af9d2c3.json",
+    "bytes": 120,
+    "sha256": "1620deeafb1d561bcb148aecb5502969ad128f31dccfd8d03a376d1158c1afe1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q9a5a0c91f0260cf46ace.json",
+    "bytes": 113,
+    "sha256": "049be25ea6709267727f259b0efeb080c27cb5e3059ce1035721ebc02721efa3"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaabafab3074066861094.json",
+    "bytes": 113,
+    "sha256": "b8c63dd893e28d2926cb8476ae352232703cbc1c40b5ba2508d96eb9e9cf7513"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qabef2d1eb43fa2561f23.json",
+    "bytes": 113,
+    "sha256": "dada8ef03efac30dd8f42488d1f8dbc341e565d060ca0fe0ca145eb2928783b0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaf3c891b870c557afa27.json",
+    "bytes": 113,
+    "sha256": "1ede82ce41f93d7f0c634e61090cbc1d9b2d49bcdb89b1e5ed05d7e2d60e272e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qb2c47127d98adbb154cf.json",
+    "bytes": 119,
+    "sha256": "da426e0a8d125ddd27b13b8a11c4d3236ef3db404dd9f951974476c145b6e90f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qbdf19ab6d9558ce33c93.json",
+    "bytes": 120,
+    "sha256": "13f84d500ca9178972cdf8c8c6514a044ccf6716f02ada8013e27f4599e54b0d"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qc9f860094861d3a0f86e.json",
+    "bytes": 120,
+    "sha256": "cdbe9118bfd2285c48bd6238a7418aa31d9b28710749977b2619ad091bc60e82"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcbc5abdf6f0da076fae3.json",
+    "bytes": 120,
+    "sha256": "def8a26a53af30691be772386db2df931a900fe42414f5e234f5627c23004c71"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcc06293922730f2e8580.json",
+    "bytes": 113,
+    "sha256": "616f7c485c46d9eb573341aef361dd0b2099e8600cdd1a2362f60f78f74e936c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd3433510b10342515c31.json",
+    "bytes": 113,
+    "sha256": "fc4ffe500ae4802015f26849ffd596042434f5091edefe8d5fcef841397f4619"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd566bf322ff39d272923.json",
+    "bytes": 120,
+    "sha256": "d8bbc9dccf61661f7dc9407c88bdcccfd6c85a8ef5a38c8be5be4b786b8310ab"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd636bf24941d59a1bc1f.json",
+    "bytes": 119,
+    "sha256": "0adcb1e4098e585d79a06283e37d346d9590a00936b182db04f5afbac94eeeb6"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qdef868c7ee3676850fa4.json",
+    "bytes": 120,
+    "sha256": "2d97a30705940de3e16c0d97eb4febc15ae5c11a4be8241eb984aa87ad055174"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe0477c871bbc1b34fd76.json",
+    "bytes": 120,
+    "sha256": "3aa489b614f5b6a223900a33ce426b67135747b34b36a1918eab971978f21b11"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe239678dc0777650a453.json",
+    "bytes": 120,
+    "sha256": "8130d3a32cc135910463ed89009e7cf8b5cf62a60d297f90eb8c3db1f25c237f"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe3b941af84b8b70cc46e.json",
+    "bytes": 113,
+    "sha256": "a5afac909ab3144dec7d9aabbc57b3041b0405848413aea61b92c8f182855fa9"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qec896c5868587fc017a5.json",
+    "bytes": 113,
+    "sha256": "b4e027f5e33afd0c103a137584da425deac30bdc6c43c0b8857d4d3c4eefbcdb"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qee544af65c07f2bb2596.json",
+    "bytes": 113,
+    "sha256": "8f64e276b987f8b4a74347e2a3dff402d6aec9bbce6ac98206940b4e44801f26"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/config.json",
+    "bytes": 299,
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/judge_metadata.json",
+    "bytes": 255,
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/manifest.json",
+    "bytes": 2581,
+    "sha256": "58969c8dcb5764891824204f142b011b5e9b6ea64f9f073b686c5d86872342ef"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/private/analysis.py",
+    "bytes": 14966,
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/private/protocol.py",
+    "bytes": 12327,
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/reference_sampling.json",
+    "bytes": 4429,
+    "sha256": "37aedbea4c02fa8d625b91dde101ac8bff87ff1f261c7a93c0709e81f0c6e440"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/transport/Q03516efa36598507e6e9/attempt_1.json",
+    "bytes": 3559,
+    "sha256": "dbb3ad20dcfe73487316a051ec655ac859010729fe79db2c9f90ea939c150bb8"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/transport/Q5ec962c08335dffe7f5f/attempt_1.json",
+    "bytes": 3508,
+    "sha256": "e3401a608730ab223cae1632343cc9c2791cbfb7d77697401ce1192e9b230f0b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/code/patienthub_eval.py",
+    "bytes": 38704,
+    "sha256": "d75999c29e0277775984bc471f3e37cd8093347978d0e22669e14783bfa22c0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/judge_metadata.json",
+    "bytes": 327,
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/manifest.json",
+    "bytes": 995,
+    "sha256": "086f216146474dd18f66573a8674f1ef9e8edf8bca732a9f10eba36b3e4da51c"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/rubric.json",
+    "bytes": 8800,
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/config.json",
+    "bytes": 299,
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/judge_metadata.json",
+    "bytes": 255,
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/manifest.json",
+    "bytes": 2581,
+    "sha256": "face282c4fe3065e2ce70004f98e213bc4328c70779a4f2f49f463b4c8c70a93"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/private/analysis.py",
+    "bytes": 14966,
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/private/protocol.py",
+    "bytes": 12327,
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/reference_sampling.json",
+    "bytes": 4429,
+    "sha256": "37aedbea4c02fa8d625b91dde101ac8bff87ff1f261c7a93c0709e81f0c6e440"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/code/patienthub_eval.py",
+    "bytes": 38704,
+    "sha256": "d75999c29e0277775984bc471f3e37cd8093347978d0e22669e14783bfa22c0a"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/judge_metadata.json",
+    "bytes": 327,
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/manifest.json",
+    "bytes": 987,
+    "sha256": "0c68009134e15957d937b779e0e22155bf6b788b7e484db955cc01071504b11e"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/rubric.json",
+    "bytes": 8800,
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/config.json",
+    "bytes": 299,
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/judge_metadata.json",
+    "bytes": 255,
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/manifest.json",
+    "bytes": 2581,
+    "sha256": "9e9a00f6a0c743a7d02df1f620041614e580b774db71adedc6a2fa2be60d1b42"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/private/analysis.py",
+    "bytes": 14966,
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/private/protocol.py",
+    "bytes": 12327,
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/reference_sampling.json",
+    "bytes": 4429,
+    "sha256": "37aedbea4c02fa8d625b91dde101ac8bff87ff1f261c7a93c0709e81f0c6e440"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/cache/R001_S01/result.json",
+    "bytes": 15067,
+    "sha256": "723dfadb4f6d0e6306edccf6e35b03acd1867b29ca1fed8118b5bd625e35a527"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/coding_tasks/R001_S01.json",
+    "bytes": 26089,
+    "sha256": "14fc54b1f87b59a7209c370e7f21733deff3dc891943745583acc3b43631fb58"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/judge_identity.json",
+    "bytes": 259,
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/protocols/coding.v1_1.schema.json",
+    "bytes": 7587,
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/protocols/coding.v1_1.zh.txt",
+    "bytes": 11322,
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/protocols/narrative.v1_1.schema.json",
+    "bytes": 1964,
+    "sha256": "6e08f827f6dec21478cf03d549f47f2b7e3154c767dd53d8849394a2794977c6"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/protocols/narrative.v1_1.zh.txt",
+    "bytes": 2258,
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/segmentation.json",
+    "bytes": 681,
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_classic_v1_1/source_audit.json",
+    "bytes": 544,
+    "sha256": "fbfa34bdaf9b9585ad8e45c990ee1cab970bb16b742090de25db69b5d33fe235"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/judge_identity.json",
+    "bytes": 259,
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/coding.v1_1.schema.json",
+    "bytes": 7587,
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/coding.v1_1.zh.txt",
+    "bytes": 11322,
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/narrative.v1_1.schema.json",
+    "bytes": 1964,
+    "sha256": "6e08f827f6dec21478cf03d549f47f2b7e3154c767dd53d8849394a2794977c6"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/narrative.v1_1.zh.txt",
+    "bytes": 2258,
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/segmentation.json",
+    "bytes": 681,
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/source_audit.json",
+    "bytes": 519,
+    "sha256": "16e697f451355df0fe18d9a7a18467da0585502a3a9dbbe3d0f15c14873a6b76"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/judge_identity.json",
+    "bytes": 259,
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/coding.v1_1.schema.json",
+    "bytes": 7587,
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/coding.v1_1.zh.txt",
+    "bytes": 11322,
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/narrative.v1_1.schema.json",
+    "bytes": 1964,
+    "sha256": "6e08f827f6dec21478cf03d549f47f2b7e3154c767dd53d8849394a2794977c6"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/narrative.v1_1.zh.txt",
+    "bytes": 2258,
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/segmentation.json",
+    "bytes": 681,
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/source_audit.json",
+    "bytes": 519,
+    "sha256": "82bc4d1d8a7be738364f9d3479395478911d1f33612cbd238422a2eee56842c0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/judge_identity.json",
+    "bytes": 259,
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/coding.v1_1.schema.json",
+    "bytes": 7587,
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/coding.v1_1.zh.txt",
+    "bytes": 11322,
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/narrative.v1_1.schema.json",
+    "bytes": 1964,
+    "sha256": "6e08f827f6dec21478cf03d549f47f2b7e3154c767dd53d8849394a2794977c6"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/narrative.v1_1.zh.txt",
+    "bytes": 2258,
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/segmentation.json",
+    "bytes": 681,
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2"
+  },
+  {
+    "path": "06_方法与原始报告/results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/source_audit.json",
+    "bytes": 519,
+    "sha256": "dde3a29fe25e2fe91783005d9a9840c51d3469df5914e37e3157d8235999876a"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/imcs_xfh_1025_v1_1_20261026/a20261026_01/IMCS_V1_1_FULL_REPORT.md",
+    "bytes": 96484,
+    "sha256": "0a9401cbf0d1ebff534e24819a366c016d10861f9ee945ee932c5033a72d8f8f"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/imcs_xfh_1025_v1_1_20261026/a20261026_01/IMCS_V1_1_FULL_REPORT_REVIEWED.md",
+    "bytes": 97886,
+    "sha256": "74ae7e512adb99b677abe7e8cad3aba561d805abc14c32fea9873455fbae51b8"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/imcs_xfh_1025_v1_1_20261026/a20261026_01/SEMANTIC_REVIEW.md",
+    "bytes": 38775,
+    "sha256": "4e2eb7e3ae693fc5b69dcfcb419d33a72ab40cf467ad5e144946ddf11b1ea65c"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/imcs_zmy_1101_v1_1_tp2kv3g_20261102/a20261102_01/IMCS_V1_1_FULL_REPORT.md",
+    "bytes": 12342,
+    "sha256": "460eabde6d3cb56af8d3b8f3c432a1942d9d09873e3989138aa9cca68c8cf5b1"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/imcs_zyh_1024_v1_1_20261026/a20261026_01/IMCS_V1_1_FULL_REPORT.md",
+    "bytes": 24114,
+    "sha256": "ae6a95c7381f9716f8a2dbe07f1755834d373b4161c2158f850cfd3a97475e70"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/xfh_1025_formal5_20261026/a20261026_01/BASELINE_RUNTIME_REPORT.md",
+    "bytes": 1140,
+    "sha256": "8402ee3d8b6d7c1b5faf80b234b3d42bcb1b77bf24798a30f686c01b95d5fca2"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/xfh_1025_formal5_20261026/a20261026_01/FOUR_EXPERIMENTS_OVERVIEW.md",
+    "bytes": 9360,
+    "sha256": "83c6db32b75227530c4bc37353280d36aa13ff55db1d5bde3fac6d4859c0d47f"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/xfh_1025_formal5_20261026/a20261026_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "bytes": 9672,
+    "sha256": "8bbd7b68d8894ff320388e889591555b00a7b22b436ac6ff4b29d7f3374dd5b5"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/xfh_1025_formal5_20261026/a20261026_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9585,
+    "sha256": "c405aedceb3cffb3284c08db63e10242c480c21d6c1ceabfed77fa8b2a1e8044"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/xfh_1025_formal5_20261026/a20261026_01/SEMANTIC_REVIEW.md",
+    "bytes": 31007,
+    "sha256": "859ace80944259bbcc7d270f5c6252a7f52b9dbbbeef882b2ad4390285dcadd0"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/BASELINE_RUNTIME_REPORT.md",
+    "bytes": 1148,
+    "sha256": "2db2a2d67d4229382b8c86800d97cb91a60fe1aef5f20569da36ae9d05d352df"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "bytes": 9703,
+    "sha256": "15a58128fd0b69ba8e010d3c9d7eaccb5cc42878ce1a7f31dd7792e829010bca"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zyh_1024_formal5_20261025/a20261025_01/BASELINE_RUNTIME_REPORT.md",
+    "bytes": 1130,
+    "sha256": "db991beb949fc1b6ab720c44085a47be3d09820bc4d1399a1081ab1b8ca5d446"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zyh_1024_formal5_20261025/a20261025_01/FOUR_EXPERIMENTS_OVERVIEW.md",
+    "bytes": 10560,
+    "sha256": "2cb617a179e66c44948e65fba2efd172cda3e7189e8633bee6bb308c619d25d4"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "bytes": 9671,
+    "sha256": "9465ff1458ccd31363d6fb08cc6a8f3f4e969f2fd2c947a6be7f5a80f8ef9354"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zyh_1024_formal5_20261025/a20261025_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9152,
+    "sha256": "6f515de07742caf7b48ef2fab6c510ec2e59e44e70fd6d14409affa937b8552a"
+  },
+  {
+    "path": "06_方法与原始报告/results/reports/zyh_1024_formal5_20261025/a20261025_01/SEMANTIC_REVIEW.md",
+    "bytes": 13877,
+    "sha256": "9623879f8bbb796ced6802ea6555d284790c37ae3d94b3e053105aea35b71a09"
+  },
+  {
+    "path": "06_方法与原始报告/source_index.csv",
+    "bytes": 125877,
+    "sha256": "4e8484da63c237c48164a58c3d8ff1d28d6cbb0290dc16f3ec4fc40bfa45752a"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6027,
+    "sha256": "435e9e1a43a7aa385d274b7c671fb5d3efe48fa38d1ec6d3fae1650870fe5903"
+  },
+  {
+    "path": "图册.html",
+    "bytes": 4281,
+    "sha256": "39aefd12938dc1d3966c454d8bd2f685cd461d505251cb56ebab06026ca92c2d"
+  },
+  {
+    "path": "开始阅读.html",
+    "bytes": 8078,
+    "sha256": "dc17969c2f407c5df4b0df4bb5a5fbc4ef0d767ff4d040b22366ce211e414d66"
+  }
+]

@@ -1,0 +1,1 @@
+# Minimal standalone plotting namespace.

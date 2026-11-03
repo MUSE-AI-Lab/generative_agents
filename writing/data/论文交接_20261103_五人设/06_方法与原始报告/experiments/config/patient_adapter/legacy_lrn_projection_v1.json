@@ -1,0 +1,61 @@
+{
+  "anna": {
+    "occupation": "病例起点仍上课，具体学籍和职业未提供",
+    "marital_status": "未知，病例未提供"
+  },
+  "patientact": {
+    "occupation": "起点仍上课；具体学籍和职业未提供",
+    "marital_status": "unknown",
+    "cultural_background": "病例未提供",
+    "age_group": "Adult",
+    "core_belief_theme": "I am unlovable",
+    "ethnicity": "unknown",
+    "occupation_type": "未提供",
+    "attachment_style": "unknown",
+    "gender": "female"
+  },
+  "memory_tags": {
+    "situation": [
+      "协作",
+      "消息",
+      "回复"
+    ],
+    "thought": [
+      "主动",
+      "回应",
+      "担心"
+    ],
+    "coping": [
+      "退缩",
+      "删改",
+      "消息"
+    ],
+    "core_belief": [
+      "喜欢",
+      "值得",
+      "无人回应"
+    ],
+    "history": [
+      "校园",
+      "误会",
+      "同伴"
+    ],
+    "stable_facts": [
+      [
+        "年龄",
+        "多大",
+        "岁"
+      ],
+      [
+        "上课",
+        "学校",
+        "练习稿"
+      ],
+      [
+        "绘画",
+        "速写",
+        "爱好"
+      ]
+    ]
+  }
+}

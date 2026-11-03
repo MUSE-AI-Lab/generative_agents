@@ -1,0 +1,112 @@
+{
+  "patientact_constants.py": {
+    "path": "references/PatientHub/patienthub/schemas/patientAct.py",
+    "source_sha256": "3c055fb277bd4a01579101bc02cedeebe3577317ac2ecef85d3fb3ab1c1318b6",
+    "port_sha256": "58e5871f5cced51ffeddebce1a99216aca35a7b96eb24adf3ec179921896f7c1"
+  },
+  "patientact_native.py": {
+    "path": "references/PatientHub/patienthub/clients/patientAct.py",
+    "source_sha256": "c63902e99430f164d23b204f76a8f309d78e998038b7edc6b0267112095f769c",
+    "port_sha256": "390843d742856e0fed4c90d617950c74aab98e530ef2c6f9f57040f196dfdfa3"
+  },
+  "mindvoyager_schema.py": {
+    "path": "references/PatientHub/patienthub/schemas/mindVoyager.py",
+    "source_sha256": "1274a5617a94fec832aada009309cfc8a6d066bfd84fd3da1091ed6a8763048f",
+    "port_sha256": "e6a9957a25e1b527785c0b949c2b74494edc5ebfb27893e9aab7c15275a616a2"
+  },
+  "mindvoyager_native.py": {
+    "path": "references/PatientHub/patienthub/clients/mindVoyager.py",
+    "source_sha256": "6b7636411e7fc4049f7d6a5ac4a9db2731bed043aba2fbba07e6e839e0b18288",
+    "port_sha256": "28569ce8db0336e20beb9e49970a84eb6a2b095b1e0fc533c418b54d4ea00e81"
+  },
+  "roleplay_prompts.py": {
+    "path": "references/PSI-Bench/psibench/models/roleplay_doh.py",
+    "source_sha256": "06b8212979c81049f66125645c675f42e844a33888fae08b7953be76b42f352f",
+    "port_sha256": "aa91eef56345442d8ebd06bd5f0c224973d35c9c7d65a55621db1f96d783839a"
+  },
+  "anna_dynamic/complaint_chain.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/complaint_chain.py",
+    "source_sha256": "86bd1bca3f3df13ab651536cb3b1304f7476544a710ee0916e8890341a49daa8",
+    "port_sha256": "ec4270673324c26cb5c49d4777989cffdff54155d948de18a19ce635a32ee8a8"
+  },
+  "anna_dynamic/complaint_elicitor.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/complaint_elicitor.py",
+    "source_sha256": "04a97254c122731f68dde20c0f496e701b06698a69fd821d3c5f574d7bbf6693",
+    "port_sha256": "bf1e76b6068976f10b2654e804dfaf4b047be88e7674ffc49242771952f8e63e"
+  },
+  "anna_dynamic/emotion_modulator.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/emotion_modulator.py",
+    "source_sha256": "6a3ec02ddaa75269a8fa160b09f66a2de8600363e8808e9f15f2ac7c433fc6df",
+    "port_sha256": "76feed6fa4af1c13c154c879bccdded589c3e41fc1ad574c8f080723a7faa918"
+  },
+  "anna_dynamic/emotion_pertuber.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/emotion_pertuber.py",
+    "source_sha256": "9a1ca62cfec07c74714be154b296b2fbb2887c3dda96ee463529d6289479773a",
+    "port_sha256": "07bc0b104b4b4eb62b61b6043d2d24f88de7dea7b9c21fadeb55dc8e612879eb"
+  },
+  "anna_dynamic/fill_scales.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/fill_scales.py",
+    "source_sha256": "8cab7220329ac22371d46d501ee5a81b95b18ff9609e27df5de68768901a3d7d",
+    "port_sha256": "d6ad3f6eb8f7d50576e8f9824d2fb897b493211cb413573e57580cde7c3894ca"
+  },
+  "anna_dynamic/style_analyzer.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/style_analyzer.py",
+    "source_sha256": "8141ad53bc04bc80db88b5411fe6065d0a4585a072fbccf5bf62dc141cdd99c2",
+    "port_sha256": "46df8991bc8b5ef8eff155756cb23c4170d29cdade9dd91a683e64611d1d67bc"
+  },
+  "anna_dynamic/querier.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/querier.py",
+    "source_sha256": "2c83ef8050c6ca8466c93cebd2e5ec98e3b0f738a614ea37fca71b994b4b9798",
+    "port_sha256": "154684f4a8cb66995e04240966774f25092cdf629ea36c2b766aba5f5979af6e"
+  },
+  "anna_dynamic/short_term_memory.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/short_term_memory.py",
+    "source_sha256": "8f82c1bb71d4a6d726ffe7f7af82036a0d9efb18b1fd1198ab5c7bf1b0ef8ced",
+    "port_sha256": "d04a9c44540b3774d996ea4d814a44cf908b857642908ec48bb2cb43ff60e8d1"
+  },
+  "anna_dynamic/anna_agent_template.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/anna_agent_template.py",
+    "source_sha256": "c6542c7bd066e050339c8c302fa50354c2a67dd68b286d3b323432f710f49f46",
+    "port_sha256": "dc5ca66bd721c5660206563b9c77b54c50e4fa925bd7f1676521c42d5e02bafc"
+  },
+  "anna_dynamic/tool_calls.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/common/tool_calls.py",
+    "source_sha256": "42d7a920010039b1f969e496fa887210d9e1c78227439acffc529fb19300e132",
+    "port_sha256": "fbe697977bcdde6c615e445b208a8115bcc1e98a17d4341344be0ddce43f33e8"
+  },
+  "anna_dynamic/memory/models.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/memory/models.py",
+    "source_sha256": "7579dba33f9bf8d7f18276137f23704209c8e98c1b7722c92fcb73811babe30d",
+    "port_sha256": "84d0afe8393b0da05a15e13bf50d69d5c0fe7f7b3e0a57e4e37ec34d9fffe2a7"
+  },
+  "anna_dynamic/memory/chunking.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/memory/chunking.py",
+    "source_sha256": "167c711b3d979a2d7659c1e7e2e17e7bc2271c025c1b92e900fb207b735905a7",
+    "port_sha256": "5e5b1ee81eb545d3772a0c983c29c4656834118a981819b5decd8aa933a29566"
+  },
+  "anna_dynamic/memory/store.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/memory/store.py",
+    "source_sha256": "ab699f8057440c34cfbcbb81418bb6575b78a54bc842d16801c2ab27a6d84c87",
+    "port_sha256": "4346af76eef9aebbfd5bc54da3d613bd39a0526dad6870161f5b78a2228a6c98"
+  },
+  "anna_dynamic/scales/bdi.json": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/scales/bdi.json",
+    "source_sha256": "d6090c201776cd7b57a10a7a8856014e4b8ef735d09163ab8c4a06470289f17d",
+    "port_sha256": "d6090c201776cd7b57a10a7a8856014e4b8ef735d09163ab8c4a06470289f17d"
+  },
+  "anna_dynamic/scales/ghq-28.json": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/scales/ghq-28.json",
+    "source_sha256": "a37287359c50dba7101bf012ca61eb74fc141ee7a6bc09d4396248067702a864",
+    "port_sha256": "a37287359c50dba7101bf012ca61eb74fc141ee7a6bc09d4396248067702a864"
+  },
+  "anna_dynamic/scales/sass.json": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/scales/sass.json",
+    "source_sha256": "8840bf6b780f267e8e60abaeeb56defdc2c88427d2188df873e5175280cf3efe",
+    "port_sha256": "8840bf6b780f267e8e60abaeeb56defdc2c88427d2188df873e5175280cf3efe"
+  },
+  "anna_dynamic/session.py": {
+    "path": "references/humanlike_baselines/AnnaAgent/src/anna_agent/ms_patient.py",
+    "source_sha256": "ee90426581732fda27a3423e1d6936d0855627a7086fee48535f1d1ce4be5be9",
+    "port_sha256": "75632abd458ca0842a6cabb48f190f3dec66a3db4c975f745e403d298544d187"
+  }
+}

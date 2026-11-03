@@ -1,0 +1,176 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>五个人设仿真数据导读</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="仿真数据导读.md">Markdown原文</a></nav><h1>五个人设仿真数据导读</h1>
+<p>本次仅离线读取明确指定的0929、1024、1025和1101四批存档，不新增仿真、复测或模型/API调用。林若宁（0929）、周远航（1024）、许芳华（1025）、赵明远及苏晴岚（1101）各有8个条件×5个独立run，共200run。所有run的14个快照×量表单元完整，共2800单元。</p>
+<h2>数据口径</h2>
+<ul>
+<li>PHQ-9及BDI-II只测T0与S12，每个冻结快照K=10次量表生成；总体抑郁及总体焦虑短量表在S2/S4/S6/S8/S10测量，K=5。</li>
+<li>每个快照使用归档的 <code>fixed_complete_scale_reviewed_v2</code> 完整K次评分均值，主分数为 reviewed item sum；不重新评分历史回答。</li>
+<li>独立统计单位为outer run，每个人设×条件n=5，不能将K、会谈次数、条目或恢复目录计作额外样本。</li>
+<li>变化值Δ=S12−T0。负值是Agent量表分数下降。每个run先计算前后变化，再跨5run求均值及95% t区间（df=4），并非跨组R01配对。</li>
+<li><code>within_snapshot_sd</code>是同一冻结快照K次生成的样本SD。稳定性汇总先在每个run内跨实际时点平均，再跨5run平均；不是run间SD或区间。</li>
+<li>G2的S标签来自虚拟步数，其他条件可能由会谈触发；不能将S12解释为所有条件共同真实耗时。没有延迟随访。</li>
+</ul>
+<h2>条件语义</h2>
+<table>
+<thead>
+<tr>
+<th>代码</th>
+<th>归档overlay对应的条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>村庄CBT（完整模型）</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>无干预</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>随机居民中性社交</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>咨询室CBT</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>随机居民负性支持</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>支持性咨询</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>CBT去记忆写入消融</td>
+</tr>
+<tr>
+<td>G9</td>
+<td>随机居民正性支持</td>
+</tr>
+</tbody>
+</table>
+<p>映射已逐run核对历史controller_manifest内overlay文件名，未用当前config猜测。40个人设×条件的overlay哈希、controller和来源见 <code>simulation_condition_semantics.csv</code>。</p>
+<h2>表格用途与字段</h2>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th style="text-align:right">行数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>simulation_outcomes_long.csv</td>
+<td style="text-align:right">2800</td>
+<td>最重要的run级复算表；batch/persona/group/run_name/outer_run_id/scale/timepoint为身份与定位；score是快照均值，measurement_repeats是K</td>
+</tr>
+<tr>
+<td>simulation_endpoint_summary.csv</td>
+<td style="text-align:right">80</td>
+<td>5人设×8条件×2长量表；baseline/endpoint均值及95%CI，change_s12_minus_t0及其95%CI；每格n=5</td>
+</tr>
+<tr>
+<td>simulation_trajectory_summary.csv</td>
+<td style="text-align:right">560</td>
+<td>人设×条件×量表×实际测量点的均值及run间95%CI；不插值缺失时点</td>
+</tr>
+<tr>
+<td>simulation_measurement_stability_summary.csv</td>
+<td style="text-align:right">160</td>
+<td>5人设×8条件×4量表的平均快照内SD</td>
+</tr>
+<tr>
+<td>simulation_item_changes_by_run.csv</td>
+<td style="text-align:right">6000</td>
+<td>200run×30长量表条目的同run前后变化，必要时写症状维度附录</td>
+</tr>
+<tr>
+<td>simulation_run_validation.csv</td>
+<td style="text-align:right">200</td>
+<td>来源summary、完成性、评分版本、模型名、controller/overlay/config哈希、seed及恢复状态</td>
+</tr>
+<tr>
+<td>simulation_recovery_lineage.csv</td>
+<td style="text-align:right">3</td>
+<td>1025 G6和1101两条恢复run的原始失败、原因、父run与有效报告位置；不是新增run</td>
+</tr>
+<tr>
+<td>source_files_sha256.csv</td>
+<td style="text-align:right">440</td>
+<td>全部实际读取的repeat/original summary、协议、归档及恢复manifest的当前SHA-256和字节数；只列来源，不复制大文件</td>
+</tr>
+</tbody>
+</table>
+<p><code>seed</code>为空表示原run配置未显式记录，不能根据R01–R05补造。<code>parent_run_id</code>在1101两个恢复run保留原身份。1025 G6的网络恢复由原归档显式current_inventory核验；同run的恢复不增加n。</p>
+<h2>恢复及审计边界</h2>
+<p>1101的 <code>collection_manifest.json</code> 指向 <code>protocol_attempt02/recoveries/r20261102_eval_recovery_01/effective_experiment_manifest.json</code>，它才是80run当前有效完成状态的入口。原协议、失败归档和原summary不改写。</p>
+<ul>
+<li>赵明远G1/R04：PHQ-9评分JSON失败并中断BDI-II评分，恢复重用原回答，仅修复评分；使用恢复manifest指定的summary及其SHA-256。</li>
+<li>苏晴岚G4/R04：父进程checkpoint竞争；原子进程已完成全部仿真和12场咨询，后续补终态整理/复评；使用effective_report及其SHA-256。</li>
+<li>1024 G6原shell exit2是归档收尾故障；1025 G6/R02存在网络/TLS复评恢复，排除了本地fallback回答后在原run内补生成/评分。旧失败和恢复文件都留在原存档，本包只保留结论及精确回源路径。</li>
+<li>1024/1025/1101普通报告核对冻结归档inventory SHA-256/size；1101两个替换summary核对恢复回执哈希。0929没有相同逐组冻结收据，只报告当前SHA-256、严格loader、身份及完成性校验，不能宣称同等级历史哈希验证。</li>
+<li>评分记录中的reported_total算术差异、回答分数覆盖原LLM条目分数仍保留。五个人设总分算术差异记录分别为林若宁2、周远航23、许芳华19、赵明远11、苏晴岚15；回答分数覆盖记录分别51、67、32、44、96。这些是既有评分审计记录，不等于本次缺失测量。</li>
+</ul>
+<h2>可用于论文的主要发现</h2>
+<p>以下均为描述性结果，完整区间见终点汇总表，不能写成真人临床结论。</p>
+<table>
+<thead>
+<tr>
+<th>人设</th>
+<th style="text-align:right">G1 PHQ-9 Δ</th>
+<th style="text-align:right">G1 BDI-II Δ</th>
+<th style="text-align:right">G2 PHQ-9 Δ</th>
+<th style="text-align:right">G2 BDI-II Δ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>林若宁</td>
+<td style="text-align:right">-1.76</td>
+<td style="text-align:right">-3.18</td>
+<td style="text-align:right">-0.62</td>
+<td style="text-align:right">-3.64</td>
+</tr>
+<tr>
+<td>周远航</td>
+<td style="text-align:right">-0.38</td>
+<td style="text-align:right">-1.12</td>
+<td style="text-align:right">+0.68</td>
+<td style="text-align:right">-0.50</td>
+</tr>
+<tr>
+<td>许芳华</td>
+<td style="text-align:right">+0.08</td>
+<td style="text-align:right">-1.62</td>
+<td style="text-align:right">+0.54</td>
+<td style="text-align:right">-1.26</td>
+</tr>
+<tr>
+<td>赵明远</td>
+<td style="text-align:right">-0.80</td>
+<td style="text-align:right">-2.94</td>
+<td style="text-align:right">-0.10</td>
+<td style="text-align:right">-2.66</td>
+</tr>
+<tr>
+<td>苏晴岚</td>
+<td style="text-align:right">+0.34</td>
+<td style="text-align:right">-0.32</td>
+<td style="text-align:right">+0.54</td>
+<td style="text-align:right">+0.62</td>
+</tr>
+</tbody>
+</table>
+<p>完整模型G1在五个人设的BDI-II均值均下降，但PHQ-9方向不一致；量表之间不能互换，量表下降不能自动证明对话类人性。林若宁的G2 BDI-II下降3.64分，比G1下降3.18分更多；因此不能宣称完整模型在所有人设/所有量表均领先无干预。</p>
+<p>G4在五个人设的PHQ-9/BDI-II均值均下降；但它的T0通常也较高，不能只按S12绝对值或变化均值认定咨询室CBT优越。赵明远G9 BDI-II下降6.32分（95%CI [-8.05,-4.59]）是突出结果，但每格仅5run，不能据此输出临床治疗排名。苏晴岚G1的PHQ-9 +0.34和BDI-II -0.32均非常小，且区间跨0，不能隐去这一不支持统一改善叙事的病例。</p>
+<p>不同人设与批次/运行日期大多重合，1101两个人设共用一批；不能把跨五人设差异完全归因于人设。模型名均为agent <code>qwen3-8b-vllm</code>、强制路由 <code>deepseek-flash</code>，同名服务不证明权重、基础设施和时间完全等价；1101协议明确允许负载均衡端口由3扩到6。无需将200run跨病例池化为单个“疗效样本”。</p>
+<h2>建议精选图与省略</h2>
+<p>建议主体保留：五个人设×条件的长量表Δ和95%CI；长量表T0/S12以提示初始差异；两短量表过程轨迹；四量表快照内SD。条目变化只作紧凑附图，避免五个人设各自全套旧图。</p>
+<p>省略by_repeat和逐run图库（汇报价值低）；同终点多种箱/柱/forest重复图（信息重复）；网络、SHAP、临床排名和显著性星号（独立n小、设计不足）；真实耗时/完整剂量/延迟随访图（字段缺失）。</p>
+<h2>本次核验</h2>
+<p>独立重新读取200份有效repeat summary及其对应original summary，严格校验所有量表K、标签和完整条目；200run身份无重复。0929/1024/1025的48行终点数据与20261028既有跨批分析逐值一致（1e-10容差）。1101是本次新整理的80run，不用旧失败summary替代有效恢复结果。本次无模型/API调用。</p>
+</body></html>

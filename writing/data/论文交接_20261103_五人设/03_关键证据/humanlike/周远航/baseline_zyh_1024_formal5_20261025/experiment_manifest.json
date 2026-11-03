@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "experiment_id": "baseline_zyh_1024_formal5_20261025",
+  "runs": {
+    "patient_psi_r01": {
+      "run_dir": "runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patient_psi",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 1,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "mindvoyager_r01": {
+      "run_dir": "runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "mindvoyager",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 1,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "roleplaydoh_r02": {
+      "run_dir": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "roleplaydoh",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 2,
+      "mode": "live",
+      "status": "completed",
+      "effective_generation_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json",
+      "effective_check_backend_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json",
+      "completed_meetings": 12
+    },
+    "patientact_r03": {
+      "run_dir": "runs/patientact/zyh_t0_1024_v1/repeat_03/patientact_r03",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patientact",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 3,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patient_psi_r03": {
+      "run_dir": "runs/patient_psi/zyh_t0_1024_v1/repeat_03/patient_psi_r03",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patient_psi",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 3,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "roleplaydoh_r03": {
+      "run_dir": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "roleplaydoh",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 3,
+      "mode": "live",
+      "status": "completed",
+      "effective_generation_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json",
+      "effective_check_backend_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json",
+      "completed_meetings": 12
+    },
+    "roleplaydoh_r01": {
+      "run_dir": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "roleplaydoh",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 1,
+      "mode": "live",
+      "status": "completed",
+      "effective_generation_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json",
+      "effective_check_backend_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json",
+      "completed_meetings": 12
+    },
+    "patientact_r01": {
+      "run_dir": "runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patientact",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 1,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "anna_base_r01": {
+      "run_dir": "runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "anna_base",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 1,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "anna_base_r02": {
+      "run_dir": "runs/anna_base/zyh_t0_1024_v1/repeat_02/anna_base_r02",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "anna_base",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 2,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "anna_base_r05": {
+      "run_dir": "runs/anna_base/zyh_t0_1024_v1/repeat_05/anna_base_r05",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "anna_base",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 5,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patientact_r05": {
+      "run_dir": "runs/patientact/zyh_t0_1024_v1/repeat_05/patientact_r05",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patientact",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 5,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "mindvoyager_r05": {
+      "run_dir": "runs/mindvoyager/zyh_t0_1024_v1/repeat_05/mindvoyager_r05",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "mindvoyager",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 5,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "mindvoyager_r04": {
+      "run_dir": "runs/mindvoyager/zyh_t0_1024_v1/repeat_04/mindvoyager_r04",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "mindvoyager",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 4,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patient_psi_r02": {
+      "run_dir": "runs/patient_psi/zyh_t0_1024_v1/repeat_02/patient_psi_r02",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patient_psi",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 2,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patientact_r02": {
+      "run_dir": "runs/patientact/zyh_t0_1024_v1/repeat_02/patientact_r02",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patientact",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 2,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "mindvoyager_r03": {
+      "run_dir": "runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "mindvoyager",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 3,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "roleplaydoh_r04": {
+      "run_dir": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "roleplaydoh",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 4,
+      "mode": "live",
+      "status": "completed",
+      "effective_generation_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json",
+      "effective_check_backend_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json",
+      "completed_meetings": 12
+    },
+    "patientact_r04": {
+      "run_dir": "runs/patientact/zyh_t0_1024_v1/repeat_04/patientact_r04",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patientact",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 4,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patient_psi_r04": {
+      "run_dir": "runs/patient_psi/zyh_t0_1024_v1/repeat_04/patient_psi_r04",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patient_psi",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 4,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "anna_base_r04": {
+      "run_dir": "runs/anna_base/zyh_t0_1024_v1/repeat_04/anna_base_r04",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "anna_base",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 4,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "patient_psi_r05": {
+      "run_dir": "runs/patient_psi/zyh_t0_1024_v1/repeat_05/patient_psi_r05",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "patient_psi",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 5,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "roleplaydoh_r05": {
+      "run_dir": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "roleplaydoh",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 5,
+      "mode": "live",
+      "status": "completed",
+      "effective_generation_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json",
+      "effective_check_backend_policy_file": "runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json",
+      "completed_meetings": 12
+    },
+    "anna_base_r03": {
+      "run_dir": "runs/anna_base/zyh_t0_1024_v1/repeat_03/anna_base_r03",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "anna_base",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 3,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    },
+    "mindvoyager_r02": {
+      "run_dir": "runs/mindvoyager/zyh_t0_1024_v1/repeat_02/mindvoyager_r02",
+      "case_id": "zyh_t0_1024_v1",
+      "baseline_id": "mindvoyager",
+      "variant_id": "native_lifecycle_hybrid_cost_v1",
+      "repeat_id": 2,
+      "mode": "live",
+      "status": "completed",
+      "completed_meetings": 12
+    }
+  }
+}

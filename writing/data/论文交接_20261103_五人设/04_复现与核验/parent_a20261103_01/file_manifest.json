@@ -1,0 +1,712 @@
+[
+  {
+    "path": "00_导读/01_研究设计与方法写法.md",
+    "bytes": 5567,
+    "sha256": "0bcd63ae67ac0ab721a27f078e43a4f7f5696bb2546fb829c74c06c7049d0891"
+  },
+  {
+    "path": "00_导读/02_主张证据与写作边界.md",
+    "bytes": 6083,
+    "sha256": "f3560a3a9c3c2e6d1629a9254b274bfaf0e5ab8f057de9fef66fc117449cae4d"
+  },
+  {
+    "path": "00_导读/03_文献与方法来源入口.md",
+    "bytes": 3080,
+    "sha256": "5c6bb4ffcf2851cc851e1e254664fc4d50c92a1db67af0ba2c1c0dad67a91b8b"
+  },
+  {
+    "path": "00_导读/editorial_sources.json",
+    "bytes": 2294,
+    "sha256": "02d3cca5617d0480d042aa3748caecd1f14bb552d26c00e33026bccb6d088c50"
+  },
+  {
+    "path": "00_导读/仿真图注与未画图.md",
+    "bytes": 2297,
+    "sha256": "ce4542010367beb9ee4bd430435fa3de76dd041d56c2cbefd4ace7432aca388d"
+  },
+  {
+    "path": "00_导读/仿真数据导读.md",
+    "bytes": 7010,
+    "sha256": "02a576cb526bb7e90bac056fc3b4f21266fca379131735b0661816e3d75865fd"
+  },
+  {
+    "path": "00_导读/图表索引与图注.md",
+    "bytes": 4055,
+    "sha256": "e5fac3325e56aa6e0c9d668d97999e7752a9deb35ab4ab9f9ab910bbf8aa7899"
+  },
+  {
+    "path": "00_导读/类人验证与baseline导读.md",
+    "bytes": 9097,
+    "sha256": "acae722d02973e61950daa21ffeb176d17e6c6730e78d98d0ba5c3a34496ebef"
+  },
+  {
+    "path": "01_论文图表/F01_design_coverage.pdf",
+    "bytes": 22702,
+    "sha256": "da37d16caa6d1c6723e28fa4ff69e512c5a7ec7d2ae457b1d82f8df390e0ff08"
+  },
+  {
+    "path": "01_论文图表/F01_design_coverage.png",
+    "bytes": 247537,
+    "sha256": "b5dcf03002ba9bee5fe5758a3851ee8c532fc2ea0523a0df5e44994832cf3434"
+  },
+  {
+    "path": "01_论文图表/F02_phq9_change.pdf",
+    "bytes": 51919,
+    "sha256": "0fd8e3d24ad3d3593f57763b0ab1fd7b02e7ebed90d757dc1007cfae2ae4405e"
+  },
+  {
+    "path": "01_论文图表/F02_phq9_change.png",
+    "bytes": 205061,
+    "sha256": "04563772b9fe90ff5f8e8fb641082b532dc86776079aedd0f642d2839b5944d0"
+  },
+  {
+    "path": "01_论文图表/F03_bdi2_change.pdf",
+    "bytes": 52546,
+    "sha256": "6f3787d9d5a46dcc37b12337c4c244a62413aa00ef50e4d34cc187656cec0b43"
+  },
+  {
+    "path": "01_论文图表/F03_bdi2_change.png",
+    "bytes": 206687,
+    "sha256": "e7078e0a70fd70f8a9808daffa5e938c575af0a24aa4a725f3f9488d219e4fc2"
+  },
+  {
+    "path": "01_论文图表/F04_measurement_stability.pdf",
+    "bytes": 63726,
+    "sha256": "8fac40cafb00b7a710c3818fa83c3254eb8ca5a87dd1db4b816e50d93bbb9e37"
+  },
+  {
+    "path": "01_论文图表/F04_measurement_stability.png",
+    "bytes": 643696,
+    "sha256": "f4f56188a19b218293b8909f7d7ad505f6ed4a2b14c42989aaa3ef73a669d9f9"
+  },
+  {
+    "path": "01_论文图表/F05_short_scale_trajectory.pdf",
+    "bytes": 72339,
+    "sha256": "b7b35aa9992964aed7439eab0d88467af3b362ec8dd24dc2dde487cfa9f5b141"
+  },
+  {
+    "path": "01_论文图表/F05_short_scale_trajectory.png",
+    "bytes": 828803,
+    "sha256": "7a15ba583d51cac51ee9b9db3af95220a2f3a4224a5303d012490b8cf8776952"
+  },
+  {
+    "path": "01_论文图表/F06_symptom_items.pdf",
+    "bytes": 60220,
+    "sha256": "e5af227653d5746547c6e9ffcc8dbfbd5f74a5a2b821d496a8f5d4118a89c2c0"
+  },
+  {
+    "path": "01_论文图表/F06_symptom_items.png",
+    "bytes": 629381,
+    "sha256": "d0243c1576c064f7647bd73e8126ca2efa42613773306fe0fe635528d2de67ab"
+  },
+  {
+    "path": "01_论文图表/F07_patienthub_dimensions.pdf",
+    "bytes": 50090,
+    "sha256": "92691a5e433ad0112b0eef882f6f9850416c8f8bfee2b751c54b35d39be6e0e4"
+  },
+  {
+    "path": "01_论文图表/F07_patienthub_dimensions.png",
+    "bytes": 889306,
+    "sha256": "7561c2b7b5d94625b044ea49918a1ad90c89b7e350584637ec09bdb34fc33549"
+  },
+  {
+    "path": "01_论文图表/F08_valence_reference.pdf",
+    "bytes": 43898,
+    "sha256": "f5badd562e920d0aa41cff7b997ff62cef739c44bcd792173c0b638a779dd5a3"
+  },
+  {
+    "path": "01_论文图表/F08_valence_reference.png",
+    "bytes": 288021,
+    "sha256": "7a6d5b32f15ff5f6ef380b479ba4c72466185ad6137a24ee1d7ff06379a99eed"
+  },
+  {
+    "path": "01_论文图表/F09_emotional_dynamics.pdf",
+    "bytes": 42830,
+    "sha256": "7f6ba0550456c716f9bb5b39d4abced23ebd31a467417f0741ed195f92a0b325"
+  },
+  {
+    "path": "01_论文图表/F09_emotional_dynamics.png",
+    "bytes": 390509,
+    "sha256": "cb88b54de29310c855bf2ccbb043afa7e217a0017d55e78deb107b51936d8def"
+  },
+  {
+    "path": "01_论文图表/F10_ptc_supplement.pdf",
+    "bytes": 43602,
+    "sha256": "4fd7a08818cc63e83947ce942c4d6450112d972c392e8de08e31306f93bc3250"
+  },
+  {
+    "path": "01_论文图表/F10_ptc_supplement.png",
+    "bytes": 295368,
+    "sha256": "53f55a411b45eb13f90f03d93464636fed8cf5ce6602cb2c5993643f2a43fe06"
+  },
+  {
+    "path": "01_论文图表/F11_imcs_process.pdf",
+    "bytes": 36804,
+    "sha256": "4648b1aa36ba9accd8d9d3c2fb19947ca68a9c31b2e1a61f86455df5cb4b55d0"
+  },
+  {
+    "path": "01_论文图表/F11_imcs_process.png",
+    "bytes": 312357,
+    "sha256": "88df35fd3a72fcdcb85bdb416268cb6269b8959afdb7217c00dd194634ac02e7"
+  },
+  {
+    "path": "01_论文图表/F12_evaluation_coverage.pdf",
+    "bytes": 29826,
+    "sha256": "a4cff8969f9a560dcb09380315de7f94570a9e9dd58ec3ce7ff5c55a6ba0b12a"
+  },
+  {
+    "path": "01_论文图表/F12_evaluation_coverage.png",
+    "bytes": 439420,
+    "sha256": "2c994bfee5ea691883e76f116b4706dccd4303b03ff7ce5c3d0d80054664d58b"
+  },
+  {
+    "path": "02_数据表/design_coverage.csv",
+    "bytes": 218,
+    "sha256": "8c9bfd2b8f06a894a50aaa10c3d923eccad6f39a74acca79cc9aaad6b19a4f1a"
+  },
+  {
+    "path": "02_数据表/humanlike/alignment_group.csv",
+    "bytes": 67005,
+    "sha256": "9a35d6f1bd382618d171ff6802196d70b003ad85864043dcfd184aa06f49bd3a"
+  },
+  {
+    "path": "02_数据表/humanlike/alignment_run.csv",
+    "bytes": 197788,
+    "sha256": "4665a9305eedba75a762dfd484b841b11468461c580a27da01863118103020d8"
+  },
+  {
+    "path": "02_数据表/humanlike/baseline_methods.csv",
+    "bytes": 1830,
+    "sha256": "6e3cac7e2cc5c0376192a9352a95b907b8736a806b9e58bc1a4e4f234593c8b5"
+  },
+  {
+    "path": "02_数据表/humanlike/baseline_runs.csv",
+    "bytes": 22828,
+    "sha256": "0a98e2d4a5cca59427204a2bfbc6cdda5508f15f164758e833b85c76bcfb2a1d"
+  },
+  {
+    "path": "02_数据表/humanlike/coverage.csv",
+    "bytes": 2534,
+    "sha256": "f179c8b12c462753c9fb453b1e01c974e03d52ddc01c84d610083c0ac5a1f348"
+  },
+  {
+    "path": "02_数据表/humanlike/dynamics_group.csv",
+    "bytes": 157025,
+    "sha256": "0cd703bbbcd59846675137434d817795fcbb35f0bea1008a2487fc3a274fc04c"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_group.csv",
+    "bytes": 17358,
+    "sha256": "a6d8b56aa60251c5e112faa4df8ce47b054c3e322977d60cacc8086f7bdc3431"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_phases.csv",
+    "bytes": 9399,
+    "sha256": "b4ba3f4d15029ff0e12a098b09c6921b4765e2f80b4c67f0b8619204b415461b"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_runs.csv",
+    "bytes": 26651,
+    "sha256": "9b58cae192a16a1bba27442d315ecc003ab14447a27bb67b8bf98640837267c1"
+  },
+  {
+    "path": "02_数据表/humanlike/imcs_types.csv",
+    "bytes": 30012,
+    "sha256": "aadf54bc4e02a84634ab138044ac294b035b0b187221f61acb19f449a486ec5c"
+  },
+  {
+    "path": "02_数据表/humanlike/patienthub_group.csv",
+    "bytes": 48277,
+    "sha256": "9c9f2129afb266011761c5159f24578a9fa8c4249dd3f277ed3a2dfabae6fd54"
+  },
+  {
+    "path": "02_数据表/humanlike/patienthub_run.csv",
+    "bytes": 203622,
+    "sha256": "5ee602bcf42533952424b79be82c7436b717fab50893119545c564a2037bf38e"
+  },
+  {
+    "path": "02_数据表/humanlike/quality_summary.csv",
+    "bytes": 874,
+    "sha256": "dfc0b78d28a627fbd712a14ca0846ce2f7e30b95f794aea0003d0449e7ccbc71"
+  },
+  {
+    "path": "02_数据表/humanlike/run_dynamics.csv",
+    "bytes": 87848,
+    "sha256": "3d51c3f882f2e74c44552d2a1bd65345f5a66c8a5db83c0fe4b64db9ce0ba055"
+  },
+  {
+    "path": "02_数据表/humanlike/source_manifest.csv",
+    "bytes": 14012,
+    "sha256": "cc7d88e50fee1372278d5f009f0d6207e12cbd952a6f0a6ca7123143ce5017b1"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_condition_semantics.csv",
+    "bytes": 11550,
+    "sha256": "76cc96b6bf4a68f6535bdfa5ae69a8321837b08c325e933da707a2d4fde40544"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_endpoint_summary.csv",
+    "bytes": 16617,
+    "sha256": "2f1555f54335ce4cee0b9cb93aa2c38b72bb72ab6725a5f6d441cea24e5349c8"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_item_change_summary.csv",
+    "bytes": 58802,
+    "sha256": "7bdb62efc05d5a9c21b74e2f8fbd700da36061bf8e919855d747feaf3d8c2d94"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_item_changes_by_run.csv",
+    "bytes": 340742,
+    "sha256": "61194897c00b3596fd9aaaf5bf8c4102a77d734bdd2f3b8743454f8edc2948c1"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_measurement_stability_summary.csv",
+    "bytes": 10648,
+    "sha256": "69e650301495fc21ee4afd3066829d39595307833b8726515e204818f5f5e580"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_outcomes_long.csv",
+    "bytes": 520969,
+    "sha256": "8f6e0e58e9a97a89157ad1bc0a7cc8d2ddc39941820648fcc1510b29ed64be62"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_recovery_lineage.csv",
+    "bytes": 1998,
+    "sha256": "6c6e1f40bc1f2573855aa0dbdffc6ccf43ff951f32f795e7d1eb5ebff7a468f9"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_run_validation.csv",
+    "bytes": 235176,
+    "sha256": "6938a7687f470ce829c2ca883b51c9e977d69b2de7455f10f311175cf86f8098"
+  },
+  {
+    "path": "02_数据表/simulation/simulation_trajectory_summary.csv",
+    "bytes": 61610,
+    "sha256": "3f49f6d02720435f433d3a89c8d408129f0db0bcf62a573a38cc7b45a8db6c44"
+  },
+  {
+    "path": "02_数据表/simulation/source_files_sha256.csv",
+    "bytes": 143129,
+    "sha256": "8e372a9b1bd13cb4b5feec707143c9c79bff2b4689c84269dfa99afa72fd07d2"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9152,
+    "sha256": "6f515de07742caf7b48ef2fab6c510ec2e59e44e70fd6d14409affa937b8552a"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/doctor_module_error_sensitivity.json",
+    "bytes": 3955,
+    "sha256": "e1f350713efe38aab521bcf6db596539e32114b1174b6e5cbed9e5cae9dccf51"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/a20261025_01/report_manifest.json",
+    "bytes": 5481,
+    "sha256": "fdeb63467d374690dbbd68b3767aa0c26f87e11da45d71eb14b75cc3c7a1b08d"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/baseline_zyh_1024_formal5_20261025/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "cbca5a7c584081587fb0f4377b196aaa2810194063d19c89a9b93a6a1fffc134"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/imcs_zyh_1024_v1_1_20261026/manifest.json",
+    "bytes": 10041,
+    "sha256": "f8a7a160045d988e7be3acf888508c1ca74dc5cd0c45dd324599d5a149c5344b"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/zyh_1024_formal5_20261025/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 677,
+    "sha256": "a569fd2ac8bdb21a8f1d67f4e586e6c2a07ef616908f920f020eb262ebcebb81"
+  },
+  {
+    "path": "03_关键证据/humanlike/周远航/zyh_1024_formal5_20261025/REPORTS_COMPLETE.json",
+    "bytes": 609,
+    "sha256": "3e5f43f61ba572b68ab62629539d6861c4102e0b3bb6b7b35740c2c32c43710b"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/analysis_20261019/doctor_module_error_sensitivity.json",
+    "bytes": 3754,
+    "sha256": "c513c450f695d6b6849edcf01020bb6b0e5989e40c27a4972070d198d28fd4a2"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/analysis_20261019/report_manifest.json",
+    "bytes": 3058,
+    "sha256": "5d049f794333d87d96ad1224bb0a6bdb28d3a6e830a2b904c21d5cc47ead8f24"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/baseline_r02_formal5_20261018/experiment_manifest.json",
+    "bytes": 11133,
+    "sha256": "0ee9146aa9b7a3ecfa2a14733922db52628dabc8bbcc6d3e2f98a85b8fc5b6a3"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/formal5_20261019/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 660,
+    "sha256": "7666d32690a0fd5597c752905f770533f5beb43437ba133f2b5dc61e210625d0"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/formal5_20261019/REPORTS_COMPLETE.json",
+    "bytes": 514,
+    "sha256": "d95707f4c0b5bf8f82e8e49fdd1c045561c8b5e428410352d03dd9e86a43fd69"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/imcs_classic_v1_1/manifest.json",
+    "bytes": 173629,
+    "sha256": "f1127533abc0ca994f8aadd289196ad8e376bb5c92300859e04bf9a83f9c85dd"
+  },
+  {
+    "path": "03_关键证据/humanlike/林若宁/v1.1/04_论文可用性与后续建议.md",
+    "bytes": 12442,
+    "sha256": "2d3cf47a44da8f2deda4ee9119a307a3e1a09f44fec7a3fbfc736e5fab66d505"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/IMCS_V1_1_FULL_REPORT_REVIEWED.md",
+    "bytes": 97886,
+    "sha256": "74ae7e512adb99b677abe7e8cad3aba561d805abc14c32fea9873455fbae51b8"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "bytes": 9585,
+    "sha256": "c405aedceb3cffb3284c08db63e10242c480c21d6c1ceabfed77fa8b2a1e8044"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/doctor_module_error_sensitivity.json",
+    "bytes": 3929,
+    "sha256": "1da9776c55c9ec4d556bb43ca9cb572cbcfcdd096074e1c50226a0e28a79db11"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/a20261026_01/report_manifest.json",
+    "bytes": 5478,
+    "sha256": "22949b3222986467529c04bd1694a02d832a4dc08f19c6b742eaad1bb091f500"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/baseline_xfh_1025_formal5_20261026/experiment_manifest.json",
+    "bytes": 9929,
+    "sha256": "3ea627bf10778384d477fdd41dfec375eb9101fd6d681ff8d84842dadc22a9d1"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/imcs_xfh_1025_v1_1_20261026/manifest.json",
+    "bytes": 10041,
+    "sha256": "4b6ec010eb02d135d40836528db52a9df027dee5bc85b680913ccb0e101f984e"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/xfh_1025_formal5_20261026/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 675,
+    "sha256": "4f2e24ed5d4283c78da8fcb7c93b93e8e46dd9cf7b46148aa4dff7390a4d90fb"
+  },
+  {
+    "path": "03_关键证据/humanlike/许芳华/xfh_1025_formal5_20261026/REPORTS_COMPLETE.json",
+    "bytes": 607,
+    "sha256": "7d611406193bbbaa4cde6c6dc22e1bc5505ed962afa5fbb7df47bc183c715c39"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/IMCS_V1_1_FULL_REPORT.md",
+    "bytes": 12342,
+    "sha256": "460eabde6d3cb56af8d3b8f3c432a1942d9d09873e3989138aa9cca68c8cf5b1"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/doctor_module_error_sensitivity.json",
+    "bytes": 3984,
+    "sha256": "5b2b3b631b72966e115fb5469df2646ca45dd345cf4ec5e2750a1db4a1da55a3"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/generation_environment_audit.json",
+    "bytes": 1414,
+    "sha256": "cef6ed6615f3c564e9b270139b5d35c1bcae7ed76c5e37fd85c87c799c1cb1ad"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/a20261102_01/report_manifest.json",
+    "bytes": 5587,
+    "sha256": "34e5247dd614c020f51a075618eb4fe22b70275a967ca6f7a49653522f482170"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/baseline_zmy_1101_formal5_tp2kv3g_20261102/experiment_manifest.json",
+    "bytes": 9937,
+    "sha256": "4d79dde6fef5897f30231b970ab1d7ba13d3605a747588640875a0be32221362"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/imcs_zmy_1101_v1_1_tp2kv3g_20261102/manifest.json",
+    "bytes": 10097,
+    "sha256": "e606f6b853cef618b5b3701d14d0b25670d505e4dfcd2e8283d98bfe94511b40"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/zmy_1101_formal5_tp2kv3g_20261102/EVALUATION_TASKS_COMPLETE.json",
+    "bytes": 679,
+    "sha256": "b29cef6be11ce5e8aeb85c5100a1271d09826482228ed4259bd4c725fa00a94a"
+  },
+  {
+    "path": "03_关键证据/humanlike/赵明远/zmy_1101_formal5_tp2kv3g_20261102/REPORTS_COMPLETE.json",
+    "bytes": 633,
+    "sha256": "411650825a78e85be6cbb05b48d4dbebb44f73fc460df584ce02e12625c01b36"
+  },
+  {
+    "path": "03_关键证据/simulation/271befd26c_effective_experiment_manifest.json",
+    "bytes": 180812,
+    "sha256": "271befd26c65c130e5a9169e33f0a15b96b5c04b82453dc2c2fd9dcb0544d191"
+  },
+  {
+    "path": "03_关键证据/simulation/2ac45c7a54_experiment_manifest.json",
+    "bytes": 32867,
+    "sha256": "2ac45c7a5420319ea9eb2999355a7abddbfa8e5d5ace997d47c5bc686e84182a"
+  },
+  {
+    "path": "03_关键证据/simulation/2de54a25c3_recovery_manifest.json",
+    "bytes": 153851,
+    "sha256": "2de54a25c3f595a0c2b22043a8d084bc43f64e2875230fa9c1ba4b6e66016532"
+  },
+  {
+    "path": "03_关键证据/simulation/6fe91b4879_recovery_manifest.json",
+    "bytes": 9199,
+    "sha256": "6fe91b4879d82927ec3a94abd1ef575d8aa328da13c1befffa81da8a73c81d9a"
+  },
+  {
+    "path": "03_关键证据/simulation/7a68758269_experiment_manifest.json",
+    "bytes": 105853,
+    "sha256": "7a68758269ad12676790040aefeb55a224205dca7a77689ede72544e0d32e0aa"
+  },
+  {
+    "path": "03_关键证据/simulation/b579b69b7f_recovery_manifest.json",
+    "bytes": 120219,
+    "sha256": "b579b69b7ffee16ca6c046f50199a5e409079ec8706df430376e40d980b63338"
+  },
+  {
+    "path": "03_关键证据/simulation/f278a6c0af_collection_manifest.json",
+    "bytes": 787,
+    "sha256": "f278a6c0af3338d869af39abd6afdab7e2e828c3e212143c92b70de497d0b0c5"
+  },
+  {
+    "path": "04_复现与核验/README.md",
+    "bytes": 1429,
+    "sha256": "d6b410a156b7a742101d72bad064f33f1c4130ae70e0828691b164d0f552440a"
+  },
+  {
+    "path": "04_复现与核验/analysis_manifest.json",
+    "bytes": 958,
+    "sha256": "e970d567f6dc48a3cd2fa9d8ae65650bb96c3c7fc6b063b95e33a155d22237b8"
+  },
+  {
+    "path": "04_复现与核验/humanlike_verification.json",
+    "bytes": 286,
+    "sha256": "14ad186c6d4ca07e1155489f754da6f5013b8b511a8d5fe4b36699b93d009e23"
+  },
+  {
+    "path": "04_复现与核验/simulation_extraction_verification.json",
+    "bytes": 998,
+    "sha256": "8c78d29e5cfc50a85479a89b49e130807116b99832646a6c1c898d39298c4176"
+  },
+  {
+    "path": "04_复现与核验/source_selection.csv",
+    "bytes": 28277,
+    "sha256": "5218d78ac6878188d86d17486e09125810c85a18ee79f5a9f93a18485284228c"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_design/__init__.py",
+    "bytes": 36,
+    "sha256": "df272dff6a51033a4dbeb0dcaa77a5896e9e0ecbab93df96d6659bd7e273baa3"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_design/plot.py",
+    "bytes": 1361,
+    "sha256": "31f060c1d144f6441c776b7cb921f844da17e1d47985258cfb238a34771c4936"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_evaluation/__init__.py",
+    "bytes": 40,
+    "sha256": "6a7dd7672483e98bdb58dc6b7030a78ae416d685ac302756994844054ad23aa5"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/coverage/paper_evaluation/plot.py",
+    "bytes": 1963,
+    "sha256": "bb5d394df4e8973b9da22915b45f802b1ca56c21c52ada214f4d51abeb755cc7"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_dynamics/__init__.py",
+    "bytes": 38,
+    "sha256": "27c3287363371a479c498d1c9d9812c2a3b3b083ed6a39a7771609c3052939cd"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_dynamics/plot.py",
+    "bytes": 1945,
+    "sha256": "cd2b15ebb865573255b6040fbb6a68b5b87b1565fd6c12adb1d2c59944c39112"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_imcs/__init__.py",
+    "bytes": 34,
+    "sha256": "6bd3fb6fb9e9c970ed6a591b8d4741f02916838ff90a974d189fa37fa0749850"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_imcs/plot.py",
+    "bytes": 1454,
+    "sha256": "da27cd66ce740e8ac71dfa55556185f3866b76cf8f1bb246221b66bb255a127c"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_patienthub/__init__.py",
+    "bytes": 40,
+    "sha256": "e3e1252f1f0238c09523d56005efb01db9a531fcd548a2e44e54e889a6a818e4"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_patienthub/plot.py",
+    "bytes": 1720,
+    "sha256": "e7f244c5c02eed0a90eb9186a73cf3b2990453f4feb66ae7860c2974356d6472"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_ptc/__init__.py",
+    "bytes": 33,
+    "sha256": "1b5bcf74d1e0e04b009abb669abe8b295e775f48b13d9f356e76152f8a97a18e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_ptc/plot.py",
+    "bytes": 310,
+    "sha256": "8f0d7c105e382efc300655950de0106e1490a5e040566ad2684453be19094484"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_valence/__init__.py",
+    "bytes": 37,
+    "sha256": "bb3de74adeb00622aceadda95f8e3999cff98e7bb23bec9e46558b0a42af1ca1"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/humanlike/paper_valence/plot.py",
+    "bytes": 309,
+    "sha256": "7658f689d7c4fbadedc06e81832ee56e904fb5bf31d833e8f8523f780e02a62e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_endpoint_change/__init__.py",
+    "bytes": 90,
+    "sha256": "11b904589738d84ee16e6cae04d6897294f6573e28fc170e0a289c0b0f991035"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_endpoint_change/plot.py",
+    "bytes": 2136,
+    "sha256": "672f5b9275750fccbf3e5d283a5088738bb8f511665aa24fcbe2b2d88a33e943"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_short_trajectories/__init__.py",
+    "bytes": 96,
+    "sha256": "01c5c618cbd72d777267e2335eb4ec7cceb0c3cab99e214e45cf51883d3566f7"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/outcomes/persona_short_trajectories/plot.py",
+    "bytes": 2350,
+    "sha256": "9404bec0d3fec15184a68606c6bcc5a8a7f7c32b8c0420ffee3225b7b7c0c66f"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/persona_snapshot_stability/__init__.py",
+    "bytes": 96,
+    "sha256": "9692176e4bf817e69e6a8d3f17a6ec5c4fc97efa481cfb6b00d2ad181e6090f3"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/reliability/persona_snapshot_stability/plot.py",
+    "bytes": 1825,
+    "sha256": "b90e3fceeb9f1aed0172ac8ea1178aa0b8bfac3e4d4f8a18ad6279e22d7f6b62"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/paper_handoff.py",
+    "bytes": 2505,
+    "sha256": "33d8a2ffe9b300352bffd7e3dae6518f72a0539159411a0f88817b6294b73110"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/plotting.py",
+    "bytes": 8021,
+    "sha256": "9cb781d20bcb02235bd11df5d49af1a236d2d41d884b8529b5db6e633b112a80"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/shared/simulation_handoff.py",
+    "bytes": 667,
+    "sha256": "99fd8a85a12c4b25a5f5e29883acd92316cb0affaea4282d7922cf3f53ab59e1"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/__init__.py",
+    "bytes": 41,
+    "sha256": "9de4024d6bf5909e435bd8ac3e44c6631541510b89e2e29c60ef2fb7b82600cf"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/persona_selected_item_changes/__init__.py",
+    "bytes": 102,
+    "sha256": "565d6e66f6c040d29cb892da76eddfc4ca4e58549d4a47650bdfe4567d689ab2"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/charts/symptoms/persona_selected_item_changes/plot.py",
+    "bytes": 2010,
+    "sha256": "7f714264e1feff21feef8e04ff6b862b42186afff6b73c4a9c2fc957463b598e"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/experiment_eval/schema.py",
+    "bytes": 5588,
+    "sha256": "71e2f41c96c5a4ef1bce54dbdf44039409227b13afec4f188daebe121d6218c5"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/export_paper_handoff_simulation_20261103.py",
+    "bytes": 11512,
+    "sha256": "f577f7a0872e1574609c30ff2f00ff4e0b1e5be057abfd5070eac7f6a5168b1f"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/extract_paper_handoff_humanlike_20261103.py",
+    "bytes": 11622,
+    "sha256": "5cf64e1bc106658118e742974b8127a3df321e74cca3a09d74fd38bebc2abde8"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/render_paper_handoff_humanlike_20261103.py",
+    "bytes": 2869,
+    "sha256": "dcc1e86f51f8b34243e0964521558f0f647b9cb18eb94da8ca2a4df316bb66fb"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/analysis/render_paper_handoff_simulation_20261103.py",
+    "bytes": 4094,
+    "sha256": "6445c935e3c6b0db5ace47d2db8bc9f4ec10273af79fa8235c220919161bc8c9"
+  },
+  {
+    "path": "04_复现与核验/source_snapshot/scripts/export/package_five_persona_handoff_20261103.py",
+    "bytes": 16339,
+    "sha256": "3ccfd210f427b03c6ef7b8438eccdaf3424e8a7ed76720a93eb96457b6b397b0"
+  },
+  {
+    "path": "04_复现与核验/verify_handoff.py",
+    "bytes": 3732,
+    "sha256": "eb7d63fd63a57fe5563c6e9b980614a775bf8a5665ae1f55d7e7acfc973acf69"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3473,
+    "sha256": "eddb30917e94469576ce1505c1126a4edb9a5f6c07432f1863084f51e519ddef"
+  },
+  {
+    "path": "图册.html",
+    "bytes": 4281,
+    "sha256": "39aefd12938dc1d3966c454d8bd2f685cd461d505251cb56ebab06026ca92c2d"
+  }
+]

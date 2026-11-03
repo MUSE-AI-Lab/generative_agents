@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>文献与方法来源入口</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="03_文献与方法来源入口.md">Markdown原文</a></nav><h1>文献与方法来源入口</h1>
+<p>以下是本仓库既有调研记录中的原始来源入口，供论文作者整理参考文献；本次交接没有重新检索远端版本，也不以旧调研的可运行状态代表当前上游状态。方法实现身份与论文引用应分别列明。这里不复制论文全文或外部数据集。</p>
+<table>
+<thead>
+<tr>
+<th>论文/方法</th>
+<th>已有原始入口</th>
+<th>本项目写法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Patient-Ψ</td>
+<td><a href="https://aclanthology.org/2024.emnlp-main.711/">EMNLP 2024论文</a>、<a href="https://github.com/ruiyiw/patient-psi">作者代码</a></td>
+<td>official implementation, adapted</td>
+</tr>
+<tr>
+<td>RoleplayDoh</td>
+<td><a href="https://aclanthology.org/2024.emnlp-main.591/">EMNLP 2024论文</a>、<a href="https://roleplay-doh.github.io/">项目页</a></td>
+<td>本项目采用PSI-Bench重实现，不能称RoleplayDoh作者原代码</td>
+</tr>
+<tr>
+<td>AnnaAgent</td>
+<td><a href="https://aclanthology.org/2025.findings-acl.1192/">ACL Findings 2025论文</a>、<a href="https://github.com/sci-m-wang/AnnaAgent">作者代码</a></td>
+<td>AnnaAgent-base；公开部分实现经适配，不能等同完整SFT系统</td>
+</tr>
+<tr>
+<td>PatientAct</td>
+<td><a href="https://arxiv.org/html/2608.12750v1">论文v1</a>、<a href="https://github.com/Sahandfer/PatientHub">PatientHub代码</a></td>
+<td>使用PatientAct官方患者client并适配</td>
+</tr>
+<tr>
+<td>MindVoyager</td>
+<td><a href="https://arxiv.org/html/2507.19643v1">论文v1</a></td>
+<td>使用PatientHub重实现，不是作者原始系统的原样复现</td>
+</tr>
+<tr>
+<td>PatientHub评价</td>
+<td><a href="https://arxiv.org/html/2602.11684v1">论文v1</a></td>
+<td>中文九项评价协议；七项一致性/真实性与两项教学效用分列</td>
+</tr>
+<tr>
+<td>PSI-Bench实现来源</td>
+<td><a href="https://arxiv.org/abs/2604.25840">论文</a>、<a href="https://github.com/nguyenkhoihoang/PSI-Bench">代码</a></td>
+<td>框架/实现来源，不额外计一个patient baseline</td>
+</tr>
+<tr>
+<td>Eeyore参考语料来源</td>
+<td><a href="https://aclanthology.org/2025.findings-acl.707/">ACL Findings 2025论文</a>、<a href="https://github.com/MichiganNLP/Eeyore">作者代码</a></td>
+<td>本项目使用冻结发布片段及其标签，不等同运行Eeyore模型</td>
+</tr>
+<tr>
+<td>经典IMCS</td>
+<td><a href="https://repositorio.umaia.pt/bitstreams/2ad11b34-c77f-4dd2-94b0-c4ba08cc1261/download">Gonçalves et al., 2011机构稿</a>，DOI 10.1080/10503307.2011.560207</td>
+<td>经典五类型及Reflection/Protest亚型；本项目为LLM辅助探索性编码</td>
+</tr>
+<tr>
+<td>IMCS在t-CBT中的应用</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10409642/">Drüge et al., 2023全文</a>，DOI 10.3389/fpsyg.2023.1165899</td>
+<td>后续三级体系作为背景；不能与经典五类型直接改名混合</td>
+</tr>
+</tbody>
+</table>
+<p>PTC/direct-Valence的具体history窗口、固定抽样、会谈准入、自然对数sqrt(JS)及等权汇总属于本项目实际冻结协议；引用相关原论文不意味着完全复现作者评价实验。应在Methods或附录明确这些实现选择。</p>
+<p>原始来源清单和适配差异在服务器的<code>docs/02_实验分析与评估/类人验证/方法调研/PATIENT_SIMULATOR_BASELINE_SELECTION_REVIEW_20261012.md</code>与<code>references/humanlike_baselines/SOURCE_MANIFEST.json</code>；IMCS方法核查在<code>docs/02_实验分析与评估/类人验证/方法调研/IMCS_APES_纵向心理变化/02_IMCS_原始方法与流程.md</code>。精简包不复制全部参考checkout、PDF或旧调研目录。</p>
+</body></html>

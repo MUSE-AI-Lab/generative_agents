@@ -1,0 +1,656 @@
+[
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/experiment_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/cases/lrn_t0_0929_v1/common_case.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/patient_psi.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/roleplaydoh.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/anna_base.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/patientact.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/mindvoyager.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/deepseek_pricing.v1.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/frozen/conditions.json"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/BASELINE_RUNTIME_REPORT.md"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/FORMAL_5_REPEAT_FREEZE_PLAN.md"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/FORMAL_EXECUTION_LOG.md"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/analysis_20261019/doctor_module_error_sensitivity.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patientact/lrn_t0_0929_v1/repeat_01/patientact_r01_b723d01d29/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/patient_psi/lrn_t0_0929_v1/repeat_01/patient_psi_r01_eeb4b42751/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_01/mindvoyager_r01_a08987f8b4/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/anna_base/lrn_t0_0929_v1/repeat_01/anna_base_r01_a06291d190/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/baseline_run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/mindvoyager/lrn_t0_0929_v1/repeat_05/mindvoyager_r05_edd25e1090/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/experiment_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/cases/zyh_t0_1024_v1/common_case.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/patient_psi.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/roleplaydoh.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/anna_base.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/patientact.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/mindvoyager.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/deepseek_pricing.v1.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/generation_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/services.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/frozen/conditions.json"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/BASELINE_RUNTIME_REPORT.md"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/PROTOCOL_AND_SOURCE_REVIEW.md"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/SEMANTIC_REVIEW.md"
+  },
+  {
+    "source": "results/analysis/zyh_1024_formal5_20261025/a20261025_01/doctor_module_error_sensitivity.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patient_psi/zyh_t0_1024_v1/repeat_01/patient_psi_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_01/mindvoyager_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/patientact/zyh_t0_1024_v1/repeat_01/patientact_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/anna_base/zyh_t0_1024_v1/repeat_01/anna_base_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/baseline_run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/mindvoyager/zyh_t0_1024_v1/repeat_03/mindvoyager_r03/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/experiment_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/cases/xfh_t0_1025_v1/common_case.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/patient_psi.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/roleplaydoh.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/anna_base.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/patientact.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/mindvoyager.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/deepseek_pricing.v1.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/generation_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/services.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/frozen/conditions.json"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/BASELINE_RUNTIME_REPORT.md"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/HUMANLIKENESS_COMPARISON_REPORT.md"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/PROTOCOL_AND_SOURCE_REVIEW.md"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/SEMANTIC_REVIEW.md"
+  },
+  {
+    "source": "results/analysis/xfh_1025_formal5_20261026/a20261026_01/doctor_module_error_sensitivity.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/anna_base/xfh_t0_1025_v1/repeat_01/anna_base_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/mindvoyager/xfh_t0_1025_v1/repeat_01/mindvoyager_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patientact/xfh_t0_1025_v1/repeat_01/patientact_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_01/patient_psi_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/baseline_run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/patient_psi/xfh_t0_1025_v1/repeat_02/patient_psi_r02/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/experiment_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/cases/zmy_t0_1101_v1/common_case.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/patient_psi.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/roleplaydoh.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/anna_base.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/patientact.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/mindvoyager.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/deepseek_pricing.v1.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/generation_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/services.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/frozen/conditions.json"
+  },
+  {
+    "source": "results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/BASELINE_RUNTIME_REPORT.md"
+  },
+  {
+    "source": "results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/HUMANLIKENESS_COMPARISON_REPORT.md"
+  },
+  {
+    "source": "results/analysis/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/doctor_module_error_sensitivity.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patient_psi/zmy_t0_1101_v1/repeat_01/patient_psi_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/mindvoyager/zmy_t0_1101_v1/repeat_01/mindvoyager_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_01/anna_base_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/resolved_doctor_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/patient_projection.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/patientact/zmy_t0_1101_v1/repeat_01/patientact_r01/public_intake.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/baseline_run_manifest.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/resolved_patient_config.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/anna_base/zmy_t0_1101_v1/repeat_04/anna_base_r04/resolved_doctor_config.json"
+  },
+  {
+    "source": "modules/patient_adapter/README.md"
+  },
+  {
+    "source": "modules/patient_adapter/compat/SOURCE_MAP.json"
+  },
+  {
+    "source": "experiments/config/doctor_adapter/progressive_d_0929_observable.json"
+  },
+  {
+    "source": "data/prompts/patient_adapter/roleplay_doh_principles_source_mapping.json"
+  },
+  {
+    "source": "experiments/config/patient_adapter/legacy_lrn_projection_v1.json"
+  },
+  {
+    "source": "experiments/config/patient_adapter/common_case_zyh_1024_v1.spec.json"
+  },
+  {
+    "source": "experiments/config/patient_adapter/common_case_xfh_1025_v1.spec.json"
+  },
+  {
+    "source": "experiments/config/patient_adapter/common_case_zmy_1101_v1.spec.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_01/roleplaydoh_r01_f5ad6b9522/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_02/roleplaydoh_r02_0bc173eaaf/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_02/roleplaydoh_r02_0bc173eaaf/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_03/roleplaydoh_r03_95a88fc33e/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_03/roleplaydoh_r03_95a88fc33e/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_04/roleplaydoh_r04_9467e94e5c/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_04/roleplaydoh_r04_9467e94e5c/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_05/roleplaydoh_r05_b1008a0245/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/runs/roleplaydoh/lrn_t0_0929_v1/repeat_05/roleplaydoh_r05_b1008a0245/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/GENERATION_COMPLETE_AND_RELEASED.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/launch_receipt.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261018T062530/attempt.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261019T031046/attempt.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261018T062530/accepted_prefixes.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_r02_formal5_20261018/recovery/formal_recovery_20261019T031046/accepted_prefixes.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/runs/roleplaydoh/zyh_t0_1024_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zyh_1024_formal5_20261025/GENERATION_COMPLETE.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/runs/roleplaydoh/xfh_t0_1025_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_xfh_1025_formal5_20261026/GENERATION_COMPLETE.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_01/roleplaydoh_r01/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_03/roleplaydoh_r03/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_03/roleplaydoh_r03/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_02/roleplaydoh_r02/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_02/roleplaydoh_r02/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_05/roleplaydoh_r05/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_05/roleplaydoh_r05/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_04/roleplaydoh_r04/effective_generation_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/runs/roleplaydoh/zmy_t0_1101_v1/repeat_04/roleplaydoh_r04/effective_check_backend_policy.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/GENERATION_COMPLETE.json"
+  },
+  {
+    "source": "results/humanlike/doctor_adapter/baseline_zmy_1101_formal5_tp2kv3g_20261102/launch_receipt.json"
+  }
+]

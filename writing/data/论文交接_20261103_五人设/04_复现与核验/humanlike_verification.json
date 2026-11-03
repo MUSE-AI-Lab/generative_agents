@@ -1,0 +1,12 @@
+{
+  "personas": 4,
+  "baseline_runs": 100,
+  "baseline_sessions": 1200,
+  "patienthub_group_rows": 288,
+  "patienthub_run_rows": 1440,
+  "imcs_runs": 120,
+  "imcs_sessions": 1440,
+  "patienthub_status_conservation": true,
+  "new_api_calls": 0,
+  "group_means_reconciled_to_runs": 696
+}

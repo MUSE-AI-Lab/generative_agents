@@ -1,0 +1,22 @@
+{
+  "analysis_id": "a20261103_01",
+  "study": "paper_handoff_five_personas",
+  "date_timezone": "2026-11-03 Asia/Shanghai",
+  "command": "scripts/export/package_five_persona_handoff_20261103.py --staging-root /tmp/five_persona_delivery_final --sim-dir /tmp/paper_handoff_sim_v2 --human-dir /tmp/paper_handoff_human --sim-fig-dir /tmp/paper_handoff_sim_fig_final --human-fig-dir /tmp/paper_handoff_human_fig_final --editorial-dir /tmp/paper_handoff_editorial",
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "git_head": "6d703b06793870efd49332c8237572f3c7258cc3",
+  "working_tree_note": "已有未提交变更；本次所用源码以包内SHA-256为准",
+  "input_scope": [
+    "0929/LRN",
+    "1024/ZYH",
+    "1025/XFH",
+    "1101/ZMY",
+    "1101/SQL"
+  ],
+  "n_simulation": 200,
+  "n_baseline": 100,
+  "n_figures": 12,
+  "new_api_calls": 0,
+  "cost_cny_this_analysis": 0,
+  "archive_is_resume_image": false
+}

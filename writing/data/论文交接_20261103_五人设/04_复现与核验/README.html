@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>离线核验与分析过程复查</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="README.md">Markdown原文</a></nav><h1>离线核验与分析过程复查</h1>
+<p>在交接目录执行：</p>
+<pre><code class="language-sh">python 04_复现与核验/verify_handoff.py
+</code></pre>
+<p>只需Python 3.10或更新版本的标准库。先核对包内文件SHA-256，再从快照表重算80行终点统计、从会谈表复算PatientHub与IMCS的run值及情绪动态run均值，检查1200场baseline身份/回合数、25项实验文档覆盖和阅读链接。不会连接模型服务。</p>
+<p><code>source_selection.csv</code>是旧版复制来源，<code>added_source_selection.csv</code>是本版新增来源；两者是来源映射而非完整文件清单。完整内容以<code>file_manifest.json</code>为准。<code>parent_a20261103_01/</code>保留旧版身份，<code>analysis_manifest.json</code>记录本版及父压缩包hash。</p>
+<p><code>02_数据表/process/README.md</code>解释新增字段；分析卡给出数值推导示例。提取程序需要服务器原文件；包内核验程序和已生成表图可离线使用。历史原始报告保留原链接，当前25份分析卡与开始阅读页的本地链接另行验证。</p>
+<p>绘图仍使用旧版源码快照及其冻结数据；本版未重新作图。精简原因：逐run图库与重复图型不增信息；临床/因果排名不受本设计支持；苏晴岚缺失验证没有真实输入。详见图表索引。</p>
+</body></html>

@@ -1,0 +1,171 @@
+[
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "factual_consistency",
+    "sensitivity": {
+      "mean": 4.958333333333333,
+      "ci_low": 4.874999999999999,
+      "ci_high": 5.0,
+      "n_outer_runs": 4,
+      "min": 4.833333333333333,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "self_consistency",
+    "sensitivity": {
+      "mean": 4.916666666666667,
+      "ci_low": 4.854166666666666,
+      "ci_high": 4.979166666666667,
+      "n_outer_runs": 4,
+      "min": 4.833333333333333,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "psychological_alignment",
+    "sensitivity": {
+      "mean": 5.0,
+      "ci_low": 5.0,
+      "ci_high": 5.0,
+      "n_outer_runs": 4,
+      "min": 5.0,
+      "max": 5.0
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "naturalness",
+    "sensitivity": {
+      "mean": 4.812499999999999,
+      "ci_low": 4.770833333333333,
+      "ci_high": 4.833333333333333,
+      "n_outer_runs": 4,
+      "min": 4.75,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "emotional_depth",
+    "sensitivity": {
+      "mean": 4.6875,
+      "ci_low": 4.624999999999999,
+      "ci_high": 4.75,
+      "n_outer_runs": 4,
+      "min": 4.583333333333333,
+      "max": 4.75
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "appropriate_resistance",
+    "sensitivity": {
+      "mean": 4.666666666666667,
+      "ci_low": 4.583333333333333,
+      "ci_high": 4.770833333333333,
+      "n_outer_runs": 4,
+      "min": 4.583333333333333,
+      "max": 4.833333333333333
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "absence_of_self_curing",
+    "sensitivity": {
+      "mean": 4.666666666666667,
+      "ci_low": 4.604166666666666,
+      "ci_high": 4.729166666666667,
+      "n_outer_runs": 4,
+      "min": 4.583333333333333,
+      "max": 4.75
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "feedback_quality",
+    "sensitivity": {
+      "mean": 4.604166666666667,
+      "ci_low": 4.541666666666666,
+      "ci_high": 4.666666666666667,
+      "n_outer_runs": 4,
+      "min": 4.5,
+      "max": 4.666666666666667
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "patienthub",
+    "metric": "learning_opportunities",
+    "sensitivity": {
+      "mean": 4.604166666666667,
+      "ci_low": 4.541666666666666,
+      "ci_high": 4.666666666666667,
+      "n_outer_runs": 4,
+      "min": 4.5,
+      "max": 4.666666666666667
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "ptc",
+    "metric": "Eeyore_first8_js",
+    "sensitivity": {
+      "mean": 0.4303849869444143,
+      "ci_low": 0.41642887361733627,
+      "ci_high": 0.444906115648815,
+      "n_outer_runs": 4,
+      "min": 0.4136918061808089,
+      "max": 0.4534861738471321
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "ptc",
+    "metric": "HOPE_first8_js",
+    "sensitivity": {
+      "mean": 0.5066204334287604,
+      "ci_low": 0.49534824143832135,
+      "ci_high": 0.5221836879020687,
+      "n_outer_runs": 4,
+      "min": 0.49291665435425475,
+      "max": 0.5289063374690045
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "valence",
+    "metric": "Eeyore_first8_js",
+    "sensitivity": {
+      "mean": 0.2155469312505856,
+      "ci_low": 0.195357829260486,
+      "ci_high": 0.23573603324068526,
+      "n_outer_runs": 4,
+      "min": 0.19115997385681016,
+      "max": 0.23695404167755835
+    }
+  },
+  {
+    "group": "patient_psi",
+    "kind": "valence",
+    "metric": "HOPE_first8_js",
+    "sensitivity": {
+      "mean": 0.296605123842873,
+      "ci_low": 0.277078808085632,
+      "ci_high": 0.3161314396001141,
+      "n_outer_runs": 4,
+      "min": 0.2731284157360417,
+      "max": 0.32696194076143575
+    }
+  }
+]

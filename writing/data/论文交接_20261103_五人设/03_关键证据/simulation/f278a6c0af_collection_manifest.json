@@ -1,0 +1,14 @@
+{
+  "collection": "1101",
+  "current_protocol": "results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/effective_experiment_manifest.json",
+  "scheduler_log": "results/logs/scheduler-1101-ZMY-SQL-MOD-attempt02.log",
+  "prior_startup_protocol": "results/archive/1101/protocol/experiment_manifest.json",
+  "personas": {
+    "ZMY": "赵明远",
+    "SQL": "苏晴岚"
+  },
+  "expected_independent_runs": 80,
+  "status_authority": "effective manifest merges live original scheduler with explicit verified recoveries; original manifests unchanged",
+  "original_protocol": "results/archive/1101/protocol_attempt02/experiment_manifest.json",
+  "recovery_manifest": "results/archive/1101/protocol_attempt02/recoveries/r20261102_eval_recovery_01/recovery_manifest.json"
+}

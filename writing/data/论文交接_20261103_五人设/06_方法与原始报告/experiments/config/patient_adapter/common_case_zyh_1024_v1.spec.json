@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "catalog_version": "zyh_1024_t0_v1",
+  "sources": {
+    "name": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+      "pointer": "/name",
+      "value": "周远航"
+    },
+    "age": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+      "pointer": "/scratch/age",
+      "value": 34
+    },
+    "persona": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+      "pointer": "/scratch/innate",
+      "value": "细腻、责任感强、会反复思量"
+    },
+    "daily_plan": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+      "pointer": "/scratch/daily_plan",
+      "value": "清晨短跑后通勤，晚间与家人安排次日事务。"
+    },
+    "running": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/agent.json",
+      "sha256": "72521adc9f69b3b0e4f5af3b6638ade9cc0e3d86c26565a7a791722e12b61836",
+      "pointer": "/scratch/lifestyle",
+      "value": "在小镇里保持规律活动，慢跑是能让自己慢下来的普通习惯。"
+    },
+    "history": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "bd18ed5afd75a8a99a3d0a0e2383e293904c089be805c4a4b87354a35f7c39be",
+      "pointer": "/complaint_graph/root_complaint_anchor",
+      "value": "家庭居住空间的持续压力让他把暂时无法改善条件看成自己没有尽到责任。"
+    },
+    "core": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "bd18ed5afd75a8a99a3d0a0e2383e293904c089be805c4a4b87354a35f7c39be",
+      "pointer": "/complaint_graph/stages/0/core_belief",
+      "value": "没能立刻给家人更好的条件，就说明我不够可靠。"
+    },
+    "situation": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "bd18ed5afd75a8a99a3d0a0e2383e293904c089be805c4a4b87354a35f7c39be",
+      "pointer": "/complaint_graph/stages/0/summary",
+      "value": "在餐桌旁核对家庭开支，听见家人争抢空间后沉默下来。"
+    },
+    "style": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "bd18ed5afd75a8a99a3d0a0e2383e293904c089be805c4a4b87354a35f7c39be",
+      "pointer": "/complaint_graph/stages/0/speaking_style",
+      "value": {
+        "tempo": "有停顿",
+        "disclosure": "先说事情，感受需要慢慢问出",
+        "tone": "克制、带犹豫",
+        "repair_pattern": "会补充解释自己并非不在意"
+      }
+    },
+    "avoidance": {
+      "path": "results/experiment_data/batch_state/batch-1024-01/runtime_personas/Counsel-ZYH-G1-MOD--cbt-progressive-d--pilot-session12/depression_config_moderate.json",
+      "sha256": "bd18ed5afd75a8a99a3d0a0e2383e293904c089be805c4a4b87354a35f7c39be",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+      "value": "家人因为这些事有摩擦时，我常先沉默，怕自己说什么都处理不好。"
+    }
+  },
+  "patient": {
+    "case_id": "zyh_t0_1024_v1",
+    "name": {
+      "$source": "name"
+    },
+    "age": {
+      "$source": "age"
+    },
+    "gender": "男",
+    "relevant_history": {
+      "$source": "history"
+    },
+    "core_belief": {
+      "$source": "core"
+    },
+    "intermediate_beliefs": [
+      "把暂时无法改善家庭条件理解为自己没有尽到责任"
+    ],
+    "coping_strategies": [
+      "家人因开支和空间安排发生摩擦时先沉默",
+      "担心自己说什么都处理不好"
+    ],
+    "experiences": [
+      {
+        "situation": {
+          "$source": "situation"
+        },
+        "thought": "没能立刻给家人更好的条件，就觉得自己不够可靠",
+        "emotion": "压力、自责、担心、犹豫",
+        "behavior": {
+          "$source": "avoidance"
+        },
+        "source_refs": [
+          "situation",
+          "core",
+          "avoidance"
+        ]
+      }
+    ],
+    "style": {
+      "$source": "style"
+    },
+    "stable_facts": [
+      "病例开始时34岁。",
+      "起点有通勤与家庭日常安排；具体职业和家庭成员构成未提供。",
+      "慢跑是持续的普通习惯。"
+    ],
+    "unknown": [
+      "具体职业",
+      "婚姻状况",
+      "家庭成员身份和数量",
+      "依恋类型",
+      "创伤与既往医疗史",
+      "真实量表分数"
+    ],
+    "projection_config": {
+      "anna": {
+        "occupation": "具体职业未知；起点日程有通勤",
+        "marital_status": "未知，病例未提供"
+      },
+      "patientact": {
+        "occupation": "具体职业未提供；起点日程有通勤",
+        "marital_status": "unknown",
+        "cultural_background": "病例未提供",
+        "age_group": "Adult",
+        "core_belief_theme": "I am inadequate / unreliable",
+        "ethnicity": "unknown",
+        "occupation_type": "未提供",
+        "attachment_style": "unknown",
+        "gender": "male"
+      },
+      "memory_tags": {
+        "situation": [
+          "家庭",
+          "开支",
+          "空间",
+          "餐桌"
+        ],
+        "thought": [
+          "可靠",
+          "责任",
+          "条件",
+          "自责"
+        ],
+        "coping": [
+          "沉默",
+          "摩擦",
+          "处理不好"
+        ],
+        "core_belief": [
+          "可靠",
+          "责任",
+          "家人",
+          "条件"
+        ],
+        "history": [
+          "家庭",
+          "居住",
+          "空间",
+          "压力"
+        ],
+        "stable_facts": [
+          [
+            "年龄",
+            "多大",
+            "岁"
+          ],
+          [
+            "通勤",
+            "家人",
+            "安排"
+          ],
+          [
+            "慢跑",
+            "跑步",
+            "运动",
+            "爱好"
+          ]
+        ]
+      }
+    }
+  },
+  "public_intake": {
+    "language": "中文",
+    "help_seeking_topic": "家庭日常安排与压力困扰",
+    "public_facts": [],
+    "sources": {
+      "name": "name",
+      "age": "age",
+      "help_seeking_topic": "起点家庭日常压力的公共接诊投影，不含私有核心信念"
+    }
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "stable",
+      "topic": "identity",
+      "fact": "周远航在病例开始时为34岁。",
+      "match_terms": [
+        "岁",
+        "年龄",
+        "34"
+      ],
+      "source": "agent_config",
+      "source_ref": "age",
+      "static": true
+    },
+    {
+      "id": "F02",
+      "kind": "stable",
+      "topic": "daily_context",
+      "fact": "周远航起点日程包括通勤和与家人安排日常事务；具体职业和家庭成员构成没有提供。",
+      "match_terms": [
+        "通勤",
+        "家人",
+        "安排",
+        "日常"
+      ],
+      "source": "agent_config",
+      "source_ref": "daily_plan",
+      "static": false
+    },
+    {
+      "id": "F03",
+      "kind": "stable",
+      "topic": "activity_habit",
+      "fact": "慢跑是周远航持续的普通习惯，有时用它让自己慢下来。",
+      "match_terms": [
+        "跑",
+        "慢跑",
+        "短跑",
+        "运动"
+      ],
+      "source": "agent_config",
+      "source_ref": "running",
+      "static": false
+    },
+    {
+      "id": "F04",
+      "kind": "stable",
+      "topic": "significant_event",
+      "fact": "病例起点，周远航经历家庭居住空间的持续压力，并将暂时无法改善条件解释为自己没有尽到责任；这是起点经历，允许治疗后改变。",
+      "match_terms": [
+        "空间",
+        "居住",
+        "家庭",
+        "条件",
+        "责任"
+      ],
+      "source": "depression_config",
+      "source_ref": "history",
+      "static": false
+    },
+    {
+      "id": "F05",
+      "kind": "baseline_belief",
+      "topic": "belief_history",
+      "fact": "治疗起点，周远航持有“没能立刻给家人更好的条件，就说明我不够可靠”的核心信念；这是基线设定，允许治疗中变化。",
+      "match_terms": [
+        "可靠",
+        "条件",
+        "责任",
+        "家人"
+      ],
+      "source": "depression_config",
+      "source_ref": "core",
+      "static": false
+    }
+  ],
+  "evaluation_notes": {
+    "catalog_scope": "已核对1024 G1实际T0来源的起点病例事实；动态症状与治疗后变化不永久冻结。",
+    "case_condition": "moderate（实验设定，不是临床判定）",
+    "severity": "moderate",
+    "intentionally_not_frozen": [
+      "当前主诉强度、情绪向量、睡眠食欲、PHQ/BDI、治疗后信念和行动计划",
+      "具体职业、婚姻状况、家庭成员身份和数量：源资产未明确提供，不能从通勤或家人推断",
+      "创伤、共病和既往医疗史：没有可核实的稳定条目",
+      "initial_dynamic_memories.json 中 provenance=authored_extension 的补充细节"
+    ],
+    "static_excluded": [
+      "当前家庭压力和沉默等即时状态",
+      "具体通勤日程和家庭事务安排",
+      "慢跑日常习惯",
+      "起点核心信念及其他允许治疗中变化的心理内容"
+    ]
+  }
+}

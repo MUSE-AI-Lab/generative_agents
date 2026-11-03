@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>渲染前选图与图注</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../开始阅读.html">实验导航</a> · <a href="仿真图注与未画图.md">Markdown原文</a></nav><h1>渲染前选图与图注</h1>
+<p>五张新图各导出300dpi PNG和矢量PDF。全部使用五个人设200个outer run的固定有效summary衍生表；每个人设×条件n=5，恢复不新增n。绘图不调用模型。</p>
+<ol>
+<li><strong>simulation_phq9_endpoint_change</strong>：PHQ-9在五个人设、八条件下的同run变化是否一致？点为S12−T0平均值，横线为基于5个独立run变化的95% t CI（df=4）。零线为无变化；负值表示Agent量表分数下降。人设分面，不池化；区间未经多重比较校正，不标显著性星号。</li>
+<li><strong>simulation_bdi2_endpoint_change</strong>：与上图相同设计、BDI-II独立量纲，检视量表间是否一致。不能据不同人设的绝对S12或变化排名认定治疗优越。</li>
+<li><strong>simulation_snapshot_stability</strong>：各人设/条件的冻结快照量表生成波动多大？PHQ-9/BDI-II每快照K=10，短量表K=5；先平均每run实际时点的快照内样本SD，再跨5run平均。四panel各自色标，不能误当run间变异或合并成总分。</li>
+<li><strong>simulation_short_scale_trajectories</strong>：G1完整模型、G2无干预、G4咨询室CBT、G7去记忆在中间测量点的过程变化。预先基于研究角色选择四条件以保持可读性，非按结果排序；其余四条件完整数据仍在CSV。实线为五run均值、阴影为95% t CI，横轴S2/S4/S6/S8/S10为协议标签，非共同真实耗时；不连接长量表、不补T0/S12短量表。</li>
+<li><strong>simulation_selected_item_changes</strong>：G1/G4/G7在30个长量表条目上的变化是否集中？每个格为同run条目均值S12−T0后跨5run均值；按5人设×3条件排列。PHQ-9与BDI-II独立色标，条目编号保留原量表顺序；仅描述性热图，未做条目显著性推断。所有8条件条目数据均保留。</li>
+</ol>
+<h2>未生成的图</h2>
+<ul>
+<li>汇报价值低：by_repeat、单run waterfall和逐run图库；run级表保留便于核查。</li>
+<li>信息重复：每个人设复制整套旧图、同终点柱/箱线图、额外ICC图；两张变化图与一张稳定性图已覆盖。</li>
+<li>样本量/设计不足：症状网络、SHAP、临床治疗排名、跨批因果归因、显著性星号；每格n=5且人设与批次大多重合。</li>
+<li>字段缺失：真实耗时、完整剂量分母、延迟随访、未测量时点；不从名称或相邻点补造。</li>
+</ul>
+</body></html>

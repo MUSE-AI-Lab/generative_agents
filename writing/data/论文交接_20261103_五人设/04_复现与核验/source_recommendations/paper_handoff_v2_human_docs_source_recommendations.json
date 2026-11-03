@@ -1,0 +1,666 @@
+[
+  {
+    "source": "results/humanlike/formal_baseline/formal5_20261019/patienthub/rubric.json",
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66",
+    "bytes": 8800,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/formal5_20261019/patienthub/judge_metadata.json",
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80",
+    "bytes": 327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/formal5_20261019/ptc_valence/config.json",
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7",
+    "bytes": 299,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/formal5_20261019/ptc_valence/judge_metadata.json",
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1",
+    "bytes": 255,
+    "role": "frozen_method"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/formal5_20261019/ptc_valence/private/protocol.py",
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62",
+    "bytes": 12327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/protocols/coding.v1_1.zh.txt",
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0",
+    "bytes": 11322,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/protocols/narrative.v1_1.zh.txt",
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51",
+    "bytes": 2258,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/protocols/coding.v1_1.schema.json",
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae",
+    "bytes": 7587,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/judge_identity.json",
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b",
+    "bytes": 259,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/segmentation.json",
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2",
+    "bytes": 681,
+    "role": "original_report"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "sha256": "ed3051c1738614c33562db5b4646d2b8a34bf182213a8ed55c63e0c0afa18694",
+    "bytes": 27767,
+    "role": "original_report"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/IMCS_经典版纵向验证/v1.1/02_v1.1全量实验结果.md",
+    "sha256": "115dee6584e76acd2c6536d65d1a88921498acabcf7e780a9a4d4caaac0728f4",
+    "bytes": 9340,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/rubric.json",
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66",
+    "bytes": 8800,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zyh_1024_formal5_20261025/patienthub/judge_metadata.json",
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80",
+    "bytes": 327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/config.json",
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7",
+    "bytes": 299,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/judge_metadata.json",
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1",
+    "bytes": 255,
+    "role": "frozen_method"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zyh_1024_formal5_20261025/ptc_valence/private/protocol.py",
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62",
+    "bytes": 12327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/coding.v1_1.zh.txt",
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0",
+    "bytes": 11322,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/narrative.v1_1.zh.txt",
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51",
+    "bytes": 2258,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/protocols/coding.v1_1.schema.json",
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae",
+    "bytes": 7587,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/judge_identity.json",
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b",
+    "bytes": 259,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zyh_1024_v1_1_20261026/segmentation.json",
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2",
+    "bytes": 681,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "sha256": "9465ff1458ccd31363d6fb08cc6a8f3f4e969f2fd2c947a6be7f5a80f8ef9354",
+    "bytes": 9671,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/imcs_zyh_1024_v1_1_20261026/a20261026_01/IMCS_V1_1_FULL_REPORT.md",
+    "sha256": "ae6a95c7381f9716f8a2dbe07f1755834d373b4161c2158f850cfd3a97475e70",
+    "bytes": 24114,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/SEMANTIC_REVIEW.md",
+    "sha256": "9623879f8bbb796ced6802ea6555d284790c37ae3d94b3e053105aea35b71a09",
+    "bytes": 13877,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/zyh_1024_formal5_20261025/a20261025_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "sha256": "6f515de07742caf7b48ef2fab6c510ec2e59e44e70fd6d14409affa937b8552a",
+    "bytes": 9152,
+    "role": "semantic_review"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/rubric.json",
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66",
+    "bytes": 8800,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/judge_metadata.json",
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80",
+    "bytes": 327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/config.json",
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7",
+    "bytes": 299,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/judge_metadata.json",
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1",
+    "bytes": 255,
+    "role": "frozen_method"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/private/protocol.py",
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62",
+    "bytes": 12327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/coding.v1_1.zh.txt",
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0",
+    "bytes": 11322,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/narrative.v1_1.zh.txt",
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51",
+    "bytes": 2258,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/protocols/coding.v1_1.schema.json",
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae",
+    "bytes": 7587,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/judge_identity.json",
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b",
+    "bytes": 259,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_xfh_1025_v1_1_20261026/segmentation.json",
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2",
+    "bytes": 681,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "sha256": "8bbd7b68d8894ff320388e889591555b00a7b22b436ac6ff4b29d7f3374dd5b5",
+    "bytes": 9672,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/imcs_xfh_1025_v1_1_20261026/a20261026_01/IMCS_V1_1_FULL_REPORT_REVIEWED.md",
+    "sha256": "74ae7e512adb99b677abe7e8cad3aba561d805abc14c32fea9873455fbae51b8",
+    "bytes": 97886,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/SEMANTIC_REVIEW.md",
+    "sha256": "859ace80944259bbcc7d270f5c6252a7f52b9dbbbeef882b2ad4390285dcadd0",
+    "bytes": 31007,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/xfh_1025_formal5_20261026/a20261026_01/PROTOCOL_AND_SOURCE_REVIEW.md",
+    "sha256": "c405aedceb3cffb3284c08db63e10242c480c21d6c1ceabfed77fa8b2a1e8044",
+    "bytes": 9585,
+    "role": "semantic_review"
+  },
+  {
+    "source": "results/reports/imcs_xfh_1025_v1_1_20261026/a20261026_01/SEMANTIC_REVIEW.md",
+    "sha256": "4e2eb7e3ae693fc5b69dcfcb419d33a72ab40cf467ad5e144946ddf11b1ea65c",
+    "bytes": 38775,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/rubric.json",
+    "sha256": "89e9ae35a2c1c67d8592ec859ba60b32141de03383bc3b4bbec4f6c983684d66",
+    "bytes": 8800,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/patienthub/judge_metadata.json",
+    "sha256": "732ff97c8a7f8bdd5fc0c62769eed0661e364043dbcaddfb9f1befdc00a37d80",
+    "bytes": 327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/config.json",
+    "sha256": "4d8f873f93cac08603af6e717327779a060c4afc2a6afa204f0a610c28b106c7",
+    "bytes": 299,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/judge_metadata.json",
+    "sha256": "3d662bee6dad64ee8ced1ada2d628735542767e591bdae19feedac158aa454d1",
+    "bytes": 255,
+    "role": "frozen_method"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/zmy_1101_formal5_tp2kv3g_20261102/ptc_valence/private/protocol.py",
+    "sha256": "5aa1fe917077a411ff7ccb8d42ef21a3037a75ef672b6631e11e27c874f08f62",
+    "bytes": 12327,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/coding.v1_1.zh.txt",
+    "sha256": "3350704722e562dee925f03e5a7e20311bcd64139fcf2052c79a9387c85655d0",
+    "bytes": 11322,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/narrative.v1_1.zh.txt",
+    "sha256": "2fd3b6b032d6c19889b80374c9dd7c7fc5e78e3bb87e2a13e3264ee684317b51",
+    "bytes": 2258,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/protocols/coding.v1_1.schema.json",
+    "sha256": "fcd5c3c2017213611b5d0dcfd0261b7a4466d96c96576154c87c270ebb1555ae",
+    "bytes": 7587,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/judge_identity.json",
+    "sha256": "b61f45d802a2c0e914702a9a31215998c271867e8051fd1e43b06191eb15452b",
+    "bytes": 259,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_zmy_1101_v1_1_tp2kv3g_20261102/segmentation.json",
+    "sha256": "df2c5223d61a2743fff31f1b0b99e515f7c02cab7749c8d4d46a24c506c42af2",
+    "bytes": 681,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/zmy_1101_formal5_tp2kv3g_20261102/a20261102_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+    "sha256": "15a58128fd0b69ba8e010d3c9d7eaccb5cc42878ce1a7f31dd7792e829010bca",
+    "bytes": 9703,
+    "role": "original_report"
+  },
+  {
+    "source": "results/reports/imcs_zmy_1101_v1_1_tp2kv3g_20261102/a20261102_01/IMCS_V1_1_FULL_REPORT.md",
+    "sha256": "460eabde6d3cb56af8d3b8f3c432a1942d9d09873e3989138aa9cca68c8cf5b1",
+    "bytes": 12342,
+    "role": "original_report"
+  },
+  {
+    "source": "humanlike_validation/formal_baseline/analysis.py",
+    "sha256": "fe08e33e15ab015a559bd831d53542c8de067875846e17d5c34641feb8fd2100",
+    "bytes": 20096,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/patienthub_analysis.py",
+    "sha256": "ce93568daac8cade2cb2399b3cbaf794a44f2365dc6417e274b7b15be3227eef",
+    "bytes": 60022,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/emotional_dynamics.py",
+    "sha256": "1a9be04c1fa283a61488eb840c38904921b8bdfbb93ec20cebe82362a81843cc",
+    "bytes": 54699,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/auxiliary_v3/analysis.py",
+    "sha256": "6dfba6709253edd05b5f6b214bcff29b20b93c34d87d5b1e5dd260ef054ce324",
+    "bytes": 14966,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/therapy_process/imcs/metrics.py",
+    "sha256": "7260312973ea6fd3f2bf54e66a4217ed5cbc7162df31582f7f16c9b3d9cfe024",
+    "bytes": 5189,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/therapy_process/imcs_v1_1/full_analysis.py",
+    "sha256": "c0c0aff41bea77d79d40dc0599c84a3495075a49eb108544b5ad30bcbe03d00f",
+    "bytes": 15740,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "humanlike_validation/therapy_process/imcs_v1_1/protocol.py",
+    "sha256": "a11b91b86e1f2086d9dd9b4f9c84c3640ea7f0a8f9a6ca61597c9a8102300348",
+    "bytes": 8154,
+    "role": "current_method_snapshot"
+  },
+  {
+    "source": "docs/02_实验分析与评估/类人验证/IMCS_经典版纵向验证/v1.1/04_论文可用性与后续建议.md",
+    "sha256": "2d3cf47a44da8f2deda4ee9119a307a3e1a09f44fec7a3fbfc736e5fab66d505",
+    "bytes": 12442,
+    "role": "original_report"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/private/task_map.json",
+    "sha256": "09137f5247d9277b8239f186c3a0ed8ad0f2932b604b6d61abfbf3ffa2dc5ceb",
+    "bytes": 1550439,
+    "role": "example_or_process_source",
+    "copy": false
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/sessions.json",
+    "sha256": "3a6ce0ec5680ba64ca8811833ce91196f00fa6c4fc374c25464b335c5cec53c5",
+    "bytes": 5802692,
+    "role": "example_or_process_source",
+    "copy": false
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5ec962c08335dffe7f5f.json",
+    "sha256": "6658dcf0d5776eb48c4f23ea883c4c377791e3adc55924884261afe98db7a2b7",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/transport/Q5ec962c08335dffe7f5f/attempt_1.json",
+    "sha256": "e3401a608730ab223cae1632343cc9c2791cbfb7d77697401ce1192e9b230f0b",
+    "bytes": 3508,
+    "role": "raw_example_receipt"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03516efa36598507e6e9.json",
+    "sha256": "d2ba5c22dad38e74d265a0120943aed0ade5d025c0fa143c74b6c120b8093b0a",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/transport/Q03516efa36598507e6e9/attempt_1.json",
+    "sha256": "dbb3ad20dcfe73487316a051ec655ac859010729fe79db2c9f90ea939c150bb8",
+    "bytes": 3559,
+    "role": "raw_example_receipt"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q67a1256405fa86645505.json",
+    "sha256": "2e65836c2c8cd80cf2a7208390149431ae016a9d2d52b139f746fc507e687e0e",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qc9f860094861d3a0f86e.json",
+    "sha256": "cdbe9118bfd2285c48bd6238a7418aa31d9b28710749977b2619ad091bc60e82",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaf3c891b870c557afa27.json",
+    "sha256": "1ede82ce41f93d7f0c634e61090cbc1d9b2d49bcdb89b1e5ed05d7e2d60e272e",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5e5105cd04a2770b39e3.json",
+    "sha256": "e49869196e2b07dccf994c398706ad0f5e77acef604a288333c599e3414eacdf",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q0f176cc65e5e04bae48a.json",
+    "sha256": "51b0617b622fdaf07c51596c7a9a03d24a5a7e92c2baf20dc72e69f0beb3feda",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q1e9f33ccd07147588db1.json",
+    "sha256": "d875581dbc5d8f4e600def18d9cb299cc86c37747abc5cf6600d60dbee84c027",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd3433510b10342515c31.json",
+    "sha256": "fc4ffe500ae4802015f26849ffd596042434f5091edefe8d5fcef841397f4619",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q943888c6d124dfb8f9e7.json",
+    "sha256": "802adb27150fd8c2657f45d16c478f5eb39d23f195f5b2402e4a8202edaec1ec",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q9a5a0c91f0260cf46ace.json",
+    "sha256": "049be25ea6709267727f259b0efeb080c27cb5e3059ce1035721ebc02721efa3",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd566bf322ff39d272923.json",
+    "sha256": "d8bbc9dccf61661f7dc9407c88bdcccfd6c85a8ef5a38c8be5be4b786b8310ab",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q03fee80488188649f8ef.json",
+    "sha256": "2e2020d6b93b09ff51041483319a0b317aa1c5ead92adf335cb5383af3ae19f5",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qbdf19ab6d9558ce33c93.json",
+    "sha256": "13f84d500ca9178972cdf8c8c6514a044ccf6716f02ada8013e27f4599e54b0d",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qabef2d1eb43fa2561f23.json",
+    "sha256": "dada8ef03efac30dd8f42488d1f8dbc341e565d060ca0fe0ca145eb2928783b0",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q78b7a28e459ff885c4d7.json",
+    "sha256": "8ddbc24400231580aa30ba73db290ca1163ec0512c2d1624a9b5b3c4d713c10a",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qee544af65c07f2bb2596.json",
+    "sha256": "8f64e276b987f8b4a74347e2a3dff402d6aec9bbce6ac98206940b4e44801f26",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q984688fe9fbd7af9d2c3.json",
+    "sha256": "1620deeafb1d561bcb148aecb5502969ad128f31dccfd8d03a376d1158c1afe1",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q87bfb7c683685f259341.json",
+    "sha256": "740bcc72d8dd41a96dc9701517ca7d9fcdc70bb75fc76e0b7f61d44198a8d0b5",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe0477c871bbc1b34fd76.json",
+    "sha256": "3aa489b614f5b6a223900a33ce426b67135747b34b36a1918eab971978f21b11",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcc06293922730f2e8580.json",
+    "sha256": "616f7c485c46d9eb573341aef361dd0b2099e8600cdd1a2362f60f78f74e936c",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q31afde77711358bda5e0.json",
+    "sha256": "a400499db6c7ff6d054e3aace99fe17236c6dd2ec604a49da2cb78484f531afd",
+    "bytes": 119,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qaabafab3074066861094.json",
+    "sha256": "b8c63dd893e28d2926cb8476ae352232703cbc1c40b5ba2508d96eb9e9cf7513",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qcbc5abdf6f0da076fae3.json",
+    "sha256": "def8a26a53af30691be772386db2df931a900fe42414f5e234f5627c23004c71",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q837fb2ca3da40318b8d5.json",
+    "sha256": "d4d659e574a9c3851f801b9e3c7bb99755b9b2845b4f2bacd37a4e99c9dc8c26",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe239678dc0777650a453.json",
+    "sha256": "8130d3a32cc135910463ed89009e7cf8b5cf62a60d297f90eb8c3db1f25c237f",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q3627288ab312cb78ed9c.json",
+    "sha256": "ef7bcb2ac91b4bcb293a8ccdc9d4734235b70d620652b76ee50b0b49b8e802d0",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qdef868c7ee3676850fa4.json",
+    "sha256": "2d97a30705940de3e16c0d97eb4febc15ae5c11a4be8241eb984aa87ad055174",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q843cde3ecec8ca55d39e.json",
+    "sha256": "d5c3e060dffe3641b2372cb1072bed7454e90bd4ac48b68e7b3e793326540caa",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5676882fcf405a9ee203.json",
+    "sha256": "5ff17ae31114d73f0c29e2fcc0dc6d31dc3a29d02a55ae5afc1fc3c47771a277",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qe3b941af84b8b70cc46e.json",
+    "sha256": "a5afac909ab3144dec7d9aabbc57b3041b0405848413aea61b92c8f182855fa9",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qb2c47127d98adbb154cf.json",
+    "sha256": "da426e0a8d125ddd27b13b8a11c4d3236ef3db404dd9f951974476c145b6e90f",
+    "bytes": 119,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qec896c5868587fc017a5.json",
+    "sha256": "b4e027f5e33afd0c103a137584da425deac30bdc6c43c0b8857d4d3c4eefbcdb",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q97d9011568b85a60f082.json",
+    "sha256": "6bb953b867c328f95be95bfc04f730f59f044e0670a071fc2fdfe8462e95a3b8",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q20b9f0dfd8583c97e723.json",
+    "sha256": "4261ed50604f04cf95554024d10c7f8bde99580cbd6f91e1c4b92df34a7c06b1",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q5dc51d155d3f3f0608f7.json",
+    "sha256": "712ad37ac3f0ae3d34ddeeefdfd127c9381d7505f28ca483664b5183d7eef36f",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q2daabaf1e1c1908e4a33.json",
+    "sha256": "7c1da6bba6c32086173f708f2731dbd0ddd106e989ce0d161e78933675ab3c14",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q829bc10ce117a6cd35ba.json",
+    "sha256": "6402d3acb88ec10149edad8c3d90dc0e8667cf37234f0ab683a62e1c2d34547e",
+    "bytes": 120,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Q143e70712c0565302ae5.json",
+    "sha256": "8585f6f45a099210202e1fe3ac5fd52c4a6c594e6473e26ca457f7f4a21ed21c",
+    "bytes": 113,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/ptc_valence/answers/Qd636bf24941d59a1bc1f.json",
+    "sha256": "0adcb1e4098e585d79a06283e37d346d9590a00936b182db04f5afbac94eeeb6",
+    "bytes": 119,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/results.json",
+    "sha256": "2c14d129a5a0c1dfbfaaef5248d920cba0bc3fc61ffe889fe0cf7d68fbdaea3e",
+    "bytes": 11097769,
+    "role": "example_or_process_source",
+    "copy": false
+  },
+  {
+    "source": "results/humanlike/formal_baseline/xfh_1025_formal5_20261026/patienthub/sessions/R001_S01/consistency/attempt_001.json",
+    "sha256": "771064d31a42fe77c054c6c84799919b195482c56ae5fdaee320b57a3c089934",
+    "bytes": 32760,
+    "role": "raw_example_receipt"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/cache/R001_S01/result.json",
+    "sha256": "723dfadb4f6d0e6306edccf6e35b03acd1867b29ca1fed8118b5bd625e35a527",
+    "bytes": 15067,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/humanlike/therapy_process/imcs_classic_v1_1/coding_tasks/R001_S01.json",
+    "sha256": "14fc54b1f87b59a7209c370e7f21733deff3dc891943745583acc3b43631fb58",
+    "bytes": 26089,
+    "role": "example_or_process_source"
+  },
+  {
+    "source": "results/analysis/xfh_1025_formal5_20261026/a20261026_01/trajectory_run.json",
+    "sha256": "5655e2720a44d0ad5412679ad8317d356fd3085f4084e85b3654bb0b5cf14542",
+    "bytes": 367319,
+    "role": "example_or_process_source",
+    "copy": false
+  }
+]

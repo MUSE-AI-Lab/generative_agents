@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>会谈级中间证据与字段解释</title><style>body{font-family:system-ui,"Noto Sans CJK SC",sans-serif;max-width:1120px;margin:32px auto;padding:0 24px;color:#233449;line-height:1.8}h1,h2,h3{line-height:1.35}h2{border-bottom:1px solid #dde5ec;padding-bottom:9px;margin-top:40px}a{color:#16638a}table{border-collapse:collapse;display:block;overflow:auto;font-size:14px;margin:20px 0}th,td{border:1px solid #d4dfe7;padding:9px 12px;min-width:72px}th{background:#eef4f8}tr:nth-child(even){background:#f8fafc}pre{background:#eff3f7;padding:18px;overflow:auto}code{font-family:monospace}blockquote{border-left:4px solid #e4b66b;margin-left:0;padding-left:20px;color:#604a2b}img{max-width:100%}nav{padding-bottom:16px;border-bottom:1px solid #d4dfe7}p{overflow-wrap:anywhere}</style></head><body><nav><a href="../../开始阅读.html">实验导航</a> · <a href="README.md">Markdown原文</a></nav><h1>会谈级中间证据与字段解释</h1>
+<p>这些是从正式研究已生成分析表提取的中间层，保留真实身份、状态和分母；没有重新请求模型或重新判断标签。</p>
+<table>
+<thead>
+<tr>
+<th>表</th>
+<th>统计单元与用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>patienthub_session.csv</td>
+<td>persona × session × aspect，17280行；status=ok才进入score均值，NA/error仍在表内。按group/outer_run/aspect可复算PatientHub run表。</td>
+</tr>
+<tr>
+<td>baseline_session.csv</td>
+<td>1200个物理会谈；ordinal是物理序号，cbt_session_id是CBT阶段，两者不等价；status、reason、transition_action和treatment_completed保留。duration_seconds按原报告口径保留，不作等硬件效率排名。</td>
+</tr>
+<tr>
+<td>emotional_session.csv</td>
+<td>达到≥8患者turn的合成会谈；full和phases向量顺序为positive/neutral/negative，phases顺序为early/middle/late；transition_count/edge_count给出相邻变化率分子分母。phase_turn_counts保留每场真实分段规模。JSON向量字段为合法JSON字符串。</td>
+</tr>
+<tr>
+<td>human_reference_session.csv</td>
+<td>固定参考会谈指标；同一来源同一ID跨四病例去重。Eeyore和HOPE仍分列，HOPE是重叠敏感性参考，不能相加成新增真人样本。</td>
+</tr>
+<tr>
+<td>imcs_session.csv</td>
+<td>1440场编码；overall_salience=overall_im_words/total_words×100，total_words是医患总词数；12场等权形成run值，随后5run等权。high_order只保留协议的高阶类型，0不等于无法观察。</td>
+</tr>
+<tr>
+<td>process_source_manifest.csv</td>
+<td>本轮所读取原表的精确路径、SHA-256与字节数；这些原表未修改。</td>
+</tr>
+</tbody>
+</table>
+<p><code>verification.json</code>逐病例验证PatientHub会谈→run、IMCS分子/分母→会谈→run。新表用于分析过程复核，不替代逐turn原始回答或完整Judge重评缓存。所有会谈仍嵌套于原outer run，不新增独立样本。</p>
+</body></html>

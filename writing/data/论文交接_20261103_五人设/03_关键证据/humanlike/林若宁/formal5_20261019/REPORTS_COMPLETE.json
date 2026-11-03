@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-19T06:39:11.374562+00:00",
+  "runtime_report": "/home/zyli/generative_agents-2/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/BASELINE_RUNTIME_REPORT.md",
+  "humanlikeness_report": "/home/zyli/generative_agents-2/docs/02_实验分析与评估/类人验证/baseline_formal_5repeats_20261018/HUMANLIKENESS_COMPARISON_REPORT.md",
+  "figures": 8,
+  "protocol_violations": 0,
+  "label_terminal_errors": 0,
+  "new_generation_calls": 0,
+  "source_hash_checks": "passed"
+}

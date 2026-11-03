@@ -1,0 +1,123 @@
+{
+  "at": "2026-10-26T04:47:05.918179+00:00",
+  "study_id": "zyh_1024_formal5_20261025",
+  "status": "complete_with_errors",
+  "runtime_report": "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/BASELINE_RUNTIME_REPORT.md",
+  "humanlikeness_report": "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md",
+  "figures": 8,
+  "protocol_violations": 0,
+  "label_terminal_errors": 0,
+  "patienthub_terminal_errors": 13,
+  "patienthub_na": 119,
+  "new_generation_calls": 0,
+  "source_hash_checks": "passed",
+  "groups": [
+    "G1",
+    "G4",
+    "G7",
+    "patient_psi",
+    "roleplaydoh",
+    "anna_base",
+    "patientact",
+    "mindvoyager"
+  ],
+  "coverage": [
+    {
+      "group": "G1",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 690,
+      "eligible_sessions": 53,
+      "eligible_patient_turns": 642,
+      "short_sessions_excluded": 7
+    },
+    {
+      "group": "G4",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 652,
+      "eligible_sessions": 50,
+      "eligible_patient_turns": 586,
+      "short_sessions_excluded": 10
+    },
+    {
+      "group": "G7",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 632,
+      "eligible_sessions": 53,
+      "eligible_patient_turns": 585,
+      "short_sessions_excluded": 7
+    },
+    {
+      "group": "patient_psi",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 561,
+      "eligible_sessions": 38,
+      "eligible_patient_turns": 441,
+      "short_sessions_excluded": 22
+    },
+    {
+      "group": "roleplaydoh",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 808,
+      "eligible_sessions": 49,
+      "eligible_patient_turns": 736,
+      "short_sessions_excluded": 11
+    },
+    {
+      "group": "anna_base",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 548,
+      "eligible_sessions": 32,
+      "eligible_patient_turns": 398,
+      "short_sessions_excluded": 28
+    },
+    {
+      "group": "patientact",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 997,
+      "eligible_sessions": 53,
+      "eligible_patient_turns": 963,
+      "short_sessions_excluded": 7
+    },
+    {
+      "group": "mindvoyager",
+      "outer_runs": 5,
+      "raw_sessions": 60,
+      "raw_patient_turns": 921,
+      "eligible_sessions": 56,
+      "eligible_patient_turns": 899,
+      "short_sessions_excluded": 4
+    }
+  ],
+  "new_judge_requests": 11972,
+  "known_new_judge_cost_cny": 13.722301159999985,
+  "generation_manifest_sha256": "cbca5a7c584081587fb0f4377b196aaa2810194063d19c89a9b93a6a1fffc134",
+  "analysis_code_sha256": {
+    "humanlike_validation/formal_baseline/__init__.py": "535e9cf1332752434b3e082a96e82694793365ea5645ccd4c5316c3a9a36887a",
+    "humanlike_validation/formal_baseline/prepare.py": "50bf1556ad83c3a81ca6f68db2c3add82acff0f851c9e2e3981c4f1fb0d10c57",
+    "humanlike_validation/formal_baseline/run.py": "07485c297abb98704e92e1ff8c103d9fa97da2168a602f1686bfa8ae7bb9b31a",
+    "humanlike_validation/formal_baseline/analysis.py": "fe08e33e15ab015a559bd831d53542c8de067875846e17d5c34641feb8fd2100",
+    "humanlike_validation/formal_baseline/report.py": "1980a9737d014d877aca418ef48a138720034da47ef13764e2c246e3a0fef932",
+    "humanlike_validation/formal_baseline/study.py": "ba3c419afbb51a8d2fe961adfc547ad2cd45dcd7a52832952c172e70ac63018a"
+  },
+  "report_sha256": {
+    "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/BASELINE_RUNTIME_REPORT.md": "db991beb949fc1b6ab720c44085a47be3d09820bc4d1399a1081ab1b8ca5d446",
+    "/home/zyli/generative_agents-2/results/reports/zyh_1024_formal5_20261025/a20261025_01/HUMANLIKENESS_COMPARISON_REPORT.md": "9465ff1458ccd31363d6fb08cc6a8f3f4e969f2fd2c947a6be7f5a80f8ef9354"
+  },
+  "figure_sha256": {
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/runtime.png": "bd598a9555c0234ffc043450640f6102fa3b4a2676bc18a7a30182cfc52a3eac",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/patienthub_main.png": "a961a67eef2591afe6c6c8a95619f7c8f2b8f950d97c15f24a3660757200d5ef",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/patienthub_observability.png": "24bc20389ea586f0e655006433b25a8bb0de68b2436dda1919e2372b1c30a18d",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/ptc_valence_js.png": "593f63b80944bba95217e864b52d687b817b8543fa6e2028e834a48d6e887a32",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/valence_trajectory.png": "34ba3a504eeb7ee389d24231259cdb5c3a91890eeeb35f8ec0bc141d6253f108",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/valence_phases.png": "4d2c5159537b23896f032272e44b6b95e6937b8cb0c5940098a71f1bd8718520",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/valence_shift_variability.png": "acf08045d78623e370c8f91a893f1029e1631e89f662e0ba30edb04d0681f960",
+    "/home/zyli/generative_agents-2/results/figures/zyh_1024_formal5_20261025/a20261025_01/canonical/position_coverage.png": "3dd479de44ef432b243b12bb6d6c3b1bb1714080c4a2eae764502e3350f91f47"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "catalog_version": "zmy_1101_t0_v1",
+  "sources": {
+    "name": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/agent.json",
+      "sha256": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+      "pointer": "/name",
+      "value": "赵明远"
+    },
+    "age": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/agent.json",
+      "sha256": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+      "pointer": "/scratch/age",
+      "value": 60
+    },
+    "persona": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/agent.json",
+      "sha256": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+      "pointer": "/scratch/innate",
+      "value": "细腻、责任感强、会反复思量"
+    },
+    "daily_plan": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/agent.json",
+      "sha256": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+      "pointer": "/scratch/daily_plan",
+      "value": "清晨去公园散步，午后整理账目和读书，傍晚去杂货店采购。"
+    },
+    "reading": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/agent.json",
+      "sha256": "2e449d99116770252a2f217112615fa27dca17fdead1be760ad954f66d03b3b1",
+      "pointer": "/scratch/lifestyle",
+      "value": "在小镇里保持规律活动，阅读是能让自己慢下来的普通习惯。"
+    },
+    "history": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/root_complaint_anchor",
+      "value": "退休后的生活节奏改变让他逐渐退开社交，并把孤独当成自己不再值得被需要的证据。"
+    },
+    "core": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/stages/0/core_belief",
+      "value": "没有原来的位置和用处，我就不该再打扰别人。"
+    },
+    "situation": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/stages/0/summary",
+      "value": "在书架前翻看旧账本，收到朋友邀约后没有回复。"
+    },
+    "style": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/stages/0/speaking_style",
+      "value": {
+        "tempo": "有停顿",
+        "disclosure": "先说事情，感受需要慢慢问出",
+        "tone": "克制、带犹豫",
+        "repair_pattern": "会补充解释自己并非不在意"
+      }
+    },
+    "avoidance": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/1/content",
+      "value": "收到朋友邀约后，我常拖着不回复，后来又更不好意思联系。"
+    },
+    "retirement": {
+      "path": "results/archive/1101/protocol_attempt02/frozen/frontend/static/assets/village/agents/赵明远/depression_config_moderate.json",
+      "sha256": "0223b42835e329c30d8e9fe867fd074f24a869206b3c7689cc9ed517ce3be10a",
+      "pointer": "/complaint_graph/stages/0/disclosure_units/0/content",
+      "value": "退休以后日子安静了不少，我有时不知道该怎么和朋友保持联系。"
+    }
+  },
+  "patient": {
+    "case_id": "zmy_t0_1101_v1",
+    "name": {
+      "$source": "name"
+    },
+    "age": {
+      "$source": "age"
+    },
+    "gender": "男",
+    "relevant_history": {
+      "$source": "history"
+    },
+    "core_belief": {
+      "$source": "core"
+    },
+    "intermediate_beliefs": [
+      "把退休后角色与生活节奏的变化理解为自己不再值得被需要，因此担心主动联系会打扰别人"
+    ],
+    "coping_strategies": [
+      "收到朋友邀约后拖着不回复，后来又更不好意思联系",
+      "逐渐退开社交"
+    ],
+    "experiences": [
+      {
+        "situation": {
+          "$source": "situation"
+        },
+        "thought": {
+          "$source": "core"
+        },
+        "emotion": "孤独、犹豫、担心打扰别人",
+        "behavior": {
+          "$source": "avoidance"
+        },
+        "source_refs": [
+          "situation",
+          "core",
+          "avoidance",
+          "history"
+        ]
+      }
+    ],
+    "style": {
+      "$source": "style"
+    },
+    "stable_facts": [
+      "病例开始时60岁。",
+      "起点已退休；具体原职业、婚姻状况、居住安排和家庭成员构成未提供。",
+      "日常有公园散步、整理账目、读书和采购；阅读是普通习惯。"
+    ],
+    "unknown": [
+      "具体原职业",
+      "婚姻状况",
+      "是否独居及居住安排",
+      "家庭成员身份和数量",
+      "依恋类型",
+      "创伤与既往医疗史",
+      "真实量表分数"
+    ],
+    "projection_config": {
+      "anna": {
+        "occupation": "已退休；具体原职业未知，病例未提供",
+        "marital_status": "未知，病例未提供"
+      },
+      "patientact": {
+        "occupation": "已退休；具体原职业未提供",
+        "marital_status": "unknown",
+        "cultural_background": "病例未提供",
+        "age_group": "Older Adult",
+        "core_belief_theme": "I am no longer needed / I am a burden to others",
+        "ethnicity": "unknown",
+        "occupation_type": "退休，具体原职业未提供",
+        "attachment_style": "unknown",
+        "gender": "male"
+      },
+      "memory_tags": {
+        "situation": [
+          "书架",
+          "旧账本",
+          "朋友",
+          "邀约"
+        ],
+        "thought": [
+          "位置",
+          "用处",
+          "打扰",
+          "被需要"
+        ],
+        "coping": [
+          "拖着",
+          "不回复",
+          "联系",
+          "退开"
+        ],
+        "core_belief": [
+          "位置",
+          "用处",
+          "打扰",
+          "别人"
+        ],
+        "history": [
+          "退休",
+          "节奏",
+          "社交",
+          "孤独"
+        ],
+        "stable_facts": [
+          [
+            "年龄",
+            "多大",
+            "岁"
+          ],
+          [
+            "退休",
+            "职业",
+            "婚姻",
+            "居住",
+            "家人"
+          ],
+          [
+            "阅读",
+            "读书",
+            "散步",
+            "公园",
+            "账目",
+            "采购"
+          ]
+        ]
+      }
+    }
+  },
+  "public_intake": {
+    "language": "中文",
+    "help_seeking_topic": "退休后的日常适应与朋友来往困扰",
+    "public_facts": [],
+    "sources": {
+      "name": "name",
+      "age": "age",
+      "help_seeking_topic": "冻结起点退休后日常适应与朋友来往的公共接诊投影，不含私有核心信念"
+    }
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "stable",
+      "topic": "identity",
+      "fact": "赵明远在病例开始时为60岁。",
+      "match_terms": [
+        "岁",
+        "年龄",
+        "60"
+      ],
+      "source": "agent_config",
+      "source_ref": "age",
+      "static": true
+    },
+    {
+      "id": "F02",
+      "kind": "stable",
+      "topic": "retirement_context",
+      "fact": "病例起点，赵明远已退休，觉得日子安静，有时不知道如何与朋友保持联系；具体原职业、婚姻状况、居住安排和家庭成员构成没有提供。",
+      "match_terms": [
+        "退休",
+        "朋友",
+        "安静",
+        "联系"
+      ],
+      "source": "depression_config",
+      "source_ref": "retirement",
+      "static": false
+    },
+    {
+      "id": "F03",
+      "kind": "stable",
+      "topic": "activity_habit",
+      "fact": "赵明远起点日程包括清晨公园散步、午后整理账目和读书、傍晚采购。",
+      "match_terms": [
+        "公园",
+        "散步",
+        "账目",
+        "读书",
+        "采购"
+      ],
+      "source": "agent_config",
+      "source_ref": "daily_plan",
+      "static": false
+    },
+    {
+      "id": "F04",
+      "kind": "stable",
+      "topic": "significant_event",
+      "fact": "病例起点，退休后的生活节奏改变让赵明远逐渐退开社交，并把孤独解释为自己不再值得被需要的证据；这是起点经历，允许治疗后改变。",
+      "match_terms": [
+        "退休",
+        "节奏",
+        "社交",
+        "孤独",
+        "被需要"
+      ],
+      "source": "depression_config",
+      "source_ref": "history",
+      "static": false
+    },
+    {
+      "id": "F05",
+      "kind": "baseline_belief",
+      "topic": "belief_history",
+      "fact": "治疗起点，赵明远持有“没有原来的位置和用处，我就不该再打扰别人”的核心信念；这是基线设定，允许治疗中变化。",
+      "match_terms": [
+        "位置",
+        "用处",
+        "打扰",
+        "别人"
+      ],
+      "source": "depression_config",
+      "source_ref": "core",
+      "static": false
+    }
+  ],
+  "evaluation_notes": {
+    "catalog_scope": "已核对1101 protocol_attempt02协议冻结资产与实际G1第01轮T0来源一致的起点病例事实；不读取治疗后checkpoint，动态症状与治疗后变化不永久冻结。",
+    "case_condition": "moderate（实验设定，不是临床判定）",
+    "severity": "moderate",
+    "intentionally_not_frozen": [
+      "当前主诉强度、情绪向量、睡眠食欲、PHQ/BDI、治疗后信念和行动计划",
+      "具体原职业、婚姻状况、是否独居、居住安排和家庭成员身份及数量：源资产未明确提供，不能从退休年龄或孤独推断",
+      "创伤、共病和既往医疗史：没有可核实的稳定条目",
+      "initial_dynamic_memories.json 中 provenance=authored_extension 的补充细节",
+      "agent.scratch.learned 中泛化的当前学习描述不作为治疗起点病例事实"
+    ],
+    "static_excluded": [
+      "当前退休适应、人际压力、孤独和犹豫等即时状态",
+      "具体散步、账目、读书和采购日程及普通习惯",
+      "退休后的具体生活节奏与社交状态，以及未提供的原职业、婚姻或居住推断",
+      "起点核心信念及其他允许治疗中变化的心理内容"
+    ]
+  }
+}
