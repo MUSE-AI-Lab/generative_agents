@@ -1,0 +1,983 @@
+{
+  "full_composition_blank_persona_rows": [
+    {
+      "method": "Eeyore",
+      "label": "positive",
+      "scope": "full",
+      "n": "",
+      "mean": "0.23526510666498082",
+      "sessions": "266",
+      "turns": "3796"
+    },
+    {
+      "method": "Eeyore",
+      "label": "negative",
+      "scope": "full",
+      "n": "",
+      "mean": "0.36157332745159665",
+      "sessions": "266",
+      "turns": "3796"
+    },
+    {
+      "method": "Eeyore",
+      "label": "neutral",
+      "scope": "full",
+      "n": "",
+      "mean": "0.40316156588342256",
+      "sessions": "266",
+      "turns": "3796"
+    },
+    {
+      "method": "HOPE",
+      "label": "positive",
+      "scope": "full",
+      "n": "",
+      "mean": "0.12983300427292263",
+      "sessions": "58",
+      "turns": "1079"
+    },
+    {
+      "method": "HOPE",
+      "label": "negative",
+      "scope": "full",
+      "n": "",
+      "mean": "0.29953056280755047",
+      "sessions": "58",
+      "turns": "1079"
+    },
+    {
+      "method": "HOPE",
+      "label": "neutral",
+      "scope": "full",
+      "n": "",
+      "mean": "0.5706364329195269",
+      "sessions": "58",
+      "turns": "1079"
+    }
+  ],
+  "neg_share_vs_ref": {
+    "周远航": {
+      "neg": 0.486492,
+      "pos": 0.033657,
+      "abs_dn": 0.124922,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.124922,
+      "delta_pos_neg_gap": 0.452835
+    },
+    "唐婉": {
+      "neg": 0.408886,
+      "pos": 0.068735,
+      "abs_dn": 0.047316,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.047316,
+      "delta_pos_neg_gap": 0.34015
+    },
+    "林若宁": {
+      "neg": 0.365119,
+      "pos": 0.049188,
+      "abs_dn": 0.003549,
+      "in_band_strict": true,
+      "in_band_shown3dp": true,
+      "delta_neg": 0.003549,
+      "delta_pos_neg_gap": 0.315931
+    },
+    "苏晴岚": {
+      "neg": 0.5176,
+      "pos": 0.037557,
+      "abs_dn": 0.15603,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.15603,
+      "delta_pos_neg_gap": 0.480043
+    },
+    "许芳华": {
+      "neg": 0.375623,
+      "pos": 0.098809,
+      "abs_dn": 0.014053,
+      "in_band_strict": true,
+      "in_band_shown3dp": true,
+      "delta_neg": 0.014053,
+      "delta_pos_neg_gap": 0.276814
+    },
+    "赵明远": {
+      "neg": 0.411985,
+      "pos": 0.049206,
+      "abs_dn": 0.050415,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.050415,
+      "delta_pos_neg_gap": 0.362779
+    },
+    "陈屿": {
+      "neg": 0.436891,
+      "pos": 0.043751,
+      "abs_dn": 0.075321,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.075321,
+      "delta_pos_neg_gap": 0.39314
+    },
+    "顾晨": {
+      "neg": 0.377041,
+      "pos": 0.07186,
+      "abs_dn": 0.015471,
+      "in_band_strict": false,
+      "in_band_shown3dp": false,
+      "delta_neg": 0.015471,
+      "delta_pos_neg_gap": 0.305182
+    }
+  },
+  "inband_strict_count": 2,
+  "inband_strict_personas": [
+    "林若宁",
+    "许芳华"
+  ],
+  "inband_shown3dp_count": 2,
+  "inband_shown3dp_personas": [
+    "林若宁",
+    "许芳华"
+  ],
+  "reference_sensitivity_sample": [
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G1",
+      "method": "G1",
+      "window": "turn1_8_js",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.01854080272873277",
+      "sd": "0.04219073611420515",
+      "median": "-0.04166398760098919",
+      "min": "-0.05697687459314249",
+      "max": "0.027911306794803997"
+    },
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G1",
+      "method": "G1",
+      "window": "turn9_16_js_observed",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.0876765796088348",
+      "sd": "0.028452126403356624",
+      "median": "-0.0875643254758251",
+      "min": "-0.13178738202917262",
+      "max": "-0.062287533526109384"
+    },
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G1",
+      "method": "G1",
+      "window": "full_js",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.09293962917208336",
+      "sd": "0.02979352326998228",
+      "median": "-0.10389411550317003",
+      "min": "-0.12463406642223504",
+      "max": "-0.05807080732155151"
+    },
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G4",
+      "method": "G4",
+      "window": "turn1_8_js",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.015445074255224539",
+      "sd": "0.024477048039231238",
+      "median": "-0.023643623014686782",
+      "min": "-0.03967476483603477",
+      "max": "0.01190272527614919"
+    },
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G4",
+      "method": "G4",
+      "window": "turn9_16_js_observed",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.07163416592165539",
+      "sd": "0.023421371834682177",
+      "median": "-0.05856851670481522",
+      "min": "-0.1026041778910074",
+      "max": "-0.051325424325044666"
+    },
+    {
+      "case_code": "0929",
+      "batch": "0929",
+      "persona": "林若宁",
+      "study_id": "formal5_20261019",
+      "group": "G4",
+      "method": "G4",
+      "window": "full_js",
+      "difference": "HOPE_minus_Eeyore",
+      "planned_runs": "5",
+      "n": "5",
+      "mean": "-0.0976898137357752",
+      "sd": "0.025865246730718845",
+      "median": "-0.10552367038055191",
+      "min": "-0.12669320369614145",
+      "max": "-0.059649370368302035"
+    }
+  ],
+  "reference_sensitivity_rows": 192,
+  "imcs_per_persona": {
+    "周远航": 11.494,
+    "唐婉": 12.431,
+    "林若宁": 13.078,
+    "苏晴岚": 9.055,
+    "许芳华": 10.167,
+    "赵明远": 9.945,
+    "陈屿": 13.949,
+    "顾晨": 11.942
+  },
+  "imcs_min": 9.0551,
+  "imcs_max": 13.9489,
+  "imcs_n_persona": 8,
+  "apes_scored_sessions_per_persona": {
+    "周远航": "51",
+    "唐婉": "51",
+    "林若宁": "51",
+    "苏晴岚": "42",
+    "许芳华": "47",
+    "赵明远": "45",
+    "陈屿": "24",
+    "顾晨": "36"
+  },
+  "apes_scored_sum": 347,
+  "apes_g1_coded_n": {
+    "林若宁": "51",
+    "周远航": "51",
+    "许芳华": "47",
+    "赵明远": "45",
+    "苏晴岚": "42",
+    "陈屿": "24",
+    "顾晨": "36",
+    "唐婉": "51"
+  },
+  "apes_g1_coded_sum": 347,
+  "apes_g1_mean_per_persona": {
+    "林若宁": 4.0811,
+    "周远航": 4.0455,
+    "许芳华": 3.8684,
+    "赵明远": 3.981,
+    "苏晴岚": 4.0227,
+    "陈屿": 3.963,
+    "顾晨": 4.1193,
+    "唐婉": 4.1835
+  },
+  "apes_method_summary": {
+    "林若宁|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "51",
+      "mean": 4.0811
+    },
+    "林若宁|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "57",
+      "mean": 4.0126
+    },
+    "林若宁|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "51",
+      "mean": 3.9479
+    },
+    "林若宁|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "53",
+      "mean": 3.8715
+    },
+    "林若宁|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "57",
+      "mean": 3.8289
+    },
+    "林若宁|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "46",
+      "mean": 1.9976
+    },
+    "周远航|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "51",
+      "mean": 4.0455
+    },
+    "周远航|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "53",
+      "mean": 3.6885
+    },
+    "周远航|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "23",
+      "mean": 2.4751
+    },
+    "周远航|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "57",
+      "mean": 3.6797
+    },
+    "周远航|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 3.9702
+    },
+    "周远航|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "53",
+      "mean": 3.9197
+    },
+    "许芳华|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "47",
+      "mean": 3.8684
+    },
+    "许芳华|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "58",
+      "mean": 3.9034
+    },
+    "许芳华|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "34",
+      "mean": 2.4817
+    },
+    "许芳华|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "56",
+      "mean": 3.674
+    },
+    "许芳华|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "58",
+      "mean": 4.0865
+    },
+    "许芳华|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "53",
+      "mean": 4.0397
+    },
+    "赵明远|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "57",
+      "mean": 3.8638
+    },
+    "赵明远|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "42",
+      "mean": 2.1674
+    },
+    "赵明远|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "53",
+      "mean": 4.0115
+    },
+    "赵明远|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 4.0484
+    },
+    "赵明远|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "45",
+      "mean": 3.981
+    },
+    "赵明远|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "55",
+      "mean": 3.7604
+    },
+    "苏晴岚|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "55",
+      "mean": 4.0321
+    },
+    "苏晴岚|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "42",
+      "mean": 4.0227
+    },
+    "苏晴岚|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "55",
+      "mean": 3.6963
+    },
+    "苏晴岚|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "37",
+      "mean": 3.7505
+    },
+    "苏晴岚|patientact": {
+      "n_scored_runs": "4",
+      "valid_sessions": "14",
+      "mean": 2.1917
+    },
+    "苏晴岚|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "51",
+      "mean": 4.0499
+    },
+    "陈屿|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "55",
+      "mean": 3.5635
+    },
+    "陈屿|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "28",
+      "mean": 2.6704
+    },
+    "陈屿|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "24",
+      "mean": 3.963
+    },
+    "陈屿|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "55",
+      "mean": 3.7353
+    },
+    "陈屿|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "46",
+      "mean": 3.5406
+    },
+    "陈屿|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 3.9384
+    },
+    "顾晨|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "58",
+      "mean": 3.8681
+    },
+    "顾晨|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "40",
+      "mean": 3.0159
+    },
+    "顾晨|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "36",
+      "mean": 4.1193
+    },
+    "顾晨|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "48",
+      "mean": 3.9564
+    },
+    "顾晨|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "58",
+      "mean": 3.8498
+    },
+    "顾晨|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 3.975
+    },
+    "唐婉|roleplaydoh": {
+      "n_scored_runs": "5",
+      "valid_sessions": "57",
+      "mean": 3.7956
+    },
+    "唐婉|patientact": {
+      "n_scored_runs": "5",
+      "valid_sessions": "47",
+      "mean": 3.3514
+    },
+    "唐婉|G1": {
+      "n_scored_runs": "5",
+      "valid_sessions": "51",
+      "mean": 4.1835
+    },
+    "唐婉|patient_psi": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 3.9912
+    },
+    "唐婉|mindvoyager": {
+      "n_scored_runs": "5",
+      "valid_sessions": "52",
+      "mean": 3.9586
+    },
+    "唐婉|anna_base": {
+      "n_scored_runs": "5",
+      "valid_sessions": "54",
+      "mean": 4.0396
+    }
+  },
+  "judge_agreement_two_values": {
+    "primary_repeat_on_triple": {
+      "same": 478,
+      "n": 512,
+      "pct": 93.36
+    },
+    "cross_judge_on_triple": {
+      "same": 338,
+      "n": 512,
+      "pct": 66.02
+    }
+  },
+  "judge_agreement_cells": 176,
+  "judge_triple_common_values": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "position_coverage": {
+    "methods": [
+      "AnnaAgent-base",
+      "G1",
+      "G4",
+      "G7",
+      "MindVoyager",
+      "Patient-Ψ",
+      "PatientAct",
+      "RoleplayDoh"
+    ],
+    "n_methods": 8,
+    "turns": 16,
+    "cells_per_persona": 128,
+    "total_rows": 1024
+  },
+  "coverage_grid": {
+    "rows": 48,
+    "personas": 8,
+    "methods": [
+      "G1",
+      "anna_base",
+      "mindvoyager",
+      "patient_psi",
+      "patientact",
+      "roleplaydoh"
+    ],
+    "cells": 48
+  },
+  "coverage_sum_analyzable_G1": 436,
+  "coverage_sum_analyzable_all": 2528,
+  "total_runs": 320,
+  "runs_per_persona": {
+    "周远航": 40,
+    "唐婉": 40,
+    "林若宁": 40,
+    "苏晴岚": 40,
+    "许芳华": 40,
+    "赵明远": 40,
+    "陈屿": 40,
+    "顾晨": 40
+  },
+  "personas_8": [
+    "周远航",
+    "唐婉",
+    "林若宁",
+    "苏晴岚",
+    "许芳华",
+    "赵明远",
+    "陈屿",
+    "顾晨"
+  ],
+  "unique_run_trigger_sessions": 2240,
+  "triggers": [
+    "T0",
+    "session_10",
+    "session_12",
+    "session_2",
+    "session_4",
+    "session_6",
+    "session_8"
+  ],
+  "execution_totals": {
+    "statuses": {
+      "old_parent": {
+        "phase": "full",
+        "status": "finished_with_unavailable_components",
+        "counts": {
+          "ok": 1447,
+          "na": 1
+        },
+        "new_tasks_this_command": 1424,
+        "tasks_materialized": 1448,
+        "tasks_finished": 1448,
+        "cross_model_status": "not_completed_single_model_fallback",
+        "ledger": {
+          "calls_reserved": 1449,
+          "calls_with_response": 1449,
+          "retry_attempts": 1,
+          "tokens_observed": 6949871,
+          "tokens_committed": 6949871,
+          "unknown_usage_calls": 0,
+          "known_estimated_cost_cny": 11.031664520000005,
+          "unknown_cost_calls": 0
+        },
+        "dependency_failures": [
+          {
+            "task_id": "C.imcs_narrative.8d3847e0c1d3ade976c7355f",
+            "kind": "imcs_narrative",
+            "status": "na",
+            "reason": null
+          }
+        ],
+        "missing_successful_substeps": [],
+        "smoke_parsers_passed": true,
+        "requested_secondary_status": "not_completed_single_model_fallback",
+        "semantic_dependency_failures_retained": true,
+        "updated_at": "2026-11-09T03:31:14.535281+00:00",
+        "mock": false
+      },
+      "old_local": {
+        "status": "finished",
+        "phase": "full",
+        "counts": {
+          "ok": 177
+        },
+        "by_module_kind": {
+          "A.pairwise": {
+            "ok": 48
+          },
+          "A.patienthub": {
+            "ok": 36
+          },
+          "A.ptc": {
+            "ok": 12
+          },
+          "A.valence": {
+            "ok": 12
+          },
+          "A.variant_review": {
+            "ok": 48
+          },
+          "D.translation_disagreement": {
+            "ok": 9
+          },
+          "D.translation_review": {
+            "ok": 12
+          }
+        },
+        "tasks_total": 177,
+        "tasks_finished": 177,
+        "pending_tasks": 0,
+        "ledger": {
+          "calls_reserved": 177,
+          "calls_with_response": 177,
+          "retry_attempts": 0,
+          "tokens_observed": 861158,
+          "tokens_committed": 861158,
+          "unknown_usage_calls": 0,
+          "known_estimated_cost_cny": 0,
+          "unknown_cost_calls": 177
+        },
+        "cumulative_parent_and_local": {
+          "calls_reserved": 1626,
+          "tokens_observed": 7811029,
+          "tokens_committed": 7811029
+        },
+        "parent_unchanged": true,
+        "new_deepseek_requests": 0,
+        "local_compute_cost": "unpriced_local_compute",
+        "updated_at": "2026-11-09T06:08:42.167512+00:00",
+        "identity_halts": {}
+      },
+      "middle_parent": {
+        "phase": "full",
+        "status": "finished",
+        "counts": {
+          "ok": 1601
+        },
+        "tasks_materialized": 1601,
+        "tasks_finished": 1601,
+        "pending_tasks": 0,
+        "reference_tasks_reused": 383,
+        "reference_new_requests": 0,
+        "ledger": {
+          "calls_reserved": 1609,
+          "calls_with_response": 1601,
+          "retry_attempts": 8,
+          "tokens_observed": 10968218,
+          "tokens_committed": 11168862,
+          "unknown_usage_calls": 8,
+          "known_estimated_cost_cny": 17.121067920000023,
+          "unknown_cost_calls": 8
+        },
+        "cross_model_status": "separate_local_child_pending",
+        "dependency_failures": [],
+        "missing_successful_substeps": [],
+        "identity_halts": {},
+        "semantic_dependency_failures_retained": true,
+        "updated_at": "2026-11-10T09:07:45.492551+00:00"
+      },
+      "middle_local": {
+        "status": "finished",
+        "phase": "full",
+        "counts": {
+          "ok": 234
+        },
+        "by_module_kind": {
+          "A.pairwise": {
+            "ok": 72
+          },
+          "A.patienthub": {
+            "ok": 54
+          },
+          "A.ptc": {
+            "ok": 18
+          },
+          "A.valence": {
+            "ok": 18
+          },
+          "A.variant_review": {
+            "ok": 72
+          }
+        },
+        "tasks_total": 234,
+        "tasks_finished": 234,
+        "pending_tasks": 0,
+        "ledger": {
+          "calls_reserved": 234,
+          "calls_with_response": 234,
+          "retry_attempts": 0,
+          "tokens_observed": 1544657,
+          "tokens_committed": 1544657,
+          "unknown_usage_calls": 0,
+          "known_estimated_cost_cny": 0,
+          "unknown_cost_calls": 234
+        },
+        "cumulative_parent_and_local": {
+          "calls_reserved": 1843,
+          "tokens_observed": 12512875,
+          "tokens_committed": 12713519
+        },
+        "parent_unchanged": true,
+        "new_deepseek_requests": 0,
+        "local_compute_cost": "unpriced_local_compute",
+        "updated_at": "2026-11-10T09:41:36.880766+00:00",
+        "identity_halts": {}
+      },
+      "new_parent": {
+        "phase": "full",
+        "status": "finished_with_unavailable_components",
+        "counts": {
+          "ok": 1597,
+          "na": 1
+        },
+        "tasks_materialized": 1598,
+        "tasks_finished": 1598,
+        "pending_tasks": 0,
+        "reference_tasks_reused": 383,
+        "reference_new_requests": 0,
+        "ledger": {
+          "calls_reserved": 1602,
+          "calls_with_response": 1602,
+          "retry_attempts": 4,
+          "tokens_observed": 11510875,
+          "tokens_committed": 11510875,
+          "unknown_usage_calls": 0,
+          "known_estimated_cost_cny": 9.237472580000002,
+          "unknown_cost_calls": 0
+        },
+        "cross_model_status": "separate_local_child_pending",
+        "dependency_failures": [
+          {
+            "task_id": "C.imcs_narrative.5d96c38d039b0a260e786373",
+            "kind": "imcs_narrative",
+            "status": "na",
+            "reason": null
+          }
+        ],
+        "missing_successful_substeps": [],
+        "identity_halts": {},
+        "semantic_dependency_failures_retained": true,
+        "updated_at": "2026-11-10T14:11:26.329776+00:00"
+      },
+      "new_local": {
+        "status": "finished",
+        "phase": "full",
+        "counts": {
+          "ok": 234
+        },
+        "by_module_kind": {
+          "A.pairwise": {
+            "ok": 72
+          },
+          "A.patienthub": {
+            "ok": 54
+          },
+          "A.ptc": {
+            "ok": 18
+          },
+          "A.valence": {
+            "ok": 18
+          },
+          "A.variant_review": {
+            "ok": 72
+          }
+        },
+        "tasks_total": 234,
+        "tasks_finished": 234,
+        "pending_tasks": 0,
+        "ledger": {
+          "calls_reserved": 234,
+          "calls_with_response": 234,
+          "retry_attempts": 0,
+          "tokens_observed": 1547455,
+          "tokens_committed": 1547455,
+          "unknown_usage_calls": 0,
+          "known_estimated_cost_cny": 0,
+          "unknown_cost_calls": 234
+        },
+        "cumulative_parent_and_local": {
+          "calls_reserved": 1836,
+          "tokens_observed": 13058330,
+          "tokens_committed": 13058330
+        },
+        "parent_unchanged": true,
+        "new_deepseek_requests": 0,
+        "local_compute_cost": "unpriced_local_compute",
+        "updated_at": "2026-11-10T16:45:38.286418+00:00",
+        "identity_halts": {}
+      }
+    },
+    "ledgers": {
+      "old_parent": {
+        "calls_reserved": 1449,
+        "calls_with_response": 1449,
+        "retry_attempts": 1,
+        "tokens_observed": 6949871,
+        "tokens_committed": 6949871,
+        "unknown_usage_calls": 0,
+        "known_estimated_cost_cny": 11.031664520000005,
+        "unknown_cost_calls": 0
+      },
+      "old_local": {
+        "calls_reserved": 177,
+        "calls_with_response": 177,
+        "retry_attempts": 0,
+        "tokens_observed": 861158,
+        "tokens_committed": 861158,
+        "unknown_usage_calls": 0,
+        "known_estimated_cost_cny": 0,
+        "unknown_cost_calls": 177
+      },
+      "middle_parent": {
+        "calls_reserved": 1609,
+        "calls_with_response": 1601,
+        "retry_attempts": 8,
+        "tokens_observed": 10968218,
+        "tokens_committed": 11168862,
+        "unknown_usage_calls": 8,
+        "known_estimated_cost_cny": 17.121067920000023,
+        "unknown_cost_calls": 8
+      },
+      "middle_local": {
+        "calls_reserved": 234,
+        "calls_with_response": 234,
+        "retry_attempts": 0,
+        "tokens_observed": 1544657,
+        "tokens_committed": 1544657,
+        "unknown_usage_calls": 0,
+        "known_estimated_cost_cny": 0,
+        "unknown_cost_calls": 234
+      },
+      "new_parent": {
+        "calls_reserved": 1602,
+        "calls_with_response": 1602,
+        "retry_attempts": 4,
+        "tokens_observed": 11510875,
+        "tokens_committed": 11510875,
+        "unknown_usage_calls": 0,
+        "known_estimated_cost_cny": 9.237472580000002,
+        "unknown_cost_calls": 0
+      },
+      "new_local": {
+        "calls_reserved": 234,
+        "calls_with_response": 234,
+        "retry_attempts": 0,
+        "tokens_observed": 1547455,
+        "tokens_committed": 1547455,
+        "unknown_usage_calls": 0,
+        "known_estimated_cost_cny": 0,
+        "unknown_cost_calls": 234
+      }
+    },
+    "scope": {
+      "archives": [
+        "0929",
+        "1024",
+        "1105_cy",
+        "1105_gc",
+        "1105_tw",
+        "1025_xfh",
+        "1101_sql",
+        "1101_zmy"
+      ],
+      "sessions": 2880,
+      "reference_fragments": 266,
+      "new_independent_samples_from_judges_or_translations": 0,
+      "pooling_policy": "persona-stratified; no pooled clinical-population inference"
+    },
+    "observed_model_identities": {
+      "old_parent": {
+        "model": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+      },
+      "old_local": {
+        "model": "qwen3-8b-vllm",
+        "system_fingerprint": "vllm-0.29.0-c8cb91f6"
+      },
+      "middle_parent": {
+        "model": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+      },
+      "middle_local": {
+        "model": "qwen3-8b-vllm",
+        "system_fingerprint": "vllm-0.29.0-c8cb91f6"
+      },
+      "new_parent": {
+        "model": "deepseek-flash",
+        "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+      },
+      "new_local": {
+        "model": "qwen3-8b-vllm",
+        "system_fingerprint": "vllm-0.29.0-c8cb91f6"
+      }
+    },
+    "shared_reference_D_tasks": 383,
+    "shared_Qwen_D_tasks": 21,
+    "shared_reference_fragments": 266,
+    "shared_references_counted_once": true
+  },
+  "ptc_composition_rows": 96,
+  "oe_order_rows": 55,
+  "oe_reversals_total": 290,
+  "rf_rows": 48,
+  "ptc_distance_rows": 96,
+  "g1_ptc_sqrtjs_range": [
+    0.4005,
+    0.4532
+  ]
+}

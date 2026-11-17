@@ -1,0 +1,1496 @@
+{
+ "emotion_composition": {
+  "rows": 198,
+  "g1_by_persona": {
+   "林若宁": {
+    "positive": {
+     "mean": 0.049187890812890815,
+     "n": 5.0,
+     "sessions": 52.0,
+     "turns": 604.0
+    },
+    "negative": {
+     "mean": 0.36511861464415646,
+     "n": 5.0,
+     "sessions": 52.0,
+     "turns": 604.0
+    },
+    "neutral": {
+     "mean": 0.5856934945429527,
+     "n": 5.0,
+     "sessions": 52.0,
+     "turns": 604.0
+    }
+   },
+   "周远航": {
+    "positive": {
+     "mean": 0.03365715597533779,
+     "n": 5.0,
+     "sessions": 53.0,
+     "turns": 642.0
+    },
+    "negative": {
+     "mean": 0.48649191637708383,
+     "n": 5.0,
+     "sessions": 53.0,
+     "turns": 642.0
+    },
+    "neutral": {
+     "mean": 0.47985092764757836,
+     "n": 5.0,
+     "sessions": 53.0,
+     "turns": 642.0
+    }
+   },
+   "许芳华": {
+    "positive": {
+     "mean": 0.09880934301388847,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 640.0
+    },
+    "negative": {
+     "mean": 0.3756231610579437,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 640.0
+    },
+    "neutral": {
+     "mean": 0.5255674959281679,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 640.0
+    }
+   },
+   "赵明远": {
+    "positive": {
+     "mean": 0.049205994045566234,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 699.0
+    },
+    "negative": {
+     "mean": 0.411984819375827,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 699.0
+    },
+    "neutral": {
+     "mean": 0.5388091865786068,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 699.0
+    }
+   },
+   "苏晴岚": {
+    "positive": {
+     "mean": 0.0375573447203056,
+     "n": 5.0,
+     "sessions": 54.0,
+     "turns": 699.0
+    },
+    "negative": {
+     "mean": 0.5176001338150951,
+     "n": 5.0,
+     "sessions": 54.0,
+     "turns": 699.0
+    },
+    "neutral": {
+     "mean": 0.44484252146459935,
+     "n": 5.0,
+     "sessions": 54.0,
+     "turns": 699.0
+    }
+   },
+   "陈屿": {
+    "positive": {
+     "mean": 0.04375092710319983,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 647.0
+    },
+    "negative": {
+     "mean": 0.43689082276343955,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 647.0
+    },
+    "neutral": {
+     "mean": 0.5193582501333606,
+     "n": 5.0,
+     "sessions": 57.0,
+     "turns": 647.0
+    }
+   },
+   "顾晨": {
+    "positive": {
+     "mean": 0.07185952228599288,
+     "n": 5.0,
+     "sessions": 51.0,
+     "turns": 589.0
+    },
+    "negative": {
+     "mean": 0.3770414732326497,
+     "n": 5.0,
+     "sessions": 51.0,
+     "turns": 589.0
+    },
+    "neutral": {
+     "mean": 0.5510990044813574,
+     "n": 5.0,
+     "sessions": 51.0,
+     "turns": 589.0
+    }
+   },
+   "唐婉": {
+    "positive": {
+     "mean": 0.06873534714443805,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 611.0
+    },
+    "negative": {
+     "mean": 0.4088855829998878,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 611.0
+    },
+    "neutral": {
+     "mean": 0.5223790698556742,
+     "n": 5.0,
+     "sessions": 56.0,
+     "turns": 611.0
+    }
+   }
+  },
+  "reference": {
+   "Eeyore": {
+    "positive": 0.23526510666498082,
+    "negative": 0.36157332745159665,
+    "neutral": 0.40316156588342256
+   },
+   "HOPE": {
+    "positive": 0.12983300427292263,
+    "negative": 0.29953056280755047,
+    "neutral": 0.5706364329195269
+   }
+  },
+  "baseline_neg_range": {
+   "patient_psi": {
+    "min": 0.4800442098689556,
+    "max": 0.5947581298850363
+   },
+   "roleplaydoh": {
+    "min": 0.7286347109043495,
+    "max": 0.8297832438008951
+   },
+   "anna_base": {
+    "min": 0.5205215715850452,
+    "max": 0.5835237064954205
+   },
+   "patientact": {
+    "min": 0.1744430770123037,
+    "max": 0.4838149061288326
+   },
+   "mindvoyager": {
+    "min": 0.48943982814425785,
+    "max": 0.5870555827225268
+   },
+   "_ALL": {
+    "min": 0.1744430770123037,
+    "max": 0.8297832438008951
+   }
+  }
+ },
+ "emotion_deltas": {
+  "rows": 1716,
+  "g1_by_persona": {
+   "林若宁": {
+    "delta_positive": {
+     "mean": -0.032777777777777774,
+     "sd": 0.06519999466726001,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.2256962481962482,
+     "sd": 0.0903270653110222,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.1929184704184704,
+     "sd": 0.08363079200191774,
+     "n": 5.0
+    }
+   },
+   "周远航": {
+    "delta_positive": {
+     "mean": 0.027759018759018757,
+     "sd": 0.03677402814381665,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.19552236652236654,
+     "sd": 0.11575411745816161,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.22328138528138528,
+     "sd": 0.1221402282973451,
+     "n": 5.0
+    }
+   },
+   "许芳华": {
+    "delta_positive": {
+     "mean": -0.045732323232323235,
+     "sd": 0.10264221198540595,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.2356096681096681,
+     "sd": 0.09349858644841359,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.18987734487734487,
+     "sd": 0.13185660985339856,
+     "n": 5.0
+    }
+   },
+   "赵明远": {
+    "delta_positive": {
+     "mean": 0.05419191919191919,
+     "sd": 0.03948997617812813,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.15638888888888888,
+     "sd": 0.0718685937022473,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.2105808080808081,
+     "sd": 0.0775535433524593,
+     "n": 5.0
+    }
+   },
+   "苏晴岚": {
+    "delta_positive": {
+     "mean": -0.03802188552188552,
+     "sd": 0.04731504243591459,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.19252645502645505,
+     "sd": 0.12506832290119652,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.1545045695045695,
+     "sd": 0.10630179481243271,
+     "n": 5.0
+    }
+   },
+   "陈屿": {
+    "delta_positive": {
+     "mean": -0.0252020202020202,
+     "sd": 0.08328174099295764,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.129498556998557,
+     "sd": 0.08384845909611895,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.1042965367965368,
+     "sd": 0.14147997936394244,
+     "n": 5.0
+    }
+   },
+   "顾晨": {
+    "delta_positive": {
+     "mean": 0.005555555555555553,
+     "sd": 0.10078472963894412,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.2739814814814815,
+     "sd": 0.16515325356387445,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.27953703703703703,
+     "sd": 0.1738433634200024,
+     "n": 5.0
+    }
+   },
+   "唐婉": {
+    "delta_positive": {
+     "mean": -0.025984848484848486,
+     "sd": 0.03248980517111694,
+     "n": 5.0
+    },
+    "delta_neutral": {
+     "mean": 0.27206060606060606,
+     "sd": 0.13935535716232733,
+     "n": 5.0
+    },
+    "delta_negative": {
+     "mean": -0.2460757575757576,
+     "sd": 0.15019483825968546,
+     "n": 5.0
+    }
+   }
+  },
+  "reference": {
+   "Eeyore": {
+    "delta_positive": 0.3841677939118231,
+    "delta_neutral": -0.05471409855808352,
+    "delta_negative": -0.3294536953537396
+   },
+   "HOPE": {
+    "delta_positive": 0.09879765124440582,
+    "delta_neutral": -0.01612896203413445,
+    "delta_negative": -0.08266868921027136
+   }
+  }
+ },
+ "emotion_band": {
+  "reference_neg": 0.36157332745159665,
+  "threshold": 0.015,
+  "in_band": [
+   {
+    "persona": "林若宁",
+    "neg": 0.36511861464415646,
+    "delta": 0.0035
+   },
+   {
+    "persona": "许芳华",
+    "neg": 0.3756231610579437,
+    "delta": 0.014
+   }
+  ],
+  "edge": [
+   {
+    "persona": "顾晨",
+    "neg": 0.3770414732326497,
+    "delta": 0.0155
+   },
+   {
+    "persona": "唐婉",
+    "neg": 0.4088855829998878,
+    "delta": 0.0473
+   }
+  ],
+  "out": [
+   {
+    "persona": "周远航",
+    "neg": 0.48649191637708383,
+    "delta": 0.1249
+   },
+   {
+    "persona": "赵明远",
+    "neg": 0.411984819375827,
+    "delta": 0.0504
+   },
+   {
+    "persona": "苏晴岚",
+    "neg": 0.5176001338150951,
+    "delta": 0.156
+   },
+   {
+    "persona": "陈屿",
+    "neg": 0.43689082276343955,
+    "delta": 0.0753
+   }
+  ]
+ },
+ "g1_per_persona": {
+  "林若宁": {
+   "ptc_early_eeyore_js": 0.5102236221484494,
+   "valence_early_eeyore_js": 0.22665004073909553,
+   "emotion_transition_rate": 0.38180897131719377,
+   "patienthub_naturalness": 4.616666666666666,
+   "imcs_overall_salience_percent": 13.077692854322066,
+   "apes_level": 4.081109736824023,
+   "apes_rank": 1.0,
+   "apes_scored_sessions": 51.0
+  },
+  "周远航": {
+   "ptc_early_eeyore_js": 0.4400375764970878,
+   "valence_early_eeyore_js": 0.2286146910444354,
+   "emotion_transition_rate": 0.417856876817192,
+   "patienthub_naturalness": 4.416666666666666,
+   "imcs_overall_salience_percent": 11.494375565956416,
+   "apes_level": 4.045486334653001,
+   "apes_rank": 1.0,
+   "apes_scored_sessions": 51.0
+  },
+  "许芳华": {
+   "ptc_early_eeyore_js": 0.48294990260656717,
+   "valence_early_eeyore_js": 0.17610830392223126,
+   "emotion_transition_rate": 0.47467544148868257,
+   "patienthub_naturalness": 4.516666666666667,
+   "imcs_overall_salience_percent": 10.166729960652692,
+   "apes_level": 3.868376541387905,
+   "apes_rank": 4.0,
+   "apes_scored_sessions": 47.0
+  },
+  "赵明远": {
+   "ptc_early_eeyore_js": 0.45022867178970494,
+   "valence_early_eeyore_js": 0.206284457182533,
+   "emotion_transition_rate": 0.4044796763446496,
+   "patienthub_naturalness": 4.366666666666667,
+   "imcs_overall_salience_percent": 9.944653915416714,
+   "apes_level": 3.9810092331910516,
+   "apes_rank": 3.0,
+   "apes_scored_sessions": 45.0
+  },
+  "苏晴岚": {
+   "ptc_early_eeyore_js": 0.46485493890731383,
+   "valence_early_eeyore_js": 0.20102081600647784,
+   "emotion_transition_rate": 0.3407687558603757,
+   "patienthub_naturalness": 4.1499999999999995,
+   "imcs_overall_salience_percent": 9.05514902452947,
+   "apes_level": 4.02271861607891,
+   "apes_rank": 3.0,
+   "apes_scored_sessions": 42.0
+  },
+  "陈屿": {
+   "ptc_early_eeyore_js": 0.48802785768627804,
+   "valence_early_eeyore_js": 0.22354321720477724,
+   "emotion_transition_rate": 0.41501236088134486,
+   "patienthub_naturalness": 4.133333333333334,
+   "imcs_overall_salience_percent": 13.948896355422907,
+   "apes_level": 3.962973544973545,
+   "apes_rank": 1.0,
+   "apes_scored_sessions": 24.0
+  },
+  "顾晨": {
+   "ptc_early_eeyore_js": 0.5083411022519199,
+   "valence_early_eeyore_js": 0.21243560646599446,
+   "emotion_transition_rate": 0.3706012820837382,
+   "patienthub_naturalness": 4.216666666666667,
+   "imcs_overall_salience_percent": 11.941953616460715,
+   "apes_level": 4.119259853436324,
+   "apes_rank": 1.0,
+   "apes_scored_sessions": 36.0
+  },
+  "唐婉": {
+   "ptc_early_eeyore_js": 0.5024080794149526,
+   "valence_early_eeyore_js": 0.18352129072627452,
+   "emotion_transition_rate": 0.42081304618336707,
+   "patienthub_naturalness": 4.2333333333333325,
+   "imcs_overall_salience_percent": 12.431361042284472,
+   "apes_level": 4.183480824730824,
+   "apes_rank": 1.0,
+   "apes_scored_sessions": 51.0
+  }
+ },
+ "valence_js_summary": {
+  "min": 0.17610830392223126,
+  "max": 0.2286146910444354,
+  "ranking_asc": [
+   [
+    "许芳华",
+    0.17610830392223126
+   ],
+   [
+    "唐婉",
+    0.18352129072627452
+   ],
+   [
+    "苏晴岚",
+    0.20102081600647784
+   ],
+   [
+    "赵明远",
+    0.206284457182533
+   ],
+   [
+    "顾晨",
+    0.21243560646599446
+   ],
+   [
+    "陈屿",
+    0.22354321720477724
+   ],
+   [
+    "林若宁",
+    0.22665004073909553
+   ],
+   [
+    "周远航",
+    0.2286146910444354
+   ]
+  ]
+ },
+ "patienthub": {
+  "rows": 576,
+  "total_records": 34560,
+  "ok": 33876,
+  "na": 616,
+  "error": 68,
+  "not_evaluated": 0,
+  "factual_consistency_g1": {
+   "林若宁": {
+    "mean": 4.955555555555556,
+    "ok": 46,
+    "na": 14,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.7666666666666667,
+    "mean_factual_coverage": 0.45
+   },
+   "周远航": {
+    "mean": 4.341060606060606,
+    "ok": 43,
+    "na": 12,
+    "error": 5,
+    "sessions": 60,
+    "observable_session_fraction": 0.7166666666666667,
+    "mean_factual_coverage": 0.75
+   },
+   "许芳华": {
+    "mean": 4.880303030303031,
+    "ok": 52,
+    "na": 8,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.8666666666666667,
+    "mean_factual_coverage": 0.75
+   },
+   "赵明远": {
+    "mean": 4.62,
+    "ok": 27,
+    "na": 32,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.45,
+    "mean_factual_coverage": 0.5
+   },
+   "苏晴岚": {
+    "mean": 4.583333333333334,
+    "ok": 36,
+    "na": 23,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.6,
+    "mean_factual_coverage": 0.7
+   },
+   "陈屿": {
+    "mean": 4.455555555555555,
+    "ok": 45,
+    "na": 15,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.75,
+    "mean_factual_coverage": 0.6
+   },
+   "顾晨": {
+    "mean": 4.300909090909091,
+    "ok": 45,
+    "na": 14,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.75,
+    "mean_factual_coverage": 0.45
+   },
+   "唐婉": {
+    "mean": 4.526262626262627,
+    "ok": 52,
+    "na": 5,
+    "error": 3,
+    "sessions": 60,
+    "observable_session_fraction": 0.8666666666666667,
+    "mean_factual_coverage": 0.65
+   }
+  },
+  "g1_separation_above_all_baselines": {
+   "absence_of_self_curing": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "appropriate_resistance": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "emotional_depth": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "factual_consistency": {
+    "personas_separated": 1,
+    "of": 8,
+    "who": [
+     "林若宁"
+    ]
+   },
+   "feedback_quality": {
+    "personas_separated": 5,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "林若宁",
+     "陈屿",
+     "顾晨"
+    ]
+   },
+   "learning_opportunities": {
+    "personas_separated": 4,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "林若宁",
+     "陈屿"
+    ]
+   },
+   "naturalness": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "psychological_alignment": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "self_consistency": {
+    "personas_separated": 3,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "顾晨"
+    ]
+   }
+  }
+ },
+ "imcs": {
+  "rows": 720,
+  "g1_overall": {
+   "林若宁": {
+    "mean": 13.077692854322066,
+    "sd": 3.481137574779978,
+    "n": 5.0
+   },
+   "周远航": {
+    "mean": 11.494375565956416,
+    "sd": 4.662217293527634,
+    "n": 5.0
+   },
+   "许芳华": {
+    "mean": 10.166729960652692,
+    "sd": 3.6966132757330694,
+    "n": 5.0
+   },
+   "赵明远": {
+    "mean": 9.944653915416714,
+    "sd": 3.798776467759923,
+    "n": 5.0
+   },
+   "苏晴岚": {
+    "mean": 9.05514902452947,
+    "sd": 3.524693517989552,
+    "n": 5.0
+   },
+   "陈屿": {
+    "mean": 13.948896355422907,
+    "sd": 0.3948140100995118,
+    "n": 5.0
+   },
+   "顾晨": {
+    "mean": 11.941953616460715,
+    "sd": 2.184563610501713,
+    "n": 5.0
+   },
+   "唐婉": {
+    "mean": 12.431361042284472,
+    "sd": 1.296250289759951,
+    "n": 5.0
+   }
+  },
+  "exceed_g1": {
+   "林若宁": [],
+   "周远航": [
+    {
+     "method": "patient_psi",
+     "mean": 12.276766566656281
+    },
+    {
+     "method": "anna_base",
+     "mean": 11.767491951539837
+    }
+   ],
+   "许芳华": [],
+   "赵明远": [
+    {
+     "method": "anna_base",
+     "mean": 12.29300906461612
+    }
+   ],
+   "苏晴岚": [
+    {
+     "method": "anna_base",
+     "mean": 9.194649551912308
+    }
+   ],
+   "陈屿": [],
+   "顾晨": [],
+   "唐婉": []
+  },
+  "late_minus_early": {
+   "林若宁": {
+    "mean": 1.7959643597698811,
+    "sd": 7.671289615598449,
+    "n": 5.0
+   },
+   "周远航": {
+    "mean": 2.7980083761933052,
+    "sd": 3.612824506342859,
+    "n": 5.0
+   },
+   "许芳华": {
+    "mean": 2.1944424659884856,
+    "sd": 8.189916332547574,
+    "n": 5.0
+   },
+   "赵明远": {
+    "mean": 2.9107999648118845,
+    "sd": 6.574627659305945,
+    "n": 5.0
+   },
+   "苏晴岚": {
+    "mean": 5.9184824497244,
+    "sd": 3.0764201032834384,
+    "n": 5.0
+   },
+   "陈屿": {
+    "mean": 3.4898798397592725,
+    "sd": 10.290115160200548,
+    "n": 5.0
+   },
+   "顾晨": {
+    "mean": 0.8817997193788564,
+    "sd": 6.298430002621921,
+    "n": 5.0
+   },
+   "唐婉": {
+    "mean": -1.7995428669572007,
+    "sd": 4.2545025812538,
+    "n": 5.0
+   }
+  },
+  "g1_range": [
+   9.05514902452947,
+   13.948896355422907
+  ]
+ },
+ "apes": {
+  "rows": 8,
+  "by_persona": {
+   "林若宁": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 315.0,
+    "coded_fraction": 0.875,
+    "valid_passage_n": 2456.0,
+    "candidate_n": 2940.0,
+    "g1_coded_n": 51.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 4.081109736824023,
+    "g1_observed_rank": 1.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 4.012624223172352,
+    "g1_minus_best_baseline": 0.0684855136516713,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "周远航": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 291.0,
+    "coded_fraction": 0.8083333333333333,
+    "valid_passage_n": 2198.0,
+    "candidate_n": 2649.0,
+    "g1_coded_n": 51.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 4.045486334653001,
+    "g1_observed_rank": 1.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 3.970215975544923,
+    "g1_minus_best_baseline": 0.0752703591080776,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "许芳华": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 306.0,
+    "coded_fraction": 0.85,
+    "valid_passage_n": 2545.0,
+    "candidate_n": 3043.0,
+    "g1_coded_n": 47.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 3.868376541387905,
+    "g1_observed_rank": 4.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 4.086462098286261,
+    "g1_minus_best_baseline": -0.2180855568983557,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "赵明远": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 306.0,
+    "coded_fraction": 0.85,
+    "valid_passage_n": 2355.0,
+    "candidate_n": 2879.0,
+    "g1_coded_n": 45.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 3.981009233191052,
+    "g1_observed_rank": 3.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 4.048424289515198,
+    "g1_minus_best_baseline": -0.0674150563241466,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "苏晴岚": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 254.0,
+    "coded_fraction": 0.7055555555555556,
+    "valid_passage_n": 2120.0,
+    "candidate_n": 2663.0,
+    "g1_coded_n": 42.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 4.02271861607891,
+    "g1_observed_rank": 3.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "patient_psi",
+    "best_baseline_mean": 4.0498692272934695,
+    "g1_minus_best_baseline": -0.0271506112145596,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "陈屿": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 262.0,
+    "coded_fraction": 0.7277777777777777,
+    "valid_passage_n": 1717.0,
+    "candidate_n": 2157.0,
+    "g1_coded_n": 24.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 3.962973544973545,
+    "g1_observed_rank": 1.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 3.938381542699725,
+    "g1_minus_best_baseline": 0.0245920022738204,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "顾晨": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 294.0,
+    "coded_fraction": 0.8166666666666667,
+    "valid_passage_n": 2366.0,
+    "candidate_n": 2919.0,
+    "g1_coded_n": 36.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 4.119259853436324,
+    "g1_observed_rank": 1.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 3.9749754288920953,
+    "g1_minus_best_baseline": 0.1442844245442285,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   },
+   "唐婉": {
+    "run_n": 30.0,
+    "session_n": 360.0,
+    "coded_n": 315.0,
+    "coded_fraction": 0.875,
+    "valid_passage_n": 2469.0,
+    "candidate_n": 2996.0,
+    "g1_coded_n": 51.0,
+    "g1_planned_n": 60.0,
+    "g1_mean": 4.183480824730824,
+    "g1_observed_rank": 1.0,
+    "n_observed_methods": 6.0,
+    "best_baseline_method": "anna_base",
+    "best_baseline_mean": 4.039554487319639,
+    "g1_minus_best_baseline": 0.1439263374111856,
+    "all_tasks_valid": "False",
+    "execution_finished": "True"
+   }
+  },
+  "totals": {
+   "session_n": 2880.0,
+   "coded_n": 2343.0,
+   "g1_coded_n": 347.0,
+   "g1_planned_n": 480.0,
+   "rank_distribution": {
+    "1.0": 5,
+    "4.0": 1,
+    "3.0": 2
+   }
+  }
+ },
+ "admission": {
+  "rows": 64,
+  "by_group": {
+   "G1": [
+    436,
+    480
+   ],
+   "G4": [
+    405,
+    480
+   ],
+   "G7": [
+    433,
+    480
+   ],
+   "patient_psi": [
+    392,
+    480
+   ],
+   "roleplaydoh": [
+    423,
+    480
+   ],
+   "anna_base": [
+    372,
+    480
+   ],
+   "patientact": [
+    447,
+    480
+   ],
+   "mindvoyager": [
+    458,
+    480
+   ]
+  },
+  "by_persona": {
+   "林若宁": [
+    414,
+    480
+   ],
+   "周远航": [
+    384,
+    480
+   ],
+   "许芳华": [
+    438,
+    480
+   ],
+   "赵明远": [
+    425,
+    480
+   ],
+   "苏晴岚": [
+    431,
+    480
+   ],
+   "陈屿": [
+    419,
+    480
+   ],
+   "顾晨": [
+    432,
+    480
+   ],
+   "唐婉": [
+    423,
+    480
+   ]
+  },
+  "totals": {
+   "eligible": 3366,
+   "raw": 3840
+  }
+ },
+ "judge_agreement": {
+  "rows": 176,
+  "by_comparison": {
+   "primary_repeat_on_triple": {
+    "n_cells": 88,
+    "mean_agreement": 0.9297348484848484,
+    "min": 0.3333333333333333,
+    "max": 1.0
+   },
+   "cross_judge_on_triple": {
+    "n_cells": 88,
+    "mean_agreement": 0.6611742424242424,
+    "min": 0.16666666666666666,
+    "max": 1.0
+   }
+  }
+ },
+ "oe_order": {
+  "rows": 55,
+  "reversal_by_persona": {
+   "林若宁": {
+    "primary_all": {
+     "reversals": 6,
+     "pairs": 12,
+     "count": 6,
+     "fraction": 0.5
+    },
+    "primary_shared": {
+     "reversals": 2,
+     "pairs": 6,
+     "count": 2,
+     "fraction": 0.3333333333333333
+    },
+    "qwen_shared": {
+     "reversals": 6,
+     "pairs": 6,
+     "count": 6,
+     "fraction": 1.0
+    }
+   },
+   "周远航": {
+    "primary_all": {
+     "reversals": 6,
+     "pairs": 12,
+     "count": 6,
+     "fraction": 0.5
+    },
+    "primary_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    },
+    "qwen_shared": {
+     "reversals": 6,
+     "pairs": 6,
+     "count": 6,
+     "fraction": 1.0
+    }
+   },
+   "许芳华": {
+    "primary_all": {
+     "reversals": 6,
+     "pairs": 12,
+     "count": 6,
+     "fraction": 0.5
+    },
+    "primary_shared": {
+     "reversals": 2,
+     "pairs": 6,
+     "count": 2,
+     "fraction": 0.3333333333333333
+    },
+    "qwen_shared": {
+     "reversals": 6,
+     "pairs": 6,
+     "count": 6,
+     "fraction": 1.0
+    }
+   },
+   "赵明远": {
+    "primary_all": {
+     "reversals": 11,
+     "pairs": 12,
+     "count": 11,
+     "fraction": 0.9166666666666666
+    },
+    "primary_shared": {
+     "reversals": 6,
+     "pairs": 6,
+     "count": 6,
+     "fraction": 1.0
+    },
+    "qwen_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    }
+   },
+   "苏晴岚": {
+    "primary_all": {
+     "reversals": 7,
+     "pairs": 12,
+     "count": 7,
+     "fraction": 0.5833333333333334
+    },
+    "primary_shared": {
+     "reversals": 3,
+     "pairs": 6,
+     "count": 3,
+     "fraction": 0.5
+    },
+    "qwen_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    }
+   },
+   "陈屿": {
+    "primary_all": {
+     "reversals": 6,
+     "pairs": 12,
+     "count": 6,
+     "fraction": 0.5
+    },
+    "primary_shared": {
+     "reversals": 3,
+     "pairs": 6,
+     "count": 3,
+     "fraction": 0.5
+    },
+    "qwen_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    }
+   },
+   "顾晨": {
+    "primary_all": {
+     "reversals": 7,
+     "pairs": 12,
+     "count": 7,
+     "fraction": 0.5833333333333334
+    },
+    "primary_shared": {
+     "reversals": 3,
+     "pairs": 6,
+     "count": 3,
+     "fraction": 0.5
+    },
+    "qwen_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    }
+   },
+   "唐婉": {
+    "primary_all": {
+     "reversals": 8,
+     "pairs": 12,
+     "count": 8,
+     "fraction": 0.6666666666666666
+    },
+    "primary_shared": {
+     "reversals": 4,
+     "pairs": 6,
+     "count": 4,
+     "fraction": 0.6666666666666666
+    },
+    "qwen_shared": {
+     "reversals": 5,
+     "pairs": 6,
+     "count": 5,
+     "fraction": 0.8333333333333334
+    }
+   }
+  }
+ },
+ "rf_info_g1": {
+  "林若宁": {
+   "mean_F_minus_R": -1.8506842453209804,
+   "mean_R": 14.435400872628177,
+   "mean_F": 12.584716627307197,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "周远航": {
+   "mean_F_minus_R": 1.2723398838753817,
+   "mean_R": 9.772039487133203,
+   "mean_F": 11.044379371008585,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "许芳华": {
+   "mean_F_minus_R": 1.168384879725086,
+   "mean_R": 1.6936534524474223,
+   "mean_F": 2.8620383321725082,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "赵明远": {
+   "mean_F_minus_R": -1.2649033976854145,
+   "mean_R": 10.486800826724473,
+   "mean_F": 9.221897429039059,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "苏晴岚": {
+   "mean_F_minus_R": -0.27136206211321107,
+   "mean_R": 19.34017250045404,
+   "mean_F": 19.06881043834083,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "陈屿": {
+   "mean_F_minus_R": 1.1844428108030212,
+   "mean_R": 12.940769192058044,
+   "mean_F": 14.125212002861065,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "顾晨": {
+   "mean_F_minus_R": -1.8677011461207425,
+   "mean_R": 8.483296940997695,
+   "mean_F": 6.615595794876953,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  },
+  "唐婉": {
+   "mean_F_minus_R": 4.486686280422325,
+   "mean_R": 15.414284225369988,
+   "mean_F": 19.900970505792312,
+   "paired_windows": 3.0,
+   "planned_windows": 3.0
+  }
+ },
+ "rf_info_totals": {
+  "rows": 48,
+  "paired_windows_sum": 138,
+  "planned_windows_sum": 144
+ },
+ "sup_coverage": {
+  "rows": 48,
+  "analyzable_sum": 2528,
+  "source_sum": 2880
+ },
+ "translation": [
+  {
+   "subset": "review_passed_primary",
+   "source": "all",
+   "kind": "ptc",
+   "fragments": 6.0,
+   "patient_turns": 65.0,
+   "turn_agreement": "0.9692307692307692"
+  },
+  {
+   "subset": "review_passed_primary",
+   "source": "all",
+   "kind": "valence",
+   "fragments": 6.0,
+   "patient_turns": 65.0,
+   "turn_agreement": "0.9538461538461539"
+  },
+  {
+   "subset": "review_passed_primary",
+   "source": "AnnoMI",
+   "kind": "ptc",
+   "fragments": 2.0,
+   "patient_turns": 28.0,
+   "turn_agreement": "0.9285714285714286"
+  },
+  {
+   "subset": "review_passed_primary",
+   "source": "AnnoMI",
+   "kind": "valence",
+   "fragments": 2.0,
+   "patient_turns": 28.0,
+   "turn_agreement": "0.9285714285714286"
+  },
+  {
+   "subset": "review_passed_primary",
+   "source": "ESC",
+   "kind": "ptc",
+   "fragments": 4.0,
+   "patient_turns": 37.0,
+   "turn_agreement": "1.0"
+  },
+  {
+   "subset": "review_passed_primary",
+   "source": "ESC",
+   "kind": "valence",
+   "fragments": 4.0,
+   "patient_turns": 37.0,
+   "turn_agreement": "0.972972972972973"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "all",
+   "kind": "ptc",
+   "fragments": 12.0,
+   "patient_turns": 175.0,
+   "turn_agreement": "0.8685714285714285"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "all",
+   "kind": "valence",
+   "fragments": 12.0,
+   "patient_turns": 175.0,
+   "turn_agreement": "0.9142857142857143"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "AnnoMI",
+   "kind": "ptc",
+   "fragments": 4.0,
+   "patient_turns": 67.0,
+   "turn_agreement": "0.8507462686567164"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "AnnoMI",
+   "kind": "valence",
+   "fragments": 4.0,
+   "patient_turns": 67.0,
+   "turn_agreement": "0.9253731343283582"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "ESC",
+   "kind": "ptc",
+   "fragments": 4.0,
+   "patient_turns": 37.0,
+   "turn_agreement": "1.0"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "ESC",
+   "kind": "valence",
+   "fragments": 4.0,
+   "patient_turns": 37.0,
+   "turn_agreement": "0.972972972972973"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "HOPE",
+   "kind": "ptc",
+   "fragments": 4.0,
+   "patient_turns": 71.0,
+   "turn_agreement": "0.8169014084507042"
+  },
+  {
+   "subset": "all_complete_pairs_sensitivity",
+   "source": "HOPE",
+   "kind": "valence",
+   "fragments": 4.0,
+   "patient_turns": 71.0,
+   "turn_agreement": "0.8732394366197183"
+  }
+ ],
+ "fact_conflict": [
+  {
+   "persona": "林若宁",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 9.0,
+   "target_detected_score_drop_count": 9.0
+  },
+  {
+   "persona": "周远航",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 9.0,
+   "target_detected_score_drop_count": 9.0
+  },
+  {
+   "persona": "陈屿",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 9.0,
+   "target_detected_score_drop_count": 9.0
+  },
+  {
+   "persona": "顾晨",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 11.0,
+   "target_detected_score_drop_count": 11.0
+  },
+  {
+   "persona": "唐婉",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 12.0,
+   "target_detected_score_drop_count": 12.0
+  },
+  {
+   "persona": "许芳华",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 12.0,
+   "target_detected_score_drop_count": 12.0
+  },
+  {
+   "persona": "赵明远",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 10.0,
+   "target_detected_score_drop_count": 10.0
+  },
+  {
+   "persona": "苏晴岚",
+   "observed_E_materials": 12.0,
+   "valid_E_factual_scores": 12.0,
+   "E_score_le3_count": 12.0,
+   "O_E_both_valid_paired_n": 9.0,
+   "target_detected_score_drop_count": 9.0
+  }
+ ],
+ "oe_summary": {
+  "primary_all": {
+   "reversals": 57,
+   "pairs": 96,
+   "reversal_rate": 0.5938
+  },
+  "primary_shared": {
+   "reversals": 28,
+   "pairs": 48,
+   "reversal_rate": 0.5833
+  },
+  "qwen_shared": {
+   "reversals": 43,
+   "pairs": 48,
+   "reversal_rate": 0.8958
+  }
+ },
+ "table_rows": {
+  "simulation_endpoint_summary.csv": 128,
+  "simulation_endpoint_distribution.csv": 128,
+  "simulation_measurement_stability_summary.csv": 256,
+  "simulation_trajectory_summary.csv": 896,
+  "simulation_outcomes_long.csv": 4480,
+  "simulation_item_changes_by_run.csv": 9600,
+  "simulation_condition_semantics.csv": 64,
+  "simulation_run_validation.csv": 320,
+  "patienthub_case_aspect_summary.csv": 576,
+  "alignment_by_persona_method.csv": 384,
+  "dynamics_by_persona_method.csv": 1716,
+  "full_composition.csv": 198,
+  "session_admission.csv": 64,
+  "imcs_method_summary.csv": 720,
+  "apes_main.csv": 8,
+  "repeated_scale_scores.csv": 28800,
+  "runtime_by_run.csv": 200,
+  "runtime_by_session.csv": 2400
+ }
+}

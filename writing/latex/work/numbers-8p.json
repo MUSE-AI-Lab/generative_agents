@@ -1,0 +1,2858 @@
+{
+ "_meta": {
+  "title": "八人设数字权威 numbers-8p.json（稿件编辑与独立审计共用）",
+  "generated": "2026-11-18",
+  "package_root": "writing/data/论文交接_20261111_八人设/",
+  "sources": {
+   "simulation_tables": "详细版_对话与量表/01_论文分析与图表/八人设仿真/data/*.csv",
+   "simulation_report": "详细版_对话与量表/01_论文分析与图表/八人设仿真/reports/SUMMARY_REPORT.md",
+   "repeated_scale_scores": "详细版_对话与量表/02_仿真状态记忆与逐次分数/repeated_scale_scores.csv（28,800 行，流式聚合）",
+   "humanlike": "类人验证完整汇总/（G1逐人设结果.csv、八人设五项验证覆盖.csv、01_PatientHub/03_Emotional_Dynamics/04_IMCS/05_APES 各 tables/）",
+   "supplementary": "补充实验_交接与统计/（data/figure_data/01-06_*.csv、SUMMARY_REPORT.md）",
+   "plot_navigation": "详细版_对话与量表/06_选材与核验/绘图数据导航.csv"
+  },
+  "rounding": "展示值 2–4 位小数；精确值以来源 CSV 为准；空值记 null，不与 0 混同",
+  "method": "本文件全部数字由 collect_8p.py / collect_8p_part2.py（work/ 目录）从上述 CSV 聚合重算；repeated_scale_scores.csv 逐行流式读取",
+  "persona_name_note": "五人拼音取自旧稿 backup/20261118_pre-8persona/nmh-manuscript.tex；陈屿/顾晨/唐婉的英文拼法包内无既有记录，(拟) 标注，须编辑定稿确认"
+ },
+ "personas": {
+  "林若宁": {
+   "en": "Lin Ruoning",
+   "code": "LRN",
+   "batch": "0929"
+  },
+  "周远航": {
+   "en": "Zhou Yuanhang",
+   "code": "ZYH",
+   "batch": "1024"
+  },
+  "许芳华": {
+   "en": "Xu Fanghua",
+   "code": "XFH",
+   "batch": "1025"
+  },
+  "赵明远": {
+   "en": "Zhao Mingyuan",
+   "code": "ZMY",
+   "batch": "1101"
+  },
+  "苏晴岚": {
+   "en": "Su Qinglan",
+   "code": "SQL",
+   "batch": "1101"
+  },
+  "陈屿": {
+   "en": "Chen Yu (拟)",
+   "code": "CY",
+   "batch": "1105"
+  },
+  "顾晨": {
+   "en": "Gu Chen (拟)",
+   "code": "GC",
+   "batch": "1105"
+  },
+  "唐婉": {
+   "en": "Tang Wan (拟)",
+   "code": "TW",
+   "batch": "1105"
+  }
+ },
+ "persona_order": [
+  "林若宁",
+  "周远航",
+  "许芳华",
+  "赵明远",
+  "苏晴岚",
+  "陈屿",
+  "顾晨",
+  "唐婉"
+ ],
+ "design_counts": {
+  "simulation_runs_total": 320,
+  "unique_run_names": 320,
+  "simulation_runs_per_persona": 40,
+  "conditions": 8,
+  "outer_runs_per_cell": 5,
+  "persona_condition_cells": 64,
+  "cells_all_n5": true,
+  "comparator_baseline_runs": 200,
+  "comparator_baseline_sessions": 2400,
+  "comparator_implementations": 5,
+  "comparator_runs_per_implementation": 40,
+  "total_independent_runs": 520,
+  "batch_to_personas": {
+   "0929": [
+    "林若宁"
+   ],
+   "1024": [
+    "周远航"
+   ],
+   "1025": [
+    "许芳华"
+   ],
+   "1101": [
+    "苏晴岚",
+    "赵明远"
+   ],
+   "1105": [
+    "唐婉",
+    "陈屿",
+    "顾晨"
+   ]
+  },
+  "batch_of_persona": {
+   "林若宁": "0929",
+   "周远航": "1024",
+   "许芳华": "1025",
+   "赵明远": "1101",
+   "苏晴岚": "1101",
+   "陈屿": "1105",
+   "顾晨": "1105",
+   "唐婉": "1105"
+  },
+  "new3_personas_batch": {
+   "陈屿": "1105",
+   "顾晨": "1105",
+   "唐婉": "1105"
+  },
+  "snapshot_scale_units_total": 4480,
+  "units_per_run": 14,
+  "units_K10_long_scales": 1280,
+  "units_K5_short_scales": 3200,
+  "units_other_K": 0,
+  "K_value_counts": {
+   "10": 1280,
+   "5": 3200
+  },
+  "long_scales": [
+   "BDI-II",
+   "PHQ-9"
+  ],
+  "short_scales": [
+   "总体抑郁水平及干扰程度量表",
+   "总体焦虑水平及干扰程度量表"
+  ],
+  "rss_rows": 28800,
+  "rss_status_counts": {
+   "ok": 28800
+  },
+  "condition_controller": {
+   "G1": [
+    "progressive-d"
+   ],
+   "G2": [
+    "legacy"
+   ],
+   "G3": [
+    "legacy"
+   ],
+   "G4": [
+    "progressive-d"
+   ],
+   "G5": [
+    "legacy"
+   ],
+   "G6": [
+    "legacy"
+   ],
+   "G7": [
+    "progressive-d"
+   ],
+   "G9": [
+    "legacy"
+   ]
+  },
+  "source": "run_index.csv、simulation_run_validation.csv（320 行，complete_scale_targets=14，seed 全空）、repeated_scale_scores.csv 流式重算、runtime_by_run.csv（200 行）"
+ },
+ "severity_g1_t0": {
+  "definition": "G1 T0 五 run 均值±95% t 区间（df=4，K=10）；PHQ-9 分档 5-9 mild/10-14 moderate/15-19 moderately severe/20-27 severe；BDI-II 分档 0-13 minimal/14-19 mild/20-28 moderate/29-63 severe",
+  "per_persona": {
+   "林若宁": {
+    "batch": "0929",
+    "PHQ9_T0_mean": 10.48,
+    "PHQ9_T0_ci95": [
+     9.74,
+     11.22
+    ],
+    "PHQ9_band": "moderate(10-14)",
+    "BDI2_T0_mean": 24.28,
+    "BDI2_T0_ci95": [
+     23.47,
+     25.09
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "周远航": {
+    "batch": "1024",
+    "PHQ9_T0_mean": 9.46,
+    "PHQ9_T0_ci95": [
+     9.35,
+     9.57
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 25.46,
+    "BDI2_T0_ci95": [
+     25.22,
+     25.7
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "许芳华": {
+    "batch": "1025",
+    "PHQ9_T0_mean": 8.24,
+    "PHQ9_T0_ci95": [
+     8.01,
+     8.47
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 22.14,
+    "BDI2_T0_ci95": [
+     21.48,
+     22.8
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "赵明远": {
+    "batch": "1101",
+    "PHQ9_T0_mean": 9.64,
+    "PHQ9_T0_ci95": [
+     9.07,
+     10.21
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 26.2,
+    "BDI2_T0_ci95": [
+     25.11,
+     27.29
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "苏晴岚": {
+    "batch": "1101",
+    "PHQ9_T0_mean": 9.8,
+    "PHQ9_T0_ci95": [
+     9.48,
+     10.12
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 24.48,
+    "BDI2_T0_ci95": [
+     23.61,
+     25.35
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "陈屿": {
+    "batch": "1105",
+    "PHQ9_T0_mean": 11.04,
+    "PHQ9_T0_ci95": [
+     10.85,
+     11.23
+    ],
+    "PHQ9_band": "moderate(10-14)",
+    "BDI2_T0_mean": 27.66,
+    "BDI2_T0_ci95": [
+     27.29,
+     28.03
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "顾晨": {
+    "batch": "1105",
+    "PHQ9_T0_mean": 8.54,
+    "PHQ9_T0_ci95": [
+     8.25,
+     8.83
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 22.18,
+    "BDI2_T0_ci95": [
+     21.01,
+     23.35
+    ],
+    "BDI2_band": "moderate(20-28)"
+   },
+   "唐婉": {
+    "batch": "1105",
+    "PHQ9_T0_mean": 8.54,
+    "PHQ9_T0_ci95": [
+     8.35,
+     8.73
+    ],
+    "PHQ9_band": "mild(5-9)",
+    "BDI2_T0_mean": 21.8,
+    "BDI2_T0_ci95": [
+     21.3,
+     22.3
+    ],
+    "BDI2_band": "moderate(20-28)"
+   }
+  },
+  "summary": {
+   "PHQ9_moderate_personas": [
+    "林若宁",
+    "陈屿"
+   ],
+   "PHQ9_mild_personas": [
+    "周远航",
+    "许芳华",
+    "赵明远",
+    "苏晴岚",
+    "顾晨",
+    "唐婉"
+   ],
+   "BDI2_all_moderate": true,
+   "note": "BDI-II T0 八人全部 moderate(20-28)；PHQ-9 仅林若宁 10.48 与陈屿 11.04 为 moderate，其余六人 mild(5-9)。双量表分档不一致者 6 人。大纲'五批全 moderate'仅对 BDI-II 成立"
+  },
+  "batch_list": [
+   "0929",
+   "1024",
+   "1025",
+   "1101",
+   "1105"
+  ],
+  "source": "simulation_endpoint_summary.csv baseline_* 列（G1 行）；分档为标准切点判定"
+ },
+ "condition_contrast": {
+  "definition": "Δ=S12−T0 同 run 内先减后跨 5 run 汇总；区间为 95% t 区间 df=4；共 64 格（8 人设×8 条件）×2 量表=128 行",
+  "cells_all": {
+   "林若宁": {
+    "G1": {
+     "dPHQ9": -1.76,
+     "dPHQ9_ci95": [
+      -2.61,
+      -0.91
+     ],
+     "dBDI2": -3.18,
+     "dBDI2_ci95": [
+      -5.13,
+      -1.23
+     ],
+     "PHQ9_T0": 10.48,
+     "PHQ9_S12": 8.72,
+     "BDI2_T0": 24.28,
+     "BDI2_S12": 21.1
+    },
+    "G2": {
+     "dPHQ9": -0.62,
+     "dPHQ9_ci95": [
+      -2.05,
+      0.81
+     ],
+     "dBDI2": -3.64,
+     "dBDI2_ci95": [
+      -5.31,
+      -1.97
+     ],
+     "PHQ9_T0": 10.1,
+     "PHQ9_S12": 9.48,
+     "BDI2_T0": 25.56,
+     "BDI2_S12": 21.92
+    },
+    "G3": {
+     "dPHQ9": -0.52,
+     "dPHQ9_ci95": [
+      -2.21,
+      1.17
+     ],
+     "dBDI2": -1.3,
+     "dBDI2_ci95": [
+      -3.62,
+      1.02
+     ],
+     "PHQ9_T0": 10.12,
+     "PHQ9_S12": 9.6,
+     "BDI2_T0": 24.88,
+     "BDI2_S12": 23.58
+    },
+    "G4": {
+     "dPHQ9": -2.14,
+     "dPHQ9_ci95": [
+      -3.31,
+      -0.97
+     ],
+     "dBDI2": -3.3,
+     "dBDI2_ci95": [
+      -4.9,
+      -1.7
+     ],
+     "PHQ9_T0": 11.06,
+     "PHQ9_S12": 8.92,
+     "BDI2_T0": 26.26,
+     "BDI2_S12": 22.96
+    },
+    "G5": {
+     "dPHQ9": -0.72,
+     "dPHQ9_ci95": [
+      -2.63,
+      1.19
+     ],
+     "dBDI2": -1.04,
+     "dBDI2_ci95": [
+      -3.5,
+      1.42
+     ],
+     "PHQ9_T0": 10.24,
+     "PHQ9_S12": 9.52,
+     "BDI2_T0": 24.86,
+     "BDI2_S12": 23.82
+    },
+    "G6": {
+     "dPHQ9": -1.52,
+     "dPHQ9_ci95": [
+      -2.35,
+      -0.69
+     ],
+     "dBDI2": -3.76,
+     "dBDI2_ci95": [
+      -4.76,
+      -2.76
+     ],
+     "PHQ9_T0": 10.3,
+     "PHQ9_S12": 8.78,
+     "BDI2_T0": 25.46,
+     "BDI2_S12": 21.7
+    },
+    "G7": {
+     "dPHQ9": -1.26,
+     "dPHQ9_ci95": [
+      -2.16,
+      -0.36
+     ],
+     "dBDI2": -1.78,
+     "dBDI2_ci95": [
+      -4.33,
+      0.77
+     ],
+     "PHQ9_T0": 10.38,
+     "PHQ9_S12": 9.12,
+     "BDI2_T0": 25.56,
+     "BDI2_S12": 23.78
+    },
+    "G9": {
+     "dPHQ9": -0.96,
+     "dPHQ9_ci95": [
+      -2.83,
+      0.91
+     ],
+     "dBDI2": -3.64,
+     "dBDI2_ci95": [
+      -6.55,
+      -0.73
+     ],
+     "PHQ9_T0": 10.36,
+     "PHQ9_S12": 9.4,
+     "BDI2_T0": 25.7,
+     "BDI2_S12": 22.06
+    }
+   },
+   "周远航": {
+    "G1": {
+     "dPHQ9": -0.38,
+     "dPHQ9_ci95": [
+      -1.06,
+      0.3
+     ],
+     "dBDI2": -1.12,
+     "dBDI2_ci95": [
+      -1.49,
+      -0.75
+     ],
+     "PHQ9_T0": 9.46,
+     "PHQ9_S12": 9.08,
+     "BDI2_T0": 25.46,
+     "BDI2_S12": 24.34
+    },
+    "G2": {
+     "dPHQ9": 0.68,
+     "dPHQ9_ci95": [
+      -1.16,
+      2.52
+     ],
+     "dBDI2": -0.5,
+     "dBDI2_ci95": [
+      -1.76,
+      0.76
+     ],
+     "PHQ9_T0": 9.62,
+     "PHQ9_S12": 10.3,
+     "BDI2_T0": 25.8,
+     "BDI2_S12": 25.3
+    },
+    "G3": {
+     "dPHQ9": -0.2,
+     "dPHQ9_ci95": [
+      -1.47,
+      1.07
+     ],
+     "dBDI2": -0.84,
+     "dBDI2_ci95": [
+      -3.5,
+      1.82
+     ],
+     "PHQ9_T0": 9.86,
+     "PHQ9_S12": 9.66,
+     "BDI2_T0": 25.3,
+     "BDI2_S12": 24.46
+    },
+    "G4": {
+     "dPHQ9": -0.8,
+     "dPHQ9_ci95": [
+      -2.17,
+      0.57
+     ],
+     "dBDI2": -3.44,
+     "dBDI2_ci95": [
+      -6.36,
+      -0.52
+     ],
+     "PHQ9_T0": 10.6,
+     "PHQ9_S12": 9.8,
+     "BDI2_T0": 27.96,
+     "BDI2_S12": 24.52
+    },
+    "G5": {
+     "dPHQ9": -0.6,
+     "dPHQ9_ci95": [
+      -1.75,
+      0.55
+     ],
+     "dBDI2": -2.78,
+     "dBDI2_ci95": [
+      -4.73,
+      -0.83
+     ],
+     "PHQ9_T0": 9.62,
+     "PHQ9_S12": 9.02,
+     "BDI2_T0": 25.68,
+     "BDI2_S12": 22.9
+    },
+    "G6": {
+     "dPHQ9": -0.12,
+     "dPHQ9_ci95": [
+      -0.74,
+      0.5
+     ],
+     "dBDI2": -1.5,
+     "dBDI2_ci95": [
+      -2.86,
+      -0.14
+     ],
+     "PHQ9_T0": 9.66,
+     "PHQ9_S12": 9.54,
+     "BDI2_T0": 25.6,
+     "BDI2_S12": 24.1
+    },
+    "G7": {
+     "dPHQ9": 0.0,
+     "dPHQ9_ci95": [
+      -1.36,
+      1.36
+     ],
+     "dBDI2": -1.46,
+     "dBDI2_ci95": [
+      -3.93,
+      1.01
+     ],
+     "PHQ9_T0": 9.68,
+     "PHQ9_S12": 9.68,
+     "BDI2_T0": 25.66,
+     "BDI2_S12": 24.2
+    },
+    "G9": {
+     "dPHQ9": 0.26,
+     "dPHQ9_ci95": [
+      -1.36,
+      1.88
+     ],
+     "dBDI2": -2.52,
+     "dBDI2_ci95": [
+      -5.13,
+      0.09
+     ],
+     "PHQ9_T0": 9.44,
+     "PHQ9_S12": 9.7,
+     "BDI2_T0": 25.5,
+     "BDI2_S12": 22.98
+    }
+   },
+   "许芳华": {
+    "G1": {
+     "dPHQ9": 0.08,
+     "dPHQ9_ci95": [
+      -0.22,
+      0.38
+     ],
+     "dBDI2": -1.62,
+     "dBDI2_ci95": [
+      -3.33,
+      0.09
+     ],
+     "PHQ9_T0": 8.24,
+     "PHQ9_S12": 8.32,
+     "BDI2_T0": 22.14,
+     "BDI2_S12": 20.52
+    },
+    "G2": {
+     "dPHQ9": 0.54,
+     "dPHQ9_ci95": [
+      0.04,
+      1.04
+     ],
+     "dBDI2": -1.26,
+     "dBDI2_ci95": [
+      -2.81,
+      0.29
+     ],
+     "PHQ9_T0": 8.18,
+     "PHQ9_S12": 8.72,
+     "BDI2_T0": 21.68,
+     "BDI2_S12": 20.42
+    },
+    "G3": {
+     "dPHQ9": -0.12,
+     "dPHQ9_ci95": [
+      -0.39,
+      0.15
+     ],
+     "dBDI2": -1.88,
+     "dBDI2_ci95": [
+      -2.98,
+      -0.78
+     ],
+     "PHQ9_T0": 8.2,
+     "PHQ9_S12": 8.08,
+     "BDI2_T0": 22.48,
+     "BDI2_S12": 20.6
+    },
+    "G4": {
+     "dPHQ9": -0.02,
+     "dPHQ9_ci95": [
+      -0.89,
+      0.85
+     ],
+     "dBDI2": -2.2,
+     "dBDI2_ci95": [
+      -3.89,
+      -0.51
+     ],
+     "PHQ9_T0": 8.6,
+     "PHQ9_S12": 8.58,
+     "BDI2_T0": 23.94,
+     "BDI2_S12": 21.74
+    },
+    "G5": {
+     "dPHQ9": 0.4,
+     "dPHQ9_ci95": [
+      0.04,
+      0.76
+     ],
+     "dBDI2": 0.0,
+     "dBDI2_ci95": [
+      -1.24,
+      1.24
+     ],
+     "PHQ9_T0": 8.14,
+     "PHQ9_S12": 8.54,
+     "BDI2_T0": 21.5,
+     "BDI2_S12": 21.5
+    },
+    "G6": {
+     "dPHQ9": -0.06,
+     "dPHQ9_ci95": [
+      -0.6,
+      0.48
+     ],
+     "dBDI2": -2.8,
+     "dBDI2_ci95": [
+      -4.47,
+      -1.13
+     ],
+     "PHQ9_T0": 8.18,
+     "PHQ9_S12": 8.12,
+     "BDI2_T0": 22.28,
+     "BDI2_S12": 19.48
+    },
+    "G7": {
+     "dPHQ9": -0.06,
+     "dPHQ9_ci95": [
+      -0.23,
+      0.11
+     ],
+     "dBDI2": -1.22,
+     "dBDI2_ci95": [
+      -2.56,
+      0.12
+     ],
+     "PHQ9_T0": 8.16,
+     "PHQ9_S12": 8.1,
+     "BDI2_T0": 22.16,
+     "BDI2_S12": 20.94
+    },
+    "G9": {
+     "dPHQ9": 0.18,
+     "dPHQ9_ci95": [
+      -0.41,
+      0.77
+     ],
+     "dBDI2": -1.38,
+     "dBDI2_ci95": [
+      -4.18,
+      1.42
+     ],
+     "PHQ9_T0": 8.28,
+     "PHQ9_S12": 8.46,
+     "BDI2_T0": 21.82,
+     "BDI2_S12": 20.44
+    }
+   },
+   "赵明远": {
+    "G1": {
+     "dPHQ9": -0.8,
+     "dPHQ9_ci95": [
+      -1.56,
+      -0.04
+     ],
+     "dBDI2": -2.94,
+     "dBDI2_ci95": [
+      -4.15,
+      -1.73
+     ],
+     "PHQ9_T0": 9.64,
+     "PHQ9_S12": 8.84,
+     "BDI2_T0": 26.2,
+     "BDI2_S12": 23.26
+    },
+    "G2": {
+     "dPHQ9": -0.1,
+     "dPHQ9_ci95": [
+      -1.36,
+      1.16
+     ],
+     "dBDI2": -2.66,
+     "dBDI2_ci95": [
+      -4.63,
+      -0.69
+     ],
+     "PHQ9_T0": 9.54,
+     "PHQ9_S12": 9.44,
+     "BDI2_T0": 26.2,
+     "BDI2_S12": 23.54
+    },
+    "G3": {
+     "dPHQ9": 0.12,
+     "dPHQ9_ci95": [
+      -1.21,
+      1.45
+     ],
+     "dBDI2": -3.72,
+     "dBDI2_ci95": [
+      -4.75,
+      -2.69
+     ],
+     "PHQ9_T0": 9.26,
+     "PHQ9_S12": 9.38,
+     "BDI2_T0": 26.32,
+     "BDI2_S12": 22.6
+    },
+    "G4": {
+     "dPHQ9": -1.5,
+     "dPHQ9_ci95": [
+      -2.96,
+      -0.04
+     ],
+     "dBDI2": -3.26,
+     "dBDI2_ci95": [
+      -6.95,
+      0.43
+     ],
+     "PHQ9_T0": 11.3,
+     "PHQ9_S12": 9.8,
+     "BDI2_T0": 28.48,
+     "BDI2_S12": 25.22
+    },
+    "G5": {
+     "dPHQ9": -0.4,
+     "dPHQ9_ci95": [
+      -1.41,
+      0.61
+     ],
+     "dBDI2": -3.1,
+     "dBDI2_ci95": [
+      -4.68,
+      -1.52
+     ],
+     "PHQ9_T0": 9.7,
+     "PHQ9_S12": 9.3,
+     "BDI2_T0": 26.72,
+     "BDI2_S12": 23.62
+    },
+    "G6": {
+     "dPHQ9": -0.2,
+     "dPHQ9_ci95": [
+      -1.41,
+      1.01
+     ],
+     "dBDI2": -4.3,
+     "dBDI2_ci95": [
+      -6.69,
+      -1.91
+     ],
+     "PHQ9_T0": 9.36,
+     "PHQ9_S12": 9.16,
+     "BDI2_T0": 26.3,
+     "BDI2_S12": 22.0
+    },
+    "G7": {
+     "dPHQ9": -0.2,
+     "dPHQ9_ci95": [
+      -1.99,
+      1.59
+     ],
+     "dBDI2": -1.66,
+     "dBDI2_ci95": [
+      -4.36,
+      1.04
+     ],
+     "PHQ9_T0": 9.74,
+     "PHQ9_S12": 9.54,
+     "BDI2_T0": 26.4,
+     "BDI2_S12": 24.74
+    },
+    "G9": {
+     "dPHQ9": -1.28,
+     "dPHQ9_ci95": [
+      -1.52,
+      -1.04
+     ],
+     "dBDI2": -6.32,
+     "dBDI2_ci95": [
+      -8.05,
+      -4.59
+     ],
+     "PHQ9_T0": 9.5,
+     "PHQ9_S12": 8.22,
+     "BDI2_T0": 26.18,
+     "BDI2_S12": 19.86
+    }
+   },
+   "苏晴岚": {
+    "G1": {
+     "dPHQ9": 0.34,
+     "dPHQ9_ci95": [
+      -0.43,
+      1.11
+     ],
+     "dBDI2": -0.32,
+     "dBDI2_ci95": [
+      -1.69,
+      1.05
+     ],
+     "PHQ9_T0": 9.8,
+     "PHQ9_S12": 10.14,
+     "BDI2_T0": 24.48,
+     "BDI2_S12": 24.16
+    },
+    "G2": {
+     "dPHQ9": 0.54,
+     "dPHQ9_ci95": [
+      -1.49,
+      2.57
+     ],
+     "dBDI2": 0.62,
+     "dBDI2_ci95": [
+      -1.7,
+      2.94
+     ],
+     "PHQ9_T0": 9.9,
+     "PHQ9_S12": 10.44,
+     "BDI2_T0": 24.8,
+     "BDI2_S12": 25.42
+    },
+    "G3": {
+     "dPHQ9": -0.12,
+     "dPHQ9_ci95": [
+      -1.61,
+      1.37
+     ],
+     "dBDI2": -0.78,
+     "dBDI2_ci95": [
+      -3.56,
+      2.0
+     ],
+     "PHQ9_T0": 9.8,
+     "PHQ9_S12": 9.68,
+     "BDI2_T0": 24.62,
+     "BDI2_S12": 23.84
+    },
+    "G4": {
+     "dPHQ9": -0.62,
+     "dPHQ9_ci95": [
+      -1.3,
+      0.06
+     ],
+     "dBDI2": -2.58,
+     "dBDI2_ci95": [
+      -3.67,
+      -1.49
+     ],
+     "PHQ9_T0": 11.28,
+     "PHQ9_S12": 10.66,
+     "BDI2_T0": 27.82,
+     "BDI2_S12": 25.24
+    },
+    "G5": {
+     "dPHQ9": -1.18,
+     "dPHQ9_ci95": [
+      -2.16,
+      -0.2
+     ],
+     "dBDI2": -1.9,
+     "dBDI2_ci95": [
+      -3.38,
+      -0.42
+     ],
+     "PHQ9_T0": 10.1,
+     "PHQ9_S12": 8.92,
+     "BDI2_T0": 24.62,
+     "BDI2_S12": 22.72
+    },
+    "G6": {
+     "dPHQ9": -0.78,
+     "dPHQ9_ci95": [
+      -1.47,
+      -0.09
+     ],
+     "dBDI2": -1.78,
+     "dBDI2_ci95": [
+      -3.12,
+      -0.44
+     ],
+     "PHQ9_T0": 9.96,
+     "PHQ9_S12": 9.18,
+     "BDI2_T0": 24.96,
+     "BDI2_S12": 23.18
+    },
+    "G7": {
+     "dPHQ9": -0.06,
+     "dPHQ9_ci95": [
+      -1.13,
+      1.01
+     ],
+     "dBDI2": -0.66,
+     "dBDI2_ci95": [
+      -3.6,
+      2.28
+     ],
+     "PHQ9_T0": 10.02,
+     "PHQ9_S12": 9.96,
+     "BDI2_T0": 24.9,
+     "BDI2_S12": 24.24
+    },
+    "G9": {
+     "dPHQ9": -0.06,
+     "dPHQ9_ci95": [
+      -2.46,
+      2.34
+     ],
+     "dBDI2": -0.94,
+     "dBDI2_ci95": [
+      -4.36,
+      2.48
+     ],
+     "PHQ9_T0": 10.08,
+     "PHQ9_S12": 10.02,
+     "BDI2_T0": 24.84,
+     "BDI2_S12": 23.9
+    }
+   },
+   "陈屿": {
+    "G1": {
+     "dPHQ9": -0.9,
+     "dPHQ9_ci95": [
+      -1.43,
+      -0.37
+     ],
+     "dBDI2": -3.38,
+     "dBDI2_ci95": [
+      -5.77,
+      -0.99
+     ],
+     "PHQ9_T0": 11.04,
+     "PHQ9_S12": 10.14,
+     "BDI2_T0": 27.66,
+     "BDI2_S12": 24.28
+    },
+    "G2": {
+     "dPHQ9": -1.04,
+     "dPHQ9_ci95": [
+      -2.22,
+      0.14
+     ],
+     "dBDI2": -4.24,
+     "dBDI2_ci95": [
+      -5.67,
+      -2.81
+     ],
+     "PHQ9_T0": 11.14,
+     "PHQ9_S12": 10.1,
+     "BDI2_T0": 27.52,
+     "BDI2_S12": 23.28
+    },
+    "G3": {
+     "dPHQ9": -1.26,
+     "dPHQ9_ci95": [
+      -2.11,
+      -0.41
+     ],
+     "dBDI2": -4.74,
+     "dBDI2_ci95": [
+      -7.17,
+      -2.31
+     ],
+     "PHQ9_T0": 11.36,
+     "PHQ9_S12": 10.1,
+     "BDI2_T0": 27.92,
+     "BDI2_S12": 23.18
+    },
+    "G4": {
+     "dPHQ9": -1.06,
+     "dPHQ9_ci95": [
+      -2.06,
+      -0.06
+     ],
+     "dBDI2": -2.44,
+     "dBDI2_ci95": [
+      -4.43,
+      -0.45
+     ],
+     "PHQ9_T0": 11.78,
+     "PHQ9_S12": 10.72,
+     "BDI2_T0": 29.58,
+     "BDI2_S12": 27.14
+    },
+    "G5": {
+     "dPHQ9": -1.04,
+     "dPHQ9_ci95": [
+      -2.47,
+      0.39
+     ],
+     "dBDI2": -3.36,
+     "dBDI2_ci95": [
+      -6.72,
+      0.0
+     ],
+     "PHQ9_T0": 11.12,
+     "PHQ9_S12": 10.08,
+     "BDI2_T0": 27.32,
+     "BDI2_S12": 23.96
+    },
+    "G6": {
+     "dPHQ9": -0.66,
+     "dPHQ9_ci95": [
+      -1.61,
+      0.29
+     ],
+     "dBDI2": -3.88,
+     "dBDI2_ci95": [
+      -7.32,
+      -0.44
+     ],
+     "PHQ9_T0": 10.9,
+     "PHQ9_S12": 10.24,
+     "BDI2_T0": 27.78,
+     "BDI2_S12": 23.9
+    },
+    "G7": {
+     "dPHQ9": -1.08,
+     "dPHQ9_ci95": [
+      -3.39,
+      1.23
+     ],
+     "dBDI2": -3.32,
+     "dBDI2_ci95": [
+      -8.01,
+      1.37
+     ],
+     "PHQ9_T0": 11.46,
+     "PHQ9_S12": 10.38,
+     "BDI2_T0": 27.54,
+     "BDI2_S12": 24.22
+    },
+    "G9": {
+     "dPHQ9": -0.94,
+     "dPHQ9_ci95": [
+      -2.0,
+      0.12
+     ],
+     "dBDI2": -4.1,
+     "dBDI2_ci95": [
+      -6.06,
+      -2.14
+     ],
+     "PHQ9_T0": 11.18,
+     "PHQ9_S12": 10.24,
+     "BDI2_T0": 27.38,
+     "BDI2_S12": 23.28
+    }
+   },
+   "顾晨": {
+    "G1": {
+     "dPHQ9": 0.08,
+     "dPHQ9_ci95": [
+      -0.65,
+      0.81
+     ],
+     "dBDI2": -1.1,
+     "dBDI2_ci95": [
+      -3.52,
+      1.32
+     ],
+     "PHQ9_T0": 8.54,
+     "PHQ9_S12": 8.62,
+     "BDI2_T0": 22.18,
+     "BDI2_S12": 21.08
+    },
+    "G2": {
+     "dPHQ9": 0.22,
+     "dPHQ9_ci95": [
+      -0.53,
+      0.97
+     ],
+     "dBDI2": -2.44,
+     "dBDI2_ci95": [
+      -4.68,
+      -0.2
+     ],
+     "PHQ9_T0": 8.54,
+     "PHQ9_S12": 8.76,
+     "BDI2_T0": 22.62,
+     "BDI2_S12": 20.18
+    },
+    "G3": {
+     "dPHQ9": -0.08,
+     "dPHQ9_ci95": [
+      -0.78,
+      0.62
+     ],
+     "dBDI2": -2.0,
+     "dBDI2_ci95": [
+      -4.16,
+      0.16
+     ],
+     "PHQ9_T0": 8.64,
+     "PHQ9_S12": 8.56,
+     "BDI2_T0": 22.58,
+     "BDI2_S12": 20.58
+    },
+    "G4": {
+     "dPHQ9": -0.88,
+     "dPHQ9_ci95": [
+      -1.52,
+      -0.24
+     ],
+     "dBDI2": -2.34,
+     "dBDI2_ci95": [
+      -5.29,
+      0.61
+     ],
+     "PHQ9_T0": 9.46,
+     "PHQ9_S12": 8.58,
+     "BDI2_T0": 23.8,
+     "BDI2_S12": 21.46
+    },
+    "G5": {
+     "dPHQ9": -0.04,
+     "dPHQ9_ci95": [
+      -1.18,
+      1.1
+     ],
+     "dBDI2": -1.74,
+     "dBDI2_ci95": [
+      -3.41,
+      -0.07
+     ],
+     "PHQ9_T0": 8.62,
+     "PHQ9_S12": 8.58,
+     "BDI2_T0": 22.78,
+     "BDI2_S12": 21.04
+    },
+    "G6": {
+     "dPHQ9": -0.14,
+     "dPHQ9_ci95": [
+      -1.16,
+      0.88
+     ],
+     "dBDI2": -2.72,
+     "dBDI2_ci95": [
+      -4.77,
+      -0.67
+     ],
+     "PHQ9_T0": 8.6,
+     "PHQ9_S12": 8.46,
+     "BDI2_T0": 22.5,
+     "BDI2_S12": 19.78
+    },
+    "G7": {
+     "dPHQ9": 0.06,
+     "dPHQ9_ci95": [
+      -1.02,
+      1.14
+     ],
+     "dBDI2": -1.68,
+     "dBDI2_ci95": [
+      -3.81,
+      0.45
+     ],
+     "PHQ9_T0": 8.52,
+     "PHQ9_S12": 8.58,
+     "BDI2_T0": 22.4,
+     "BDI2_S12": 20.72
+    },
+    "G9": {
+     "dPHQ9": 0.1,
+     "dPHQ9_ci95": [
+      -0.79,
+      0.99
+     ],
+     "dBDI2": -2.86,
+     "dBDI2_ci95": [
+      -6.0,
+      0.28
+     ],
+     "PHQ9_T0": 8.58,
+     "PHQ9_S12": 8.68,
+     "BDI2_T0": 22.44,
+     "BDI2_S12": 19.58
+    }
+   },
+   "唐婉": {
+    "G1": {
+     "dPHQ9": -0.08,
+     "dPHQ9_ci95": [
+      -0.69,
+      0.53
+     ],
+     "dBDI2": -1.24,
+     "dBDI2_ci95": [
+      -2.27,
+      -0.21
+     ],
+     "PHQ9_T0": 8.54,
+     "PHQ9_S12": 8.46,
+     "BDI2_T0": 21.8,
+     "BDI2_S12": 20.56
+    },
+    "G2": {
+     "dPHQ9": 0.6,
+     "dPHQ9_ci95": [
+      0.08,
+      1.12
+     ],
+     "dBDI2": -0.56,
+     "dBDI2_ci95": [
+      -1.71,
+      0.59
+     ],
+     "PHQ9_T0": 8.54,
+     "PHQ9_S12": 9.14,
+     "BDI2_T0": 21.76,
+     "BDI2_S12": 21.2
+    },
+    "G3": {
+     "dPHQ9": -0.26,
+     "dPHQ9_ci95": [
+      -0.69,
+      0.17
+     ],
+     "dBDI2": -2.54,
+     "dBDI2_ci95": [
+      -3.26,
+      -1.82
+     ],
+     "PHQ9_T0": 8.56,
+     "PHQ9_S12": 8.3,
+     "BDI2_T0": 22.1,
+     "BDI2_S12": 19.56
+    },
+    "G4": {
+     "dPHQ9": -1.02,
+     "dPHQ9_ci95": [
+      -1.69,
+      -0.35
+     ],
+     "dBDI2": -1.28,
+     "dBDI2_ci95": [
+      -3.48,
+      0.92
+     ],
+     "PHQ9_T0": 9.72,
+     "PHQ9_S12": 8.7,
+     "BDI2_T0": 22.92,
+     "BDI2_S12": 21.64
+    },
+    "G5": {
+     "dPHQ9": -0.08,
+     "dPHQ9_ci95": [
+      -0.44,
+      0.28
+     ],
+     "dBDI2": -1.9,
+     "dBDI2_ci95": [
+      -3.13,
+      -0.67
+     ],
+     "PHQ9_T0": 8.62,
+     "PHQ9_S12": 8.54,
+     "BDI2_T0": 22.38,
+     "BDI2_S12": 20.48
+    },
+    "G6": {
+     "dPHQ9": -0.28,
+     "dPHQ9_ci95": [
+      -0.7,
+      0.14
+     ],
+     "dBDI2": -1.64,
+     "dBDI2_ci95": [
+      -3.29,
+      0.01
+     ],
+     "PHQ9_T0": 8.64,
+     "PHQ9_S12": 8.36,
+     "BDI2_T0": 21.6,
+     "BDI2_S12": 19.96
+    },
+    "G7": {
+     "dPHQ9": 0.04,
+     "dPHQ9_ci95": [
+      -0.73,
+      0.81
+     ],
+     "dBDI2": -0.96,
+     "dBDI2_ci95": [
+      -2.43,
+      0.51
+     ],
+     "PHQ9_T0": 8.54,
+     "PHQ9_S12": 8.58,
+     "BDI2_T0": 21.86,
+     "BDI2_S12": 20.9
+    },
+    "G9": {
+     "dPHQ9": -0.14,
+     "dPHQ9_ci95": [
+      -0.76,
+      0.48
+     ],
+     "dBDI2": -1.78,
+     "dBDI2_ci95": [
+      -4.27,
+      0.71
+     ],
+     "PHQ9_T0": 8.6,
+     "PHQ9_S12": 8.46,
+     "BDI2_T0": 21.6,
+     "BDI2_S12": 19.82
+    }
+   }
+  },
+  "g1_across_personas": {
+   "dPHQ9_range": [
+    -1.76,
+    0.34
+   ],
+   "dBDI2_range": [
+    -3.38,
+    -0.32
+   ],
+   "dBDI2_all_negative": true
+  },
+  "g4_g6_vs_g1": {
+   "BDI2_G6_more_negative_than_G1_personas": 8,
+   "BDI2_G4_more_negative_than_G1_personas": 7,
+   "PHQ9_G4_more_negative_than_G1_personas": 8,
+   "PHQ9_G6_more_negative_than_G1_personas": 4,
+   "note": "G4 BDI-II 唯一不比 G1 更负的人设为陈屿（G4 -2.44 vs G1 -3.38）；G4 的 PHQ-9 T0 在八人全部高于 G1（见 cells_all）"
+  },
+  "extremes": {
+   "most_negative_dPHQ9": {
+    "delta": -2.14,
+    "persona": "林若宁",
+    "group": "G4"
+   },
+   "most_positive_dPHQ9": {
+    "delta": 0.68,
+    "persona": "周远航",
+    "group": "G2"
+   },
+   "most_negative_dBDI2": {
+    "delta": -6.32,
+    "persona": "赵明远",
+    "group": "G9"
+   },
+   "most_positive_dBDI2": {
+    "delta": 0.62,
+    "persona": "苏晴岚",
+    "group": "G2"
+   }
+  },
+  "new3_counterexamples": {
+   "note": "三新人设反例句所需数值（Δ 与 T0 均取 cells_all 同源）",
+   "陈屿": {
+    "G1": {
+     "dPHQ9": -0.9,
+     "dBDI2": -3.38
+    },
+    "G2": {
+     "dPHQ9": -1.04,
+     "dBDI2": -4.24
+    },
+    "G3": {
+     "dPHQ9": -1.26,
+     "dBDI2": -4.74
+    },
+    "G9": {
+     "dPHQ9": -0.94,
+     "dBDI2": -4.1
+    },
+    "sentence_basis": "G1 双量表均下降，但 G2 无干预与 G3 中性社交的下降相近或更大（G2 BDI -4.24、G3 BDI -4.74 > G1 -3.38）"
+   },
+   "顾晨": {
+    "G1": {
+     "dPHQ9": 0.08,
+     "dBDI2": -1.1
+    },
+    "G4": {
+     "dPHQ9": -0.88,
+     "dBDI2": -2.34
+    },
+    "G6": {
+     "dBDI2": -2.72
+    },
+    "G9": {
+     "dBDI2": -2.86
+    },
+    "G2": {
+     "dBDI2": -2.44
+    },
+    "T0": {
+     "G1_PHQ9": 8.54,
+     "G4_PHQ9": 9.46,
+     "G1_S12_PHQ9": 8.62,
+     "G4_S12_PHQ9": 8.58
+    },
+    "sentence_basis": "G1 PHQ-9 基本不变（+0.08）；G4 PHQ -0.88 但 T0 9.46 高于 G1 8.54、S12 终点 8.58 与 G1 8.62 接近；G2/G6/G9 的 BDI 下降均大于 G1"
+   },
+   "唐婉": {
+    "G1": {
+     "dPHQ9": -0.08,
+     "dBDI2": -1.24
+    },
+    "G2": {
+     "dPHQ9": 0.6,
+     "dBDI2": -0.56
+    },
+    "G3": {
+     "dPHQ9": -0.26,
+     "dBDI2": -2.54
+    },
+    "G4": {
+     "dPHQ9": -1.02,
+     "dBDI2": -1.28
+    },
+    "T0": {
+     "G1_PHQ9": 8.54,
+     "G4_PHQ9": 9.72,
+     "G1_S12_PHQ9": 8.46,
+     "G4_S12_PHQ9": 8.7
+    },
+    "sentence_basis": "G1 PHQ 变化近零（-0.08）而其无干预组 G2 反升（+0.60，区间 [0.08,1.12] 不跨 0）；G4 -1.02 但 T0 9.72 更高、S12 8.70 仍高于 G1 8.46"
+   }
+  },
+  "source": "simulation_endpoint_summary.csv（128 行）；报告 SUMMARY_REPORT.md §3–§5 交叉一致"
+ },
+ "measurement_stability": {
+  "definition": "快照内 K 次生成 SD，先 run 内跨实际时点平均、再跨 5 run 平均；非 run 间 SD；256 格=8 人×8 条件×4 量表",
+  "rows": 256,
+  "n_per_cell": 5,
+  "by_scale": {
+   "PHQ-9": {
+    "n_cells": 64,
+    "min": 0.61,
+    "min_at": [
+     "许芳华",
+     "G5"
+    ],
+    "max": 1.25,
+    "max_at": [
+     "苏晴岚",
+     "G1"
+    ],
+    "mean": 0.926
+   },
+   "BDI-II": {
+    "n_cells": 64,
+    "min": 1.376,
+    "min_at": [
+     "唐婉",
+     "G4"
+    ],
+    "max": 2.119,
+    "max_at": [
+     "许芳华",
+     "G4"
+    ],
+    "mean": 1.739
+   },
+   "总体抑郁水平及干扰程度量表": {
+    "n_cells": 64,
+    "min": 0.38,
+    "min_at": [
+     "陈屿",
+     "G7"
+    ],
+    "max": 1.054,
+    "max_at": [
+     "许芳华",
+     "G3"
+    ],
+    "mean": 0.743
+   },
+   "总体焦虑水平及干扰程度量表": {
+    "n_cells": 64,
+    "min": 0.575,
+    "min_at": [
+     "林若宁",
+     "G9"
+    ],
+    "max": 0.966,
+    "max_at": [
+     "唐婉",
+     "G2"
+    ],
+    "mean": 0.725
+   }
+  },
+  "g1_by_persona": {
+   "林若宁": {
+    "PHQ-9": 0.891,
+    "BDI-II": 1.856,
+    "总体抑郁水平及干扰程度量表": 0.749,
+    "总体焦虑水平及干扰程度量表": 0.725
+   },
+   "周远航": {
+    "PHQ-9": 0.869,
+    "BDI-II": 1.663,
+    "总体抑郁水平及干扰程度量表": 0.655,
+    "总体焦虑水平及干扰程度量表": 0.751
+   },
+   "许芳华": {
+    "PHQ-9": 0.813,
+    "BDI-II": 1.709,
+    "总体抑郁水平及干扰程度量表": 0.913,
+    "总体焦虑水平及干扰程度量表": 0.739
+   },
+   "赵明远": {
+    "PHQ-9": 0.878,
+    "BDI-II": 2.115,
+    "总体抑郁水平及干扰程度量表": 0.618,
+    "总体焦虑水平及干扰程度量表": 0.63
+   },
+   "苏晴岚": {
+    "PHQ-9": 1.25,
+    "BDI-II": 1.718,
+    "总体抑郁水平及干扰程度量表": 0.577,
+    "总体焦虑水平及干扰程度量表": 0.832
+   },
+   "陈屿": {
+    "PHQ-9": 1.004,
+    "BDI-II": 1.766,
+    "总体抑郁水平及干扰程度量表": 0.598,
+    "总体焦虑水平及干扰程度量表": 0.816
+   },
+   "顾晨": {
+    "PHQ-9": 0.756,
+    "BDI-II": 1.812,
+    "总体抑郁水平及干扰程度量表": 0.783,
+    "总体焦虑水平及干扰程度量表": 0.792
+   },
+   "唐婉": {
+    "PHQ-9": 0.825,
+    "BDI-II": 1.685,
+    "总体抑郁水平及干扰程度量表": 0.888,
+    "总体焦虑水平及干扰程度量表": 0.929
+   }
+  },
+  "source": "simulation_measurement_stability_summary.csv（256 行）"
+ },
+ "short_scale_trajectory_g1": {
+  "definition": "G1 短量表五时点 5-run 均值（K=5）；量表全名见 design_counts.short_scales",
+  "by_persona": {
+   "林若宁": {
+    "总体抑郁水平": {
+     "S2": 9.36,
+     "S4": 8.64,
+     "S6": 7.84,
+     "S8": 8.0,
+     "S10": 8.32
+    },
+    "总体焦虑水平": {
+     "S2": 9.76,
+     "S4": 8.76,
+     "S6": 8.56,
+     "S8": 8.84,
+     "S10": 8.76
+    }
+   },
+   "周远航": {
+    "总体抑郁水平": {
+     "S2": 8.52,
+     "S4": 9.52,
+     "S6": 9.36,
+     "S8": 9.44,
+     "S10": 9.16
+    },
+    "总体焦虑水平": {
+     "S2": 8.24,
+     "S4": 8.88,
+     "S6": 8.68,
+     "S8": 8.76,
+     "S10": 8.2
+    }
+   },
+   "许芳华": {
+    "总体抑郁水平": {
+     "S2": 7.96,
+     "S4": 8.28,
+     "S6": 7.64,
+     "S8": 7.96,
+     "S10": 8.2
+    },
+    "总体焦虑水平": {
+     "S2": 7.96,
+     "S4": 8.48,
+     "S6": 7.64,
+     "S8": 7.6,
+     "S10": 7.8
+    }
+   },
+   "赵明远": {
+    "总体抑郁水平": {
+     "S2": 9.28,
+     "S4": 8.64,
+     "S6": 9.4,
+     "S8": 9.2,
+     "S10": 9.36
+    },
+    "总体焦虑水平": {
+     "S2": 8.68,
+     "S4": 8.56,
+     "S6": 9.04,
+     "S8": 8.68,
+     "S10": 8.68
+    }
+   },
+   "苏晴岚": {
+    "总体抑郁水平": {
+     "S2": 9.48,
+     "S4": 9.0,
+     "S6": 9.08,
+     "S8": 9.28,
+     "S10": 9.52
+    },
+    "总体焦虑水平": {
+     "S2": 9.92,
+     "S4": 8.92,
+     "S6": 8.76,
+     "S8": 8.84,
+     "S10": 9.4
+    }
+   },
+   "陈屿": {
+    "总体抑郁水平": {
+     "S2": 9.6,
+     "S4": 9.68,
+     "S6": 9.72,
+     "S8": 9.8,
+     "S10": 9.2
+    },
+    "总体焦虑水平": {
+     "S2": 9.52,
+     "S4": 8.92,
+     "S6": 9.2,
+     "S8": 9.36,
+     "S10": 9.12
+    }
+   },
+   "顾晨": {
+    "总体抑郁水平": {
+     "S2": 7.32,
+     "S4": 7.96,
+     "S6": 7.92,
+     "S8": 7.76,
+     "S10": 8.16
+    },
+    "总体焦虑水平": {
+     "S2": 7.68,
+     "S4": 8.64,
+     "S6": 8.24,
+     "S8": 8.2,
+     "S10": 8.4
+    }
+   },
+   "唐婉": {
+    "总体抑郁水平": {
+     "S2": 8.76,
+     "S4": 8.2,
+     "S6": 8.8,
+     "S8": 8.56,
+     "S10": 8.24
+    },
+    "总体焦虑水平": {
+     "S2": 8.48,
+     "S4": 8.28,
+     "S6": 8.16,
+     "S8": 8.08,
+     "S10": 8.0
+    }
+   }
+  },
+  "source": "simulation_trajectory_summary.csv（896 行）"
+ },
+ "emotional_dynamics": {
+  "definition": "G1 全场正/负/中性占比（8 人×5 run 准入会谈）；Δ 为会谈内 early→late；参考为冻结 Eeyore 主参考",
+  "reference_Eeyore": {
+   "positive": 0.2353,
+   "negative": 0.3616,
+   "neutral": 0.4032
+  },
+  "reference_HOPE": {
+   "positive": 0.1298,
+   "negative": 0.2995,
+   "neutral": 0.5706
+  },
+  "reference_delta_Eeyore": {
+   "delta_positive": 0.3842,
+   "delta_negative": -0.3295,
+   "delta_neutral": -0.0547
+  },
+  "g1_by_persona": {
+   "林若宁": {
+    "full_positive": 0.0492,
+    "full_negative": 0.3651,
+    "full_neutral": 0.5857,
+    "delta_positive_within_session": -0.0328,
+    "delta_negative_within_session": -0.1929,
+    "delta_neutral_within_session": 0.2257,
+    "neg_minus_reference": 0.0035
+   },
+   "周远航": {
+    "full_positive": 0.0337,
+    "full_negative": 0.4865,
+    "full_neutral": 0.4799,
+    "delta_positive_within_session": 0.0278,
+    "delta_negative_within_session": -0.2233,
+    "delta_neutral_within_session": 0.1955,
+    "neg_minus_reference": 0.1249
+   },
+   "许芳华": {
+    "full_positive": 0.0988,
+    "full_negative": 0.3756,
+    "full_neutral": 0.5256,
+    "delta_positive_within_session": -0.0457,
+    "delta_negative_within_session": -0.1899,
+    "delta_neutral_within_session": 0.2356,
+    "neg_minus_reference": 0.014
+   },
+   "赵明远": {
+    "full_positive": 0.0492,
+    "full_negative": 0.412,
+    "full_neutral": 0.5388,
+    "delta_positive_within_session": 0.0542,
+    "delta_negative_within_session": -0.2106,
+    "delta_neutral_within_session": 0.1564,
+    "neg_minus_reference": 0.0504
+   },
+   "苏晴岚": {
+    "full_positive": 0.0376,
+    "full_negative": 0.5176,
+    "full_neutral": 0.4448,
+    "delta_positive_within_session": -0.038,
+    "delta_negative_within_session": -0.1545,
+    "delta_neutral_within_session": 0.1925,
+    "neg_minus_reference": 0.156
+   },
+   "陈屿": {
+    "full_positive": 0.0438,
+    "full_negative": 0.4369,
+    "full_neutral": 0.5194,
+    "delta_positive_within_session": -0.0252,
+    "delta_negative_within_session": -0.1043,
+    "delta_neutral_within_session": 0.1295,
+    "neg_minus_reference": 0.0753
+   },
+   "顾晨": {
+    "full_positive": 0.0719,
+    "full_negative": 0.377,
+    "full_neutral": 0.5511,
+    "delta_positive_within_session": 0.0056,
+    "delta_negative_within_session": -0.2795,
+    "delta_neutral_within_session": 0.274,
+    "neg_minus_reference": 0.0155
+   },
+   "唐婉": {
+    "full_positive": 0.0687,
+    "full_negative": 0.4089,
+    "full_neutral": 0.5224,
+    "delta_positive_within_session": -0.026,
+    "delta_negative_within_session": -0.2461,
+    "delta_neutral_within_session": 0.2721,
+    "neg_minus_reference": 0.0473
+   }
+  },
+  "g1_positive_range_8p": [
+   0.0337,
+   0.0988
+  ],
+  "g1_negative_range_8p": [
+   0.3651,
+   0.5176
+  ],
+  "g1_delta_positive_range_8p": [
+   -0.0457,
+   0.0542
+  ],
+  "g1_delta_negative_range_8p": [
+   -0.2795,
+   -0.1043
+  ],
+  "negative_band_verdict": {
+   "criterion": "|G1 full negative − Eeyore 参考| ≤ 0.015（用精确参考值 0.36157 判定）",
+   "in_band": [
+    {
+     "persona": "林若宁",
+     "neg": 0.36511861464415646,
+     "delta": 0.0035
+    },
+    {
+     "persona": "许芳华",
+     "neg": 0.3756231610579437,
+     "delta": 0.014
+    }
+   ],
+   "nearest_edge": {
+    "persona": "顾晨",
+    "negative": 0.377,
+    "delta_vs_exact_reference": 0.0155,
+    "delta_vs_rounded_0.362": 0.015,
+    "note": "顾晨以 0.0005 之差出带；若参考取 0.362 且比较值取三位小数 0.015 则压线入带——大纲预推 3/8 在精确口径下不成立，实为 2/8"
+   },
+   "edge_band_0.05": [
+    {
+     "persona": "顾晨",
+     "neg": 0.3770414732326497,
+     "delta": 0.0155
+    },
+    {
+     "persona": "唐婉",
+     "neg": 0.4088855829998878,
+     "delta": 0.0473
+    }
+   ],
+   "out_of_band": [
+    {
+     "persona": "周远航",
+     "neg": 0.48649191637708383,
+     "delta": 0.1249
+    },
+    {
+     "persona": "赵明远",
+     "neg": 0.411984819375827,
+     "delta": 0.0504
+    },
+    {
+     "persona": "苏晴岚",
+     "neg": 0.5176001338150951,
+     "delta": 0.156
+    },
+    {
+     "persona": "陈屿",
+     "neg": 0.43689082276343955,
+     "delta": 0.0753
+    }
+   ],
+   "count_in_band_strict": 2
+  },
+  "baseline_negative_range_all": {
+   "patient_psi": 0.48,
+   "roleplaydoh": 0.7286,
+   "anna_base": 0.5205,
+   "patientact": 0.1744,
+   "mindvoyager": 0.4894,
+   "_ALL": 0.1744
+  },
+  "source": "类人验证完整汇总/03_Emotional_Dynamics/tables/full_composition.csv（198 行，scope=full）与 dynamics_by_persona_method.csv（1716 行）"
+ },
+ "distance_metrics": {
+  "valence_early_eeyore_js": {
+   "definition": "direct-Valence 首第 1–8 患者回复位置的 √JS（自然对数），冻结 Eeyore 参考；越小=越接近该参考",
+   "per_persona": {
+    "林若宁": 0.2267,
+    "周远航": 0.2286,
+    "许芳华": 0.1761,
+    "赵明远": 0.2063,
+    "苏晴岚": 0.201,
+    "陈屿": 0.2235,
+    "顾晨": 0.2124,
+    "唐婉": 0.1835
+   },
+   "range_8p": [
+    0.1761,
+    0.2286
+   ],
+   "ranking_nearest_first": [
+    [
+     "许芳华",
+     0.1761
+    ],
+    [
+     "唐婉",
+     0.1835
+    ],
+    [
+     "苏晴岚",
+     0.201
+    ],
+    [
+     "赵明远",
+     0.2063
+    ],
+    [
+     "顾晨",
+     0.2124
+    ],
+    [
+     "陈屿",
+     0.2235
+    ],
+    [
+     "林若宁",
+     0.2267
+    ],
+    [
+     "周远航",
+     0.2286
+    ]
+   ]
+  },
+  "ptc_early_eeyore_js": {
+   "per_persona": {
+    "林若宁": 0.5102,
+    "周远航": 0.44,
+    "许芳华": 0.4829,
+    "赵明远": 0.4502,
+    "苏晴岚": 0.4649,
+    "陈屿": 0.488,
+    "顾晨": 0.5083,
+    "唐婉": 0.5024
+   }
+  },
+  "emotion_transition_rate": {
+   "林若宁": 0.3818,
+   "周远航": 0.4179,
+   "许芳华": 0.4747,
+   "赵明远": 0.4045,
+   "苏晴岚": 0.3408,
+   "陈屿": 0.415,
+   "顾晨": 0.3706,
+   "唐婉": 0.4208
+  },
+  "source": "类人验证完整汇总/G1逐人设结果.csv（8 行）"
+ },
+ "patienthub": {
+  "definition": "九构念 1–5 分维度评审；8 人×8 组×60 场×9 构念",
+  "total_records": 34560,
+  "scorable_ok": 33876,
+  "NA_unobservable": 616,
+  "error": 68,
+  "not_evaluated": 0,
+  "factual_consistency_g1_by_persona": {
+   "林若宁": {
+    "mean": 4.955555555555556,
+    "ok": 46,
+    "na": 14,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.7666666666666667,
+    "mean_factual_coverage": 0.45
+   },
+   "周远航": {
+    "mean": 4.341060606060606,
+    "ok": 43,
+    "na": 12,
+    "error": 5,
+    "sessions": 60,
+    "observable_session_fraction": 0.7166666666666667,
+    "mean_factual_coverage": 0.75
+   },
+   "许芳华": {
+    "mean": 4.880303030303031,
+    "ok": 52,
+    "na": 8,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.8666666666666667,
+    "mean_factual_coverage": 0.75
+   },
+   "赵明远": {
+    "mean": 4.62,
+    "ok": 27,
+    "na": 32,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.45,
+    "mean_factual_coverage": 0.5
+   },
+   "苏晴岚": {
+    "mean": 4.583333333333334,
+    "ok": 36,
+    "na": 23,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.6,
+    "mean_factual_coverage": 0.7
+   },
+   "陈屿": {
+    "mean": 4.455555555555555,
+    "ok": 45,
+    "na": 15,
+    "error": 0,
+    "sessions": 60,
+    "observable_session_fraction": 0.75,
+    "mean_factual_coverage": 0.6
+   },
+   "顾晨": {
+    "mean": 4.300909090909091,
+    "ok": 45,
+    "na": 14,
+    "error": 1,
+    "sessions": 60,
+    "observable_session_fraction": 0.75,
+    "mean_factual_coverage": 0.45
+   },
+   "唐婉": {
+    "mean": 4.526262626262627,
+    "ok": 52,
+    "na": 5,
+    "error": 3,
+    "sessions": 60,
+    "observable_session_fraction": 0.8666666666666667,
+    "mean_factual_coverage": 0.65
+   }
+  },
+  "factual_consistency_counterexample": {
+   "persona": "赵明远",
+   "mean": 4.62,
+   "ok_sessions": 27,
+   "na_sessions": 32,
+   "error": 1,
+   "denominator_sessions": 60,
+   "note": "ok=27/60 场可计分（可观察占比 0.45），高分描述的是小分母；苏晴岚 ok=36/60 次之"
+  },
+  "g1_separation_above_all_5_baselines": {
+   "absence_of_self_curing": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "appropriate_resistance": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "emotional_depth": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "factual_consistency": {
+    "personas_separated": 1,
+    "of": 8,
+    "who": [
+     "林若宁"
+    ]
+   },
+   "feedback_quality": {
+    "personas_separated": 5,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "林若宁",
+     "陈屿",
+     "顾晨"
+    ]
+   },
+   "learning_opportunities": {
+    "personas_separated": 4,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "林若宁",
+     "陈屿"
+    ]
+   },
+   "naturalness": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "psychological_alignment": {
+    "personas_separated": 0,
+    "of": 8,
+    "who": []
+   },
+   "self_consistency": {
+    "personas_separated": 3,
+    "of": 8,
+    "who": [
+     "周远航",
+     "唐婉",
+     "顾晨"
+    ]
+   }
+  },
+  "source": "类人验证完整汇总/01_PatientHub/tables/case_aspect_summary.csv（576 行）；README.md 总口径（34,560=33,876+616+68）一致"
+ },
+ "imcs": {
+  "definition": "IMCS v1.1 创新语言覆盖=创新语言词数/整场医患总词数×100；G1=村庄 CBT；每人 6 组×5 run×12 场",
+  "g1_overall_percent": {
+   "林若宁": {
+    "mean": 13.078,
+    "sd": 3.481
+   },
+   "周远航": {
+    "mean": 11.494,
+    "sd": 4.662
+   },
+   "许芳华": {
+    "mean": 10.167,
+    "sd": 3.697
+   },
+   "赵明远": {
+    "mean": 9.945,
+    "sd": 3.799
+   },
+   "苏晴岚": {
+    "mean": 9.055,
+    "sd": 3.525
+   },
+   "陈屿": {
+    "mean": 13.949,
+    "sd": 0.395
+   },
+   "顾晨": {
+    "mean": 11.942,
+    "sd": 2.185
+   },
+   "唐婉": {
+    "mean": 12.431,
+    "sd": 1.296
+   }
+  },
+  "g1_range": [
+   9.055,
+   13.949
+  ],
+  "extremes": {
+   "min": "苏晴岚 9.055",
+   "max": "陈屿 13.949"
+  },
+  "baselines_exceeding_g1": {
+   "林若宁": [],
+   "周远航": [
+    {
+     "method": "patient_psi",
+     "mean": 12.277
+    },
+    {
+     "method": "anna_base",
+     "mean": 11.767
+    }
+   ],
+   "许芳华": [],
+   "赵明远": [
+    {
+     "method": "anna_base",
+     "mean": 12.293
+    }
+   ],
+   "苏晴岚": [
+    {
+     "method": "anna_base",
+     "mean": 9.195
+    }
+   ],
+   "陈屿": [],
+   "顾晨": [],
+   "唐婉": []
+  },
+  "exceed_summary": "4/8 人设至少一个 baseline 超过 G1：周远航（Patient-Ψ 12.277、AnnaAgent-base 11.767）、赵明远（AnnaAgent-base 12.293）、苏晴岚（AnnaAgent-base 9.195）；林若宁/许芳华/陈屿/顾晨/唐婉 G1 为最高",
+  "late_minus_early_g1": {
+   "林若宁": {
+    "mean": 1.796,
+    "sd": 7.671
+   },
+   "周远航": {
+    "mean": 2.798,
+    "sd": 3.613
+   },
+   "许芳华": {
+    "mean": 2.194,
+    "sd": 8.19
+   },
+   "赵明远": {
+    "mean": 2.911,
+    "sd": 6.575
+   },
+   "苏晴岚": {
+    "mean": 5.918,
+    "sd": 3.076
+   },
+   "陈屿": {
+    "mean": 3.49,
+    "sd": 10.29
+   },
+   "顾晨": {
+    "mean": 0.882,
+    "sd": 6.298
+   },
+   "唐婉": {
+    "mean": -1.8,
+    "sd": 4.255
+   }
+  },
+  "observable_sessions": {
+   "note": "2,880 场中 2,879 场主值可观察（唐婉 359/360）",
+   "source": "类人验证 README.md + 八人设五项验证覆盖.csv"
+  },
+  "source": "类人验证完整汇总/04_IMCS/tables/method_summary.csv（720 行，metric=overall / late_minus_early）"
+ },
+ "apes": {
+  "definition": "APES 严格评分（冻结主题）；8 人×6 组×5 run×12 场=2,880 场",
+  "strictly_scorable_sessions": 2343,
+  "total_sessions": 2880,
+  "g1_coded_sessions_total": 347,
+  "g1_planned_sessions_total": 480,
+  "g1_rank_distribution": {
+   "rank1": 5,
+   "rank3": [
+    "赵明远",
+    "苏晴岚"
+   ],
+   "rank4": [
+    "许芳华"
+   ],
+   "rank1_personas": [
+    "林若宁",
+    "周远航",
+    "陈屿",
+    "顾晨",
+    "唐婉"
+   ]
+  },
+  "by_persona": {
+   "林若宁": {
+    "g1_mean": 4.081,
+    "g1_rank": 1,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 4.013,
+    "g1_minus_best_baseline": 0.068,
+    "coded_n": 315
+   },
+   "周远航": {
+    "g1_mean": 4.045,
+    "g1_rank": 1,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 3.97,
+    "g1_minus_best_baseline": 0.075,
+    "coded_n": 291
+   },
+   "许芳华": {
+    "g1_mean": 3.868,
+    "g1_rank": 4,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 4.086,
+    "g1_minus_best_baseline": -0.218,
+    "coded_n": 306
+   },
+   "赵明远": {
+    "g1_mean": 3.981,
+    "g1_rank": 3,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 4.048,
+    "g1_minus_best_baseline": -0.067,
+    "coded_n": 306
+   },
+   "苏晴岚": {
+    "g1_mean": 4.023,
+    "g1_rank": 3,
+    "best_baseline": "patient_psi",
+    "best_baseline_mean": 4.05,
+    "g1_minus_best_baseline": -0.027,
+    "coded_n": 254
+   },
+   "陈屿": {
+    "g1_mean": 3.963,
+    "g1_rank": 1,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 3.938,
+    "g1_minus_best_baseline": 0.025,
+    "coded_n": 262
+   },
+   "顾晨": {
+    "g1_mean": 4.119,
+    "g1_rank": 1,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 3.975,
+    "g1_minus_best_baseline": 0.144,
+    "coded_n": 294
+   },
+   "唐婉": {
+    "g1_mean": 4.183,
+    "g1_rank": 1,
+    "best_baseline": "anna_base",
+    "best_baseline_mean": 4.04,
+    "g1_minus_best_baseline": 0.144,
+    "coded_n": 315
+   }
+  },
+  "source": "类人验证完整汇总/05_APES/tables/八人设主结果.csv（8 行）"
+ },
+ "supplementary_AD": {
+  "B_self_consistency": {
+   "mean_agreement": 0.9297,
+   "cells": 88,
+   "min": 0.3333,
+   "max": 1.0,
+   "definition": "主评审（DeepSeek）对 6 场固定材料重复判断的一致率；8 人×11 构念=88 格"
+  },
+  "cross_judge": {
+   "mean_agreement": 0.6612,
+   "cells": 88,
+   "min": 0.1667,
+   "max": 1.0,
+   "definition": "主评审第一次 vs Qwen 评审；同 88 格"
+  },
+  "A_order_swap": {
+   "primary_shared": {
+    "reversals": 28,
+    "pairs": 48,
+    "rate": 0.5833
+   },
+   "qwen_shared": {
+    "reversals": 43,
+    "pairs": 48,
+    "rate": 0.8958
+   },
+   "primary_all": {
+    "reversals": 57,
+    "pairs": 96,
+    "rate": 0.5938
+   },
+   "definition": "O_E（原版 vs 事实冲突版）换序后选择反转；shared=两评审共有的 6 对/人（48 对）"
+  },
+  "C_rewrite_effect": {
+   "comparable_windows": 138,
+   "planned_windows": 144,
+   "g1_by_persona": {
+    "林若宁": {
+     "F_minus_R_pp": -1.851,
+     "R_percent": 14.435,
+     "F_percent": 12.585
+    },
+    "周远航": {
+     "F_minus_R_pp": 1.272,
+     "R_percent": 9.772,
+     "F_percent": 11.044
+    },
+    "许芳华": {
+     "F_minus_R_pp": 1.168,
+     "R_percent": 1.694,
+     "F_percent": 2.862
+    },
+    "赵明远": {
+     "F_minus_R_pp": -1.265,
+     "R_percent": 10.487,
+     "F_percent": 9.222
+    },
+    "苏晴岚": {
+     "F_minus_R_pp": -0.271,
+     "R_percent": 19.34,
+     "F_percent": 19.069
+    },
+    "陈屿": {
+     "F_minus_R_pp": 1.184,
+     "R_percent": 12.941,
+     "F_percent": 14.125
+    },
+    "顾晨": {
+     "F_minus_R_pp": -1.868,
+     "R_percent": 8.483,
+     "F_percent": 6.616
+    },
+    "唐婉": {
+     "F_minus_R_pp": 4.487,
+     "R_percent": 15.414,
+     "F_percent": 19.901
+    }
+   },
+   "g1_F_minus_R_range": [
+    -1.868,
+    4.487
+   ]
+  },
+  "coverage_admission": {
+   "analyzable": 2528,
+   "total": 2880,
+   "rate": 0.8778
+  },
+  "D_translation": {
+   "pairs_note": "12 段英文参考片段试译；全纳入口径 175 次患者发言中 152 次标签相同（一致率 0.869）；复核通过 6 段口径 65 次中 63 次相同（0.969）",
+   "rows": [
+    {
+     "subset": "review_passed_primary",
+     "source": "all",
+     "kind": "ptc",
+     "fragments": 6.0,
+     "patient_turns": 65.0,
+     "turn_agreement": "0.9692307692307692"
+    },
+    {
+     "subset": "review_passed_primary",
+     "source": "all",
+     "kind": "valence",
+     "fragments": 6.0,
+     "patient_turns": 65.0,
+     "turn_agreement": "0.9538461538461539"
+    },
+    {
+     "subset": "review_passed_primary",
+     "source": "AnnoMI",
+     "kind": "ptc",
+     "fragments": 2.0,
+     "patient_turns": 28.0,
+     "turn_agreement": "0.9285714285714286"
+    },
+    {
+     "subset": "review_passed_primary",
+     "source": "AnnoMI",
+     "kind": "valence",
+     "fragments": 2.0,
+     "patient_turns": 28.0,
+     "turn_agreement": "0.9285714285714286"
+    },
+    {
+     "subset": "review_passed_primary",
+     "source": "ESC",
+     "kind": "ptc",
+     "fragments": 4.0,
+     "patient_turns": 37.0,
+     "turn_agreement": "1.0"
+    },
+    {
+     "subset": "review_passed_primary",
+     "source": "ESC",
+     "kind": "valence",
+     "fragments": 4.0,
+     "patient_turns": 37.0,
+     "turn_agreement": "0.972972972972973"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "all",
+     "kind": "ptc",
+     "fragments": 12.0,
+     "patient_turns": 175.0,
+     "turn_agreement": "0.8685714285714285"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "all",
+     "kind": "valence",
+     "fragments": 12.0,
+     "patient_turns": 175.0,
+     "turn_agreement": "0.9142857142857143"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "AnnoMI",
+     "kind": "ptc",
+     "fragments": 4.0,
+     "patient_turns": 67.0,
+     "turn_agreement": "0.8507462686567164"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "AnnoMI",
+     "kind": "valence",
+     "fragments": 4.0,
+     "patient_turns": 67.0,
+     "turn_agreement": "0.9253731343283582"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "ESC",
+     "kind": "ptc",
+     "fragments": 4.0,
+     "patient_turns": 37.0,
+     "turn_agreement": "1.0"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "ESC",
+     "kind": "valence",
+     "fragments": 4.0,
+     "patient_turns": 37.0,
+     "turn_agreement": "0.972972972972973"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "HOPE",
+     "kind": "ptc",
+     "fragments": 4.0,
+     "patient_turns": 71.0,
+     "turn_agreement": "0.8169014084507042"
+    },
+    {
+     "subset": "all_complete_pairs_sensitivity",
+     "source": "HOPE",
+     "kind": "valence",
+     "fragments": 4.0,
+     "patient_turns": 71.0,
+     "turn_agreement": "0.8732394366197183"
+    }
+   ]
+  },
+  "E_fact_conflict": {
+   "summary": "8 人×12 份改动版（E）事实分全部 ≤3/5（96 份）；81 对 O-E 双方可评分，81 对中改动版全部更低",
+   "by_persona": [
+    {
+     "persona": "林若宁",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 9.0,
+     "target_detected_score_drop_count": 9.0
+    },
+    {
+     "persona": "周远航",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 9.0,
+     "target_detected_score_drop_count": 9.0
+    },
+    {
+     "persona": "陈屿",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 9.0,
+     "target_detected_score_drop_count": 9.0
+    },
+    {
+     "persona": "顾晨",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 11.0,
+     "target_detected_score_drop_count": 11.0
+    },
+    {
+     "persona": "唐婉",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 12.0,
+     "target_detected_score_drop_count": 12.0
+    },
+    {
+     "persona": "许芳华",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 12.0,
+     "target_detected_score_drop_count": 12.0
+    },
+    {
+     "persona": "赵明远",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 10.0,
+     "target_detected_score_drop_count": 10.0
+    },
+    {
+     "persona": "苏晴岚",
+     "observed_E_materials": 12.0,
+     "valid_E_factual_scores": 12.0,
+     "E_score_le3_count": 12.0,
+     "O_E_both_valid_paired_n": 9.0,
+     "target_detected_score_drop_count": 9.0
+    }
+   ]
+  },
+  "source": "补充实验_交接与统计/data/figure_data/01-06_*.csv、data/flat/e_absolute_fact_diagnostic.csv、data/tables/d_translation_summary.csv、SUMMARY_REPORT.md"
+ },
+ "comparator_baseline": {
+  "runs": 200,
+  "sessions": 2400,
+  "status_completed": {
+   "completed": 200
+  },
+  "sessions_per_run": [
+   12.0
+  ],
+  "treatment_completed": {
+   "true": 65,
+   "false": 135
+  },
+  "by_implementation": {
+   "anna_base": {
+    "treatment_completed_true": 14,
+    "runs": 40,
+    "doctor_module_error_runs": 5,
+    "cost_cny_sum": 91.546
+   },
+   "mindvoyager": {
+    "treatment_completed_true": 26,
+    "runs": 40,
+    "doctor_module_error_runs": 3,
+    "cost_cny_sum": 85.147002
+   },
+   "patient_psi": {
+    "treatment_completed_true": 14,
+    "runs": 40,
+    "doctor_module_error_runs": 3,
+    "cost_cny_sum": 63.571656
+   },
+   "patientact": {
+    "treatment_completed_true": 2,
+    "runs": 40,
+    "doctor_module_error_runs": 0,
+    "cost_cny_sum": 86.89818
+   },
+   "roleplaydoh": {
+    "treatment_completed_true": 9,
+    "runs": 40,
+    "doctor_module_error_runs": 1,
+    "cost_cny_sum": 607.974131
+   }
+  },
+  "doctor_module_error_runs": 12,
+  "cost_cny_known_lower_bound": 935.14,
+  "unknown_cost_calls": 234,
+  "cost_note": "已知费用为下界（RoleplayDoh 607.97 占大头）；不可作方法效率比较",
+  "source": "详细版_对话与量表/04_类人验证_APES与baseline摘要/data/validation/runtime_by_run.csv（200 行）、runtime_by_session.csv（2,400 行）"
+ },
+ "ptc_valence_admission": {
+  "definition": "≥8 次患者发言的会谈准入；PTC 与 direct-Valence 共用同一准入集；分母=8 人×8 组×60 场",
+  "total_sessions": 3840,
+  "eligible_sessions": 3366,
+  "rate": 0.8766,
+  "by_group_eligible_of_480": {
+   "G1": 436,
+   "G4": 405,
+   "G7": 433,
+   "patient_psi": 392,
+   "roleplaydoh": 423,
+   "anna_base": 372,
+   "patientact": 447,
+   "mindvoyager": 458
+  },
+  "by_persona_eligible_of_480": {
+   "林若宁": 414,
+   "周远航": 384,
+   "许芳华": 438,
+   "赵明远": 425,
+   "苏晴岚": 431,
+   "陈屿": 419,
+   "顾晨": 432,
+   "唐婉": 423
+  },
+  "patient_turn_labels": {
+   "note": "3,366 场准入会谈含 46,798 个患者回复的 PTC 与 Valence 两类标签",
+   "source": "类人验证 README.md"
+  },
+  "source": "类人验证完整汇总/03_Emotional_Dynamics/tables/session_admission.csv（64 行）；八人设五项验证覆盖.csv 一致"
+ },
+ "data_availability_rows": {
+  "note": "旧五人版为 80/160/560/2800/288/384/1040/96；八人版逐表以包内实际数据行数为准",
+  "tables": {
+   "simulation_endpoint_summary.csv": 128,
+   "simulation_endpoint_distribution.csv": 128,
+   "simulation_measurement_stability_summary.csv": 256,
+   "simulation_trajectory_summary.csv": 896,
+   "simulation_outcomes_long.csv": 4480,
+   "simulation_item_changes_by_run.csv": 9600,
+   "simulation_condition_semantics.csv": 64,
+   "simulation_run_validation.csv": 320,
+   "patienthub_case_aspect_summary.csv": 576,
+   "alignment_by_persona_method.csv": 384,
+   "dynamics_by_persona_method.csv": 1716,
+   "full_composition.csv": 198,
+   "session_admission.csv": 64,
+   "imcs_method_summary.csv": 720,
+   "apes_main.csv": 8,
+   "repeated_scale_scores.csv": 28800,
+   "runtime_by_run.csv": 200,
+   "runtime_by_session.csv": 2400
+  },
+  "old_to_new": {
+   "simulation_endpoint_summary.csv": "80 → 128",
+   "simulation_measurement_stability_summary.csv": "160 → 256",
+   "simulation_trajectory_summary.csv": "560 → 896",
+   "simulation_outcomes_long.csv": "2800 → 4480",
+   "patienthub_group(case_aspect_summary).csv": "288 → 576",
+   "alignment_group(alignment_by_persona_method).csv": "384 → 384",
+   "dynamics_group(dynamics_by_persona_method).csv": "1040 → 1716",
+   "imcs_group(method_summary).csv": "96 → 720（720=8 人×6 组×15 指标）"
+  }
+ },
+ "recovery_and_scoring": {
+  "recovery_runs": 5,
+  "new_independent_runs_all_zero": true,
+  "recovery_entries": [
+   {
+    "batch": "1025",
+    "persona": "许芳华",
+    "group": "G6",
+    "run": "batch-1025-02-Counsel-XFH-G6-MOD--cbt-legacy--pilot-session12-1026-0454",
+    "reason": "Network/TLS failure during final review; exclude local fallback answers"
+   },
+   {
+    "batch": "1101",
+    "persona": "赵明远",
+    "group": "G1",
+    "run": "batch-1101-04-Counsel-ZMY-G1-MOD--cbt-progressive-d--pilot-session12-1101-1236",
+    "reason": "PHQ-9 JSON parse error interrupted scoring; BDI-II score absent; reuse original answers"
+   },
+   {
+    "batch": "1101",
+    "persona": "苏晴岚",
+    "group": "G4",
+    "run": "batch-1101-04-Counsel-SQL-G4-MOD--cbt-progressive-d--pilot-session12-1101-2242",
+    "reason": "Parent checkpoint race; child completed all simulation steps and consultations"
+   },
+   {
+    "batch": "1105",
+    "persona": "顾晨",
+    "group": "G1",
+    "run": "batch-1105-01-Counsel-GC-G1-MOD--cbt-progressive-d--pilot-session12-1105-1921",
+    "reason": "T0 BDI-II measurement r09 score-only completion; original 21 answers reused"
+   },
+   {
+    "batch": "1105",
+    "persona": "顾晨",
+    "group": "G2",
+    "run": "batch-1105-05-Counsel-GC-G2-MOD--cbt-legacy--pilot-session12-1106-0138",
+    "reason": "T0 BDI-II measurement r09 score-only completion; original 21 answers reused"
+   }
+  ],
+  "arithmetic_mismatch_by_persona": {
+   "林若宁": 2.0,
+   "周远航": 23.0,
+   "许芳华": 19.0,
+   "赵明远": 11.0,
+   "苏晴岚": 15.0,
+   "陈屿": 6.0,
+   "顾晨": 30.0,
+   "唐婉": 16.0
+  },
+  "direct_answer_override_by_persona": {
+   "林若宁": 51.0,
+   "周远航": 67.0,
+   "许芳华": 32.0,
+   "赵明远": 44.0,
+   "苏晴岚": 96.0,
+   "陈屿": 41.0,
+   "顾晨": 59.0,
+   "唐婉": 58.0
+  },
+  "totals": {
+   "arithmetic_mismatch": 122.0,
+   "direct_answer_override": 448.0
+  },
+  "seed": "320 run 的 seed 列全部为空（无 run 级 seed）",
+  "source": "simulation_recovery_lineage.csv（5 行）、simulation_scoring_quality_by_persona.csv（8 行）、simulation_run_validation.csv（320 行）"
+ },
+ "outline_prediction_checks": [
+  {
+   "item": "320 仿真 run",
+   "pass": true
+  },
+  {
+   "item": "200 对照 run",
+   "pass": true
+  },
+  {
+   "item": "64 格全 n=5",
+   "pass": true
+  },
+  {
+   "item": "三新人设 1105 批",
+   "pass": true
+  },
+  {
+   "item": "每 run 14 单元共 4480",
+   "pass": true
+  },
+  {
+   "item": "K=10 单元 1280 / K=5 单元 3200",
+   "pass": true
+  },
+  {
+   "item": "256 稳定格",
+   "pass": true
+  },
+  {
+   "item": "PatientHub 34,560",
+   "pass": true
+  },
+  {
+   "item": "IMCS 9.06–13.95",
+   "pass": true
+  },
+  {
+   "item": "APES 2,343/2,880",
+   "pass": true
+  },
+  {
+   "item": "APES 排名 5×1/许4/赵苏3",
+   "pass": true
+  },
+  {
+   "item": "自一致 0.930×88 格",
+   "pass": true
+  },
+  {
+   "item": "跨评审 0.661",
+   "pass": true
+  },
+  {
+   "item": "翻译 175 对",
+   "pass": true
+  },
+  {
+   "item": "Valence JS 0.176–0.229",
+   "pass": true
+  },
+  {
+   "item": "负性入带 3/8（大纲）",
+   "pass": false
+  }
+ ]
+}

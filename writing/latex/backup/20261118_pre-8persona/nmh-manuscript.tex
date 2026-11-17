@@ -1,0 +1,383 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%  Behavioural characterisation of a generative-agent patient simulator
+%%
+%%  Template: Springer Nature LaTeX (sn-jnl.cls)
+%%  Reference style: sn-nature (numbered)
+%%  Compile (from writing/latex/):
+%%    latexmk -cd -pdf -interaction=nonstopmode -halt-on-error nmh-manuscript.tex
+%%
+%%  Every number in this manuscript is taken from writing/latex/fact-sheet.md
+%%  (analysis version a20261103_02 of the five-persona handover package).
+%%  All results are descriptive simulation results: n = 5 independent outer
+%%  runs per persona x condition cell, 95% t intervals (df = 4) that are not
+%%  significance tests and carry no multiplicity correction.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[sn-nature,pdflatex]{sn-jnl}
+
+%%%% Standard Packages
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage[title]{appendix}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{tabularray}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{url}
+
+\raggedbottom
+
+%% Float placement: the manuscript carries ten figure floats (12 image
+%% files) and four tables, several of them full-width; relax the default
+%% fractions so that floats sit with the text that cites them instead of
+%% queueing to the end.
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.9}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+\begin{document}
+
+%%====================================================================
+%%  Title
+%%====================================================================
+\title[A generative-agent patient simulator]{A generative-agent patient simulator does not reproduce the rise in positive affect seen in human support dialogue}
+
+\author*[1]{\fnm{[Author 1]} \sur{[Surname]}}\email{author1@example.org}
+
+\author[1]{\fnm{[Author 2]} \sur{[Surname]}}\email{author2@example.org}
+
+\author[1]{\fnm{[Author 3]} \sur{[Surname]}}\email{author3@example.org}
+
+\author[1]{\fnm{[Author 4]} \sur{[Surname]}}\email{author4@example.org}
+
+\affil*[1]{\orgdiv{[Department]}, \orgname{[Institution]}, \orgaddress{\city{[City]}, \country{[Country]}}}
+
+%%====================================================================
+%%  Abstract  (<=150 words, no citations)
+%%====================================================================
+\abstract{Large-language-model patient simulators are increasingly used to train and evaluate cognitive behavioural therapy (CBT) delivery, yet their behaviour has rarely been characterised at persona level, against controlled conditions, or against a fixed reference. We characterise one such simulator. Five personas completed eight conditions with five independent outer runs per cell ($n = 5$); three automated probes covered three platform conditions and five adapted comparators, a fourth covered the full-CBT condition and all five comparators, and only two are anchored to a frozen cross-corpus reference. No condition was consistently favoured once the baseline imbalance is noted; the probes disagreed, and none is calibrated against expert gold. The clearest difference was distributional: the simulator did not reproduce the reference's within-session rise in positive affect, and in only two of four personas was its negative-affect share close to the reference's. These are conditional behavioural descriptions, not evidence of clinical efficacy or mechanism.}
+
+\keywords{Generative agents, Patient simulation, Cognitive behavioural therapy, Behavioural characterisation, Large language models, Mental health}
+
+\maketitle
+
+%%====================================================================
+%%  Opening (no section heading)
+%%====================================================================
+
+Depression is among the most burdensome conditions worldwide~\cite{who2022}. Cognitive behavioural therapy (CBT) is a first-line treatment whose effects are moderate to large relative to waitlist and usual-care controls~\cite{cuijpers2013,hofmann2012}, with efficacy documented across age groups~\cite{cuijpers2020}. Response is nevertheless heterogeneous, and the processes that maintain or erode gains after treatment ends remain incompletely characterised~\cite{teasdale1988}.
+
+A long-standing question concerns how much of CBT's effect is attributable to its specific techniques and how much to non-specific factors. The specific techniques include cognitive restructuring, which descends from the cognitive model of depression~\cite{beck1967}, together with behavioural experiments and structured session progression; the non-specific factors include alliance, regular professional contact and empathic listening~\cite{lambert1992}. Component-analysis trials, which compare a full package with a dismantled variant that retains the common factors, provide the most direct clinical evidence~\cite{jacobson1996}. We do not address that question here. No condition in this study is a dismantled therapy delivered to a patient, and none of our contrasts is a component analysis: the paper is a characterisation of simulator behaviour, not a test of therapeutic mechanism.
+
+Patient simulators (language-model agents that portray a person with a mental-health condition) are now used to train clinicians and to evaluate therapy delivery~\cite{liu2025,yosef2025}. This use was anticipated in proposals for the responsible development of language models in behavioural healthcare~\cite{stade2024}, and it now spans the generative tasks surveyed in mental-health care~\cite{hua2025}. Published simulators span CBT-oriented cognitive models for training~\cite{wang2024patientpsi}, expert-elicited interaction principles~\cite{louie2024roleplaydoh}, emotion and memory dynamics across sessions~\cite{wang2025annaagent}, theory-grounded clients with trust-gated disclosure~\cite{sabour2026patientact} and client simulators built to evaluate therapists~\cite{kim2025mindvoyager}. Because such simulators are used to judge whether a trainee or a model has delivered therapy competently, their behaviour is not a neutral object: an evaluation inherits whatever regularities the simulator supplies. Generative agents, which maintain memories, plan and converse inside a simulated social world~\cite{park2023,gao2024}, carry the agent-based tradition of simulating human systems~\cite{bonabeau2002} from a single dialogue partner to a persistent social context. They also allow the same simulated patient to be observed across many sessions and several environments. Their evaluation, however, has largely taken the form of a single plausibility judgement on a single interaction: a rater or a model scores one transcript, or one simulated patient is compared with one reference~\cite{liu2025,yosef2025}.
+
+A recent framework for artificial-intelligence (AI) agent behavioural science organises the determinants of agent behaviour into three classes: intrinsic attributes of the model and its persona, environmental constraints, and behavioural feedback from other agents~\cite{chen2026agentbehavior}. Behaviour, on this view, emerges from the integration of a model into an agentic system operating in a specific context, not solely from the model's internal architecture; environmental factors, social cues and interaction feedback shape behaviour over time. The recommended method is systematic observation, designed intervention and theory-guided interpretation rather than inference from internal mechanisms alone~\cite{chen2026agentbehavior}.
+
+That framework has not, to our knowledge, been carried into clinical psychological behaviour, and patient-simulator evaluation has not supplied the two ingredients that would let it be tested there. First, behaviour has rarely been observed with independent repetition per persona and condition, so that within-configuration variability could be separated from between-configuration difference. Second, comparison with human dialogue has rarely been anchored to a fixed reference distribution under a shared labelling protocol, which is what allows a difference to be attributed to behaviour rather than to the labeller.
+
+Comparable methodology exists outside the clinical setting. Personality expression in language models has been assessed with psychometric instruments~\cite{serapio2025}, language-model scoring of open-ended text has been checked against human ratings~\cite{wright2026}, and simulation of human populations has been compared with ground-truth survey data~\cite{qu2024}. Language-model performance has likewise been tested against human performance on standard tasks~\cite{strachan2024}. Computational psychiatry has likewise argued for quantitative, model-based accounts of mental-health phenomena~\cite{montague2012,hauser2022}, with interpersonal dynamics in psychopathology an explicit target of such models~\cite{zavlis2025}. The empirical structure of psychopathology has also been probed inside language models~\cite{kambeitz2025nmh}. Proposals for generative agents in mental-health research remain, however, largely conceptual~\cite{kambeitz2025npj,doraiswamy2025,rhoads2024}. Evaluations of language-model therapy delivery have focused on the therapist rather than on the simulated patient, whether in randomised trials and meta-analyses of chatbot-delivered CBT~\cite{heinz2025,hang2026} or in conversational evaluations of diagnostic and counselling agents~\cite{tu2025,johri2025,rollwage2026,yosef2025}.
+
+Here we characterise, rather than explain, the behaviour of one generative-agent patient simulator. Five personas each completed eight conditions with five independent outer runs per cell. Three platform conditions were additionally compared with five adapted comparator implementations on four automated probes, only two of which are anchored to a frozen cross-corpus human reference. Three of the probes covered all three platform conditions, and one covered the full-CBT condition together with the five comparators. We ask what a configured persona looks like at baseline on two depression instruments, whether conditions order consistently across personas and instruments, and how simulated emotional expression compares with the reference under a shared labelling protocol. Characterisation here means measurement without perturbation: no patient is exposed, no treatment is withheld, and no condition is asserted to be better than another. We report no mechanism test, no efficacy estimate and no ranking of conditions.
+
+%%====================================================================
+%%  Results
+%%====================================================================
+\section{Results}\label{sec:results}
+
+\subsection*{Persona is the unit of inference and probe coverage is partial}
+
+Each combination of persona and condition is a set of five independent outer runs ($n = 5$), and every statistic below is computed at that level. Sessions, patient turns, instrument items, frozen snapshots and repeat generations within a run are repeated observations of one run and do not add to $n$. The simulation design comprises 200 runs (5 personas $\times$ 8 conditions $\times$ 5) and the comparator design 100 runs (4 personas $\times$ 5 implementations $\times$ 5). Each simulation run contributes 14 timepoint $\times$ instrument units, so the 200 runs yield 2,800 snapshot $\times$ instrument units, and the two designs are analysed separately and never summed (Fig.~\ref{fig:design}, Table~\ref{tab:conditions}).
+
+Probe coverage is partial. PatientHub, PTC and direct-Valence were evaluated on 160 runs (1,920 sessions) and IMCS on 120 runs (1,440 sessions); both figures are overlapping subsets of the runs already counted, and neither is an additional sample. Conditions G2, G3, G5, G6 and G9 carry no probe evaluation at all. Su Qinglan contributes simulation runs but no comparator runs and no probe records; those cells are empty, not zero, and are reported as pending (Fig.~\ref{fig:design}, Extended Data Figs.~1 and 3, Extended Data Tables~1 and 2).
+
+\begin{tableorg}[tbp]
+\centering
+\caption{Condition definitions. Each condition is a configuration overlay applied to a common base; overlay hashes are identical across the five personas. Every persona $\times$ condition cell contains five independent outer runs ($n = 5$). Probe coverage is not uniform: PatientHub, PTC and direct-Valence cover G1, G4 and G7 in four personas, and IMCS covers G1 only; G2, G3, G5, G6 and G9 have scale endpoints but no probe evaluation. Controllers are archived per persona $\times$ condition cell (40 rows in \texttt{simulation\_condition\_semantics.csv}).}\label{tab:conditions}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tblr}{colspec={Q[0.72cm,l]Q[1.85cm,l]Q[2.35cm,l]Q[2.15cm,l]Q[2.05cm,l]Q[0.5cm,l]Q[1.85cm,l]}, colsep=2.5pt, hline{1,Z}={0.6pt}, hline{2}={0.3pt}}
+Code & Scene and contact & Technique content & Memory state & Controller & $n$ & Probe layer \\
+G1 & Village CBT; doctor session every 6 steps (12 sessions) & Full 12-session CBT outline; session prompts, dialog judge, session evaluation, consult history, homework loop & Full memory writing & \mbox{progressive-d} & 5 & PatientHub, PTC, Valence, IMCS \\
+G2 & No contact; step-triggered scales with virtual session labels & None & Full memory writing; dynamic depression state active & legacy & 5 & none \\
+G3 & Neutral resident chat every 6 steps & Neutral daily-affairs script & Full memory writing & legacy & 5 & none \\
+G4 & Counselling room; doctor session as G1 & CBT doctor--patient intervention as G1 & Full memory writing & \mbox{progressive-d} & 5 & PatientHub, PTC, Valence \\
+G5 & Negative resident chat, as G3 & Negative-valence script (low responsiveness, misattunement, frustration) & Full memory writing & legacy & 5 & none \\
+G6 & Supportive counselling; contact matched to G1 & Non-directive, validation-focused; no CBT prompts, judge, evaluation or homework & Full memory writing; consult history retained & legacy & 5 & none \\
+G7 & Memory-write ablation, as G1 & Full CBT as G1 & Principal general-purpose writes blocked (event, thought, chat); starting materials, complaint graph and consult history retained & \mbox{progressive-d} & 5 & PatientHub, PTC, Valence \\
+G9 & Positive resident chat, as G3 & Positive-valence script & Full memory writing & legacy & 5 & none \\\end{tblr}
+\end{tableorg}
+
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F01_design_coverage.pdf}
+\caption{Design and evaluation coverage. Each row is a persona and each column a run family: 40 simulation runs (8 conditions $\times$ 5), 25 comparator runs (5 implementations $\times$ 5), 40 probe-evaluated runs (PatientHub, PTC and direct-Valence) and 30 IMCS-coded runs. The probe columns are overlapping subsets of the simulation and comparator runs and are not additional samples. Five personas contribute simulation runs (200 in total) and four contribute comparator and probe runs (100 and 160 runs respectively); Su Qinglan's comparator and probe cells are pending rather than zero. Each cell contains five independent outer runs ($n = 5$), so no patient-level or population-level inference is possible; no interval is plotted in this figure.}\label{fig:design}
+\end{figure}
+
+
+\subsection*{The configured severity label holds for one instrument but not the other}
+
+Severity was configured as moderate for three of the four batches (1024, 1025 and 1101). At T0 the PHQ-9~\cite{kroenke2001} five-run mean for the full-CBT condition (G1) ranged from 8.24 to 10.48 across the five personas. Against the bands applied by the assessment prompt (5--9 mild, 10--14 moderate), one persona's interval lay entirely inside the mild band, one lay above it but below the 10-point boundary, three crossed that boundary, and none lay entirely inside the moderate band. On the BDI-II~\cite{beck1996}, administered to the same runs, the T0 means ranged from 22.14 to 26.20 and all five intervals lay entirely inside the 20--28 moderate band (Extended Data Table~1).
+
+The configured label is therefore carried by one instrument and not by the other: the same five runs place the same personas in different severity bands depending on which instrument is read. Severity annotations are archived per batch manifest. Manifests for three of the four batches (1024, 1025 and 1101) cover 160 of the 200 runs and label all of them moderate. The 0929 batch (40 runs) has no manifest in that directory, so coverage is 160/200 rather than 200/200 (Extended Data Table~1).
+
+\subsection*{Condition contrasts do not order by type or valence and are confounded by baseline imbalance}
+
+No condition was consistently favoured once the baseline imbalance is noted. G6 fell further than G1 on the BDI-II in all five personas, by 0.4 to 1.5 points, but it also started higher in all five (T0 BDI-II 22.28--26.30 versus 22.14--26.20). G4 likewise fell further in all five, by 0.1 to 2.3 points, and started higher in all five on both instruments (T0 PHQ-9 8.60--11.30 versus 8.24--10.48). An endpoint contrast therefore cannot be read as an effect, and the same caveat applies to every contrast in Fig.~\ref{fig:endpoints}. G1's own change depended on the instrument: its $\Delta$PHQ-9 spanned $-1.76$ to $+0.34$ points across the five personas, whereas every $\Delta$BDI-II was negative, between $-3.18$ and $-0.32$.
+
+The negative-contact condition (G5) is the clearest counterexample to a valence ordering. On the PHQ-9 it fell in four of the five personas, which is the opposite of what increased negative contact would predict. In every persona it fell further than G2 (by 0.1 to 1.7 points), although on the BDI-II it fell further than G2 in only three. Two single cells are worth naming rather than averaging. Zhao Mingyuan's G9 $\Delta$BDI-II was the largest in the study, $-6.32$ points ($-8.05$ to $-4.59$; $n = 5$). Lin Ruoning's no-intervention $\Delta$BDI-II, $-3.64$, was more negative than her own G1 value of $-3.18$, and Su Qinglan's G2 change was $+0.62$; these two cells are what most directly forbid reading the platform conditions as uniformly beneficial.
+
+Every interval here is descriptive and none has been corrected for multiplicity. Intervals overlap across conditions in most personas but not all: Zhao Mingyuan's BDI-II interval for G9 lies wholly below his G1 and G7 intervals. The per-persona differences above are reported individually rather than averaged (Fig.~\ref{fig:endpoints}); item-level changes are shown in Supplementary Fig.~1.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F02_phq9_change.pdf}\\[3pt]
+\includegraphics[width=\textwidth]{figures/F03_bdi2_change.pdf}
+\caption{Endpoint change by condition. Top, PHQ-9; bottom, BDI-II. Each point is the mean within-run change from T0 to S12 across five independent outer runs ($n = 5$) for one persona $\times$ condition cell; horizontal bars are descriptive 95\% $t$ intervals (df $= 4$) and are not significance tests. Negative values denote a lower score at S12. All 40 persona $\times$ condition cells are complete and no value is imputed. The two instruments are on separate scales and share no axis. Personas are shown separately because persona and batch are confounded; no cross-persona mean is computed and no ranking is implied. Intervals overlap across conditions in most but not all personas (Zhao Mingyuan's BDI-II G9 interval lies below his G1 and G7 intervals), and T0 values differ between conditions (endpoint source table; G1 values in Extended Data Table~1), so no contrast in this figure is an effect estimate.}\label{fig:endpoints}
+\end{figure}
+
+
+\subsection*{Repeat-generation variability sets the resolution of every score}
+
+Each frozen snapshot was scored ten times for the long instruments and five times for the short scales, and the resulting within-snapshot variability is large enough to set the resolution of every score. Averaged over the 40 persona $\times$ condition cells, the within-snapshot standard deviation (SD) was 1.77 BDI-II points, 0.94 PHQ-9 points and about 0.72 points on each short scale, with cell-level values on the two long instruments spanning 0.61 to 2.12 points (Fig.~\ref{fig:stability}).
+
+This SD is the spread of repeated generations from one frozen state. It is not run-to-run variation, not a confidence interval, and not evidence of validity. Its practical consequence is that a single BDI-II generation moves by about 1.8 points against a typical per-persona change of 1 to 3 points. A directional statement therefore requires a run-level mean over repeated generations aggregated over five runs.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F04_measurement_stability.pdf}
+\caption{Repeat-generation variability within frozen snapshots. Each cell is the mean within-snapshot SD of scores generated $K = 10$ times (PHQ-9, BDI-II) or $K = 5$ times (overall depression and overall anxiety short scales) from the same frozen snapshot, averaged within each run across realised timepoints and then across the five runs of the cell ($n = 5$). Values are in instrument points and each panel carries its own colour scale. This quantity is not run-to-run variation, is not a confidence interval and says nothing about validity; no interval is plotted. All 160 persona $\times$ condition $\times$ instrument cells are present and no value is imputed.}\label{fig:stability}
+\end{figure}
+
+
+\subsection*{Short-scale trajectories are not monotonic within a run}
+
+At the five intermediate points (S2--S10) the short scales did not fall monotonically. Zhou Yuanhang's G1 overall-depression score rose from 8.52 at S2 to 9.52 at S4 before ending at 9.16, and the other personas traced equally uneven paths over the same points (Extended Data Fig.~1). Interval widths at several points approached or exceeded one point, so no segment can be described as the phase of steepest improvement. The short scales are not administered at T0 or S12 and share no axis with the long instruments. The S labels are protocol positions, and for G2 they derive from a virtual step mapping rather than from completed sessions.
+
+\subsection*{The simulated patient matches the reference's negative-affect share in two of four personas but not its rise in positive affect}
+
+The clearest difference in the study was distributional, and it rests on a shared labelling protocol. The human reference comprises 266 published fragments (177 from ESC~\cite{liu2021esconv}, 58 from HOPE~\cite{malhotra2022hope} and 31 from AnnoMI~\cite{wu2022annomi}) in 253 source:id clusters and 3,796 patient turns. In the reference the positive share rose from 0.072 early in a session to 0.456 late ($\Delta$pos $+0.384$), while the negative share fell from 0.516 to 0.186 ($\Delta$neg $-0.329$).
+
+G1 did not reproduce that rise. Its late-minus-early change in the positive share lay between $-0.05$ and $+0.06$ in all four personas, flat around zero and less than one-sixth of the reference change. The negative share nevertheless fell within sessions in every persona, and the full-session negative share was close to the reference value of 0.362 in two personas (0.365 and 0.376) but higher in the other two (0.412 and 0.486). The neutral share exceeded the reference value of 0.403 in all four. The simulated patient converts negative affect into neutral expression rather than into positive expression. For Lin Ruoning, the one persona with all five comparators coded, the same discrepancy ran the other way: the comparators' positive share rose by about 0.15 under three implementations and stayed near zero under the other two.
+
+Distance measures did not reproduce this ordering. On direct-Valence $\sqrt{\mathrm{JS}}$ distance G1 lay below all five comparators in four of four personas. Yet it ranked first to third among the eight groups depending on the persona, and in three of the four another platform condition lay closer to the reference than G1 did (Fig.~\ref{fig:emotion}). On PTC distance G1 lay above PatientAct~\cite{sabour2026patientact} and MindVoyager~\cite{kim2025mindvoyager} in four of four personas but ranked fifth to eighth of the eight groups (Supplementary Fig.~2).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F09_emotional_dynamics.pdf}\\[3pt]
+\includegraphics[width=\textwidth]{figures/F08_valence_reference.pdf}
+\caption{Emotional expression against a frozen human reference. Top, direct-Valence composition over whole sessions (upper row: negative, neutral and positive shares of labelled patient turns) and within-session change in the positive share (lower row: late minus early patient position, in percentage points); the reference values for Eeyore are 36.2\% negative, 40.3\% neutral and a $\Delta$pos of $+38.4$ percentage points. Bottom, direct-Valence $\sqrt{\mathrm{JS}}$ distance to the Eeyore reference (filled) and to the HOPE-only sensitivity reference (open). Distances use patient turns 1--8 and sessions with at least eight patient turns (1,661 of 1,920); sessions below that threshold are excluded and retained as missing rather than imputed. A smaller distance means a label distribution closer to the reference, not a more human patient overall. Four personas, $n = 5$ runs per cell; points are means and intervals are the 95\% run bootstrap of the original report (20,000 draws), not $t$ intervals. The reference comprises 266 published fragments (177 ESC, 58 HOPE, 31 AnnoMI; 3,796 patient turns in 253 source:id clusters); ESC and AnnoMI are English while the simulated sessions are Chinese, and both sides were labelled by the same judge without relabelling.}\label{fig:emotion}
+\end{figure}
+
+
+\subsection*{Expressive quality is construct-specific and the count of separations is condition-dependent}
+
+Expressive quality was scored on nine rubric constructs. How often a platform condition separated from the comparators depended on the condition: six of the 36 persona $\times$ construct cells lay strictly above the highest comparator value for G1 (one further cell tied), seven for G4 and four for G7 (three ties). The separations ran in both directions. G1 exceeded the highest comparator on feedback quality and learning opportunities in two personas but fell below AnnaAgent-base~\cite{wang2025annaagent} in the other two, and emotional depth was highest in a comparator in three of the four personas, by up to 0.6 points (Fig.~\ref{fig:quality}).
+
+Factual consistency for Zhao Mingyuan's G1 (4.620) rests on 27 of 60 sessions with scorable items (32 unobservable, 1 error), so the mean describes a small denominator rather than consistent performance. Across the four personas the probe produced 17,280 records: 16,841 scorable, 408 unobservable (NA) and 31 error. NA was never set to zero, and the nine constructs were never summed into a total (Fig.~\ref{fig:quality}, Extended Data Table~3).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F07_patienthub_dimensions.pdf}
+\caption{Expressive quality on nine constructs (PatientHub v1.2.0). Four persona panels; rows are the three platform conditions and the five comparator implementations; columns are the nine rubric constructs, each scored 1--5. Each cell is the mean over $n = 5$ runs and no interval is plotted. Unobservable (NA) entries are excluded from means rather than set to zero, so denominators differ between cells; the first seven constructs are human-likeness constructs and the last two are teaching-utility constructs, they are different constructs and are never summed into a total. Values are model-based rubric scores, not expert-validated ratings.}\label{fig:quality}
+\end{figure}
+
+
+\subsection*{Innovative-language coverage varies by persona and comparator}
+
+IMCS coverage of innovative language was 9.9\% to 13.1\% for G1 across the four personas, and it was not the highest value in every persona: Patient-$\Psi$~\cite{wang2024patientpsi} exceeded G1 for Zhou Yuanhang and AnnaAgent-base for Zhao Mingyuan. The longitudinal movement is of the same order as its own noise. Within G1 the late-minus-early change was 1.8 to 2.9 percentage points against run-to-run SDs of 3.6 to 8.2, so the movement was non-monotonic in three of the four personas and only Zhou Yuanhang rose from phase to phase.
+
+IMCS covers G1 and the five comparator implementations only (120 runs, 1,440 sessions); G4 and G7 were not coded, and the reported SD is a run-to-run 1 SD, not a confidence interval. These are exploratory process quantities from an LLM-assisted coding scheme, not evidence that deep psychological change occurred (Extended Data Fig.~2).
+
+%%====================================================================
+%%  Discussion
+%%====================================================================
+\section{Discussion}\label{sec:discussion}
+
+Only one difference in this study stands out clearly, and its weight comes from the comparison rather than from the numbers. The valence comparison places two label distributions produced by the same judge under the same rubric side by side, and assumes that the judge's error runs in the same direction on both sides so that it cancels in the difference. Because the reference differs from the simulated sessions in language and register, that assumption is not verified here. With it, a gap of 0.33--0.43 across the four personas (mean 0.38) in the within-session change of the positive share can be read as a property of the simulated dialogue. The absolute level of any single score cannot: an absolute score from an automated judge, with no external criterion attached to it, is not a validity coefficient, while a differential under a shared protocol is at least a differential. The result is narrow in a way that should be stated plainly. In two of four personas the simulator's share of negative affect is close to the reference, but in all four the within-session fall in negative affect is shallower than the reference's ($\Delta$neg $-0.19$ to $-0.22$ versus $-0.33$). It converts negativity into neutrality rather than into positivity. What differs between the two sides is the distribution of affect labels in patient speech, not experienced emotion, which language models do not have~\cite{goldenberg2026}. An evaluation that summarises negativity alone will therefore place the simulator closer to the reference than one that summarises change, and an evaluation that summarises change will find it apart. This is also why the distance measures cannot arbitrate between the two readings: they summarise a distribution, not a trajectory.
+
+The condition contrasts are a different matter, and we do not attribute them to condition content. G1, G4 and G7 run a progressive-d controller while the remaining conditions run a legacy controller; conditions also differ in scene, doctor workflow and deployment, and persona is confounded with batch and date. The three determinants proposed for agent behaviour (intrinsic attributes, environmental constraints and behavioural feedback~\cite{chen2026agentbehavior}) map onto the design only as organising labels. Persona configuration corresponds to the first, condition overlay and scene to the second, and resident and doctor feedback to the third. The design cannot separate them. A difference between G1 and G6 therefore indexes the difference between two configured systems, not the contribution of cognitive restructuring; a difference between G1 and G4 indexes a scene change, not environmental restriction as such; and G7 is not a single-component ablation, because the starting materials, complaint graph and consult-history channel remain available. Nor can the confound be removed by pooling, which would trade a visible confound for an invisible one. What would identify the determinants is a design in which the same persona is run across batches and the same batch across personas; this package does not contain one.
+
+We have also not anchored the results clinically, and we did not attempt to. Psychotherapy meta-analyses report standardised mean differences between groups~\cite{cohen1988,cuijpers2013,hofmann2012}; our quantities are within-run changes on simulated instruments, with no control-group standard deviation, no blinding and no patients. Converting one into the other requires assumptions that a simulation cannot support: a within-run change on a simulated instrument has no between-person variance to standardise against, and the instrument is a model output rather than a clinical interview. We therefore report no effect size, no equivalence and no non-inferiority claim. We also did not compare our largest cell with published minimal clinically important differences, because that comparison would require treating a simulated change score as a patient change score. Whether any of the observed changes would correspond to a clinically meaningful difference is not a question this design can answer.
+
+An in-silico-first strategy is ethically motivated rather than merely convenient. Memory manipulation cannot be administered to patients, and withholding an established treatment across eight arms to quantify non-specific factors cannot be justified clinically. Simulated participants carry no such constraint, and multi-arm in-silico comparison has precedent~\cite{crosland2025}. The licence is narrow. It covers the descriptive questions asked here and the generation of hypotheses that a clinical study could later test; it does not extend to statements about patients. Feedback loops between chatbots and users are a documented concern in mental-health applications~\cite{dohany2026}. Because crisis or self-harm content can arise in simulated dialogue, independent safety mechanisms govern risk-relevant outputs, and the platform performs no diagnosis, risk assessment or treatment decision. Nothing in the design required a human participant, and nothing in these results substitutes for one.
+
+The binding limitation is measurement. All four probes are automated, none has been calibrated against an independent Chinese-language expert gold standard, and the fixed 18-session semantic review for one batch (Zhao Mingyuan) has no completed records (0/18). Engineering checks and structural validation are not expert accuracy, so our conclusions are conditional on each probe: ``higher on this construct, as scored'' is the strongest form available. The remedy is a small gold set scored blind by clinicians, with inter-rater reliability quantified~\cite{shrout1979}; this package does not contain one. Until it exists, the four probes are four different instruments that happen to share names for the constructs they measure. The remaining limits are structural: five fixed personas, so persona and batch are confounded; five independent runs per cell, so intervals are wide; no run-level seed, so no individual run can be reproduced; one batch without a severity manifest; one persona without comparator or probe data; no follow-up timepoint, so nothing here speaks to durability; and twelve physical sessions that are not twelve CBT stages, since only 35 of 100 comparator runs reached treatment completion.
+
+%%====================================================================
+%%  Conclusions
+%%====================================================================
+\section{Conclusions}\label{sec:conclusions}
+
+In this simulator, the share of negative affect was close to the human reference in two of four personas, the within-session rise in positive affect was not reproduced, the within-session fall in negative affect was shallower than the reference's, and no condition was consistently favoured once the baseline imbalance is noted. We report a conditional behavioural characterisation of one platform and make no claim about efficacy, clinical benefit or mechanism.
+
+%%====================================================================
+%%  Methods
+%%====================================================================
+\section{Methods}\label{sec:methods}
+
+\subsection*{Study design and unit of inference}
+
+The unit of inference is the outer run for one persona $\times$ condition combination. Each cell contains five such runs ($n = 5$), so the 40 simulation cells contain 200 runs; the comparator design contains 100 runs (4 personas $\times$ 5 implementations $\times$ 5). Sessions, patient turns, instrument items, frozen snapshots and repeat generations within a run are repeated observations of the same run and never increase $n$. Change is defined within a run as S12 $-$ T0, and the five within-run changes of a cell are then averaged; the reported interval is a two-sided 95\% $t$ interval with df $= 4$, computed on those five values. No interval has been adjusted for multiplicity, and no cross-condition test was performed. The simulation has no explicit run-level seed (the seed field is empty), and R01--R05 are labels that repeat across the 40 cells; they cannot be used to pair runs across conditions. Comparator seeds 42--46 do not correspond to the simulation labels. Personas are reported separately and are never pooled into a single treatment sample, because persona and batch/date are confounded. Three runs were recovered in place after a network, parsing and checkpoint failure; recovery adds no independent run (\texttt{new\_independent\_runs} $= 0$). The design tables are \texttt{simulation\_run\_validation.csv} (200 rows) and \texttt{baseline\_runs.csv} (100 rows).
+
+\subsection*{Simulated patient platform}
+
+The patient agent is served by a Qwen3-8B deployment (\texttt{qwen3-8b-vllm}); doctor and assessment calls are routed to a \texttt{deepseek-flash} alias, and retrieval embeddings to \texttt{bge-m3-vllm}, for all 200 rows of the run table. These are routing aliases and do not pin a weight version, so model identity is reported per batch manifest rather than as a method constant. A run advances 72 simulation steps of 720 min each, with 12 sessions scheduled every six steps. The complaint graph is a closed three-step pipeline of independent calls: a Change Detector that judges from authorised patient text alone whether a minimal change has occurred; a Stage Planner that proposes the next stage as the current stage plus the verified change; and a Stage Validator that must pass both change-fidelity and stage-fidelity checks before commit. Patient prompts are rendered as a four-layer stack (persona, complaint stage, session context, and per-turn emotion and expression guidance). Consult history is disclosed through a trust gate: historical memory is released to a partner only when interaction trust exceeds a threshold and the disclosure budget allows, while ordinary social records remain. Context and deployment differ by batch: the 1024 and 1025 town batches used a 32K context, comparator batches 64K with YaRN factor 2 over an original 32K and an FP8 per-token/per-head KV cache, and one batch additionally used tensor-parallel size 2 with a 3 GiB KV cache.
+
+\subsection*{Conditions and control manipulations}
+
+Eight conditions are defined by configuration overlays, and each overlay hash is identical across the five personas (40 rows in \texttt{simulation\_condition\_semantics.csv}). G1, G4 and G7 run a progressive-d controller; G2, G3, G5, G6 and G9 run the legacy controller. G7 blocks principal general-purpose memory writing (event, thought and chat nodes) but retains the starting materials, the complaint graph and the consult-history channel, so it is not a deletion of all long-term information. G4 moves the same doctor--patient intervention into a two-role counselling room. Conditions also differ in doctor workflow, scene and deployment, so none of the contrasts is a single-component manipulation and none is interpretable as the causal effect of one module.
+
+\subsection*{Session protocol and staged assessment}
+
+Assessment points are T0, S2, S4, S6, S8, S10 and S12. PHQ-9 and BDI-II are administered only at T0 and S12, with $K = 10$ independent generations per frozen snapshot (800 snapshot $\times$ instrument units); the two five-item short scales are administered at S2--S10 with $K = 5$ (2,000 units). Each run therefore contributes 14 timepoint $\times$ instrument units, and the 200 runs contribute 2,800. During simulation the platform captures state only; an independent archived script re-assesses frozen snapshots, selecting the staged nodes actually realised in each run. Each item is answered without memory: a fresh single-item dialogue, no chat-memory append, no dynamic commit and no inheritance across items. Long scales are scored from free-text answers by an expert model, with rule-based validation of item counts, ranges and sums. Short scales use hybrid scoring: unambiguous rule extractions take precedence, unparsed items fall back to the model, the rule score overrides, and the score source is recorded. G2 receives virtual session labels derived from step counts, so its S12 is not a common elapsed treatment duration. Twelve physical sessions are not twelve CBT stages, and session completion is not treatment completion.
+
+\subsection*{Comparator implementations}
+
+Five comparator implementations were adapted, each with five runs of 12 sessions (100 runs, 1,200 sessions): Patient-$\Psi$ (official implementation, adapted)~\cite{wang2024patientpsi}; RoleplayDoh (a PSI-Bench reimplementation, adapted, not the original authors' code)~\cite{louie2024roleplaydoh}; AnnaAgent-base (the public partial implementation, adapted, and not the full supervised system of the original paper)~\cite{wang2025annaagent}; PatientAct (the official patient client, adapted)~\cite{sabour2026patientact}; and MindVoyager (a PatientHub reimplementation, not a reproduction of the original system)~\cite{kim2025mindvoyager,sabour2026patienthub}. All used a common T0 case projection per persona. A shared ceiling on case information does not imply identical prompts or identical doctor utterances. The implementations also differ in call chains and cost, so they are not an equal-budget comparison. All 100 runs completed and each contains 12 sessions, but only 35 reached treatment completion (AnnaAgent-base 8/20, MindVoyager 15/20, Patient-$\Psi$ 7/20, PatientAct 2/20, RoleplayDoh 3/20). Four runs recorded a doctor-module error, one per batch. Known cost was 395.471672 CNY with 225 unknown-cost calls. This is a lower bound that excludes local GPU time and earlier attempts, and it is reported as an audit record, not as an efficiency comparison (Extended Data Table~2).
+
+\subsection*{Behavioural probes and human reference}
+
+PatientHub v1.2.0~\cite{sabour2026patienthub} scores nine constructs on a 1--5 rubric over whole sessions with the T0 case profile, using three request types with at most two attempts; NA denotes an unobservable item and is excluded rather than zeroed. Across four personas the probe produced 17,280 records (16,841 scorable, 408 NA, 31 error). PTC interaction style and direct-Valence labels were computed on patient turns 1--8 for sessions with at least eight patient turns; 1,661 of 1,920 sessions were admitted. The human reference is a frozen set of 266 published fragments (177 ESC, 58 HOPE, 31 AnnoMI) in 253 source:id clusters and 3,796 patient turns, with a HOPE-only sensitivity set of 58 fragments and 1,079 turns. These are published segments, not 266 independent patients, and HOPE is not counted twice in the main reference. ESC and AnnoMI are English while the simulated sessions are Chinese, so the comparison is cross-corpus and cross-language. Both sides were labelled by the same judge, and no session was resampled or relabelled, so the differential carries the judge's systematic error in common to the extent that the error is shared. Because the reference differs in language and register, that is an assumption rather than a demonstrated property of the comparison. Distances are the square root of the natural-log Jensen--Shannon divergence computed on label distributions; a smaller distance means a distribution closer to the reference and nothing more. IMCS v1.1.0 was coded with LLM assistance over 120 runs and 1,440 sessions, with the problem narrative frozen after all 12 sessions and then coded session by session. This is exploratory and not a blinded prospective coding (Extended Data Table~3).
+
+\subsection*{Statistical analysis}
+
+Analyses are descriptive. For each run, change is computed within the run; cell means and 95\% $t$ intervals (df $= 4$) are then computed across the five runs of the cell. Within-snapshot SD is averaged within a run across realised timepoints and then across the five runs of the cell; it describes repeat-generation spread and is neither a run-to-run SD nor an interval. PatientHub, PTC and direct-Valence intervals reuse the original run bootstrap (20,000 draws, seed 20261019); no scores were redrawn and no outlying run was removed. Missing values are not imputed, NA is not set to zero, and no cell is completed by borrowing from another cell or persona. Costs are reported as an audit record only. No significance test, multiplicity correction, equivalence test or cross-persona pooling was performed; the consequence of this for interpretation is stated once in the Discussion.
+
+\subsection*{Reporting summary}
+
+Reporting follows the checklist for large language models in behavioural science~\cite{feuerriegel2026}. Model identities, inference options and controller identities are disclosed per batch manifest. The study involves no newly recruited human participants and no personal data; the reference consists of previously published, de-identified fragments, for which only derived labels and distances are released. The automated judges were not calibrated against an independent Chinese-language expert gold standard, and the fixed 18-session semantic review for one batch (Zhao Mingyuan) has no completed records (0/18). The data package contains summary and derived tables only.
+
+%%  Extended Data
+%%====================================================================
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F05_short_scale_trajectory.pdf}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Fig. 1 |} Short-scale trajectories at intermediate assessment points. Overall depression (upper row) and overall anxiety (lower row) for G1, G2, G4 and G7 at S2--S10; each point is the mean of five independent runs and each band is the 95\% $t$ interval across runs (df $= 4$). Scores are in short-scale points on each scale's own range, not PHQ-9 or BDI-II points; every timepoint shown is present in the source table and no value is imputed. The short scales are not administered at T0 or S12 and share no axis with the long instruments. S labels are protocol positions, not elapsed treatment time, and for G2 they derive from a virtual step mapping rather than from completed sessions. The four conditions shown were selected by their role in the design, not by their results; G3, G5, G6 and G9 are in the source table.}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F11_imcs_process.pdf}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Fig. 2 |} Innovative-language coverage (IMCS v1.1.0). Upper row, overall coverage (innovative-language word share of session words, \%); lower row, late-minus-early change within a course (percentage points). Six groups only: G1 and the five comparator implementations. Points are means over five runs and bars are $\pm$1 run-to-run SD, not confidence intervals. 120 runs and 1,440 sessions were coded; G4 and G7 were not coded. Both displayed metrics are complete for all 24 group $\times$ persona cells and no value is imputed. Coding is LLM-assisted and exploratory.}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F12_evaluation_coverage.pdf}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Fig. 3 |} Scoring coverage and admission to the probe analysis. Left, PatientHub scoring records per persona (4,320 each) split into scorable, NA and error; right, sessions per group and persona admitted to PTC and direct-Valence (at least eight patient turns) out of 60 per cell, $n = 5$ runs per cell. Across groups, 1,661 of 1,920 sessions were admitted; excluded sessions are retained as missing rather than imputed, and missing values are never set to zero. Counts of items, sessions and runs are repeated observations, not independent samples, and no interval is plotted (the figure shows counts).}
+\end{figure}
+
+\begin{tableorg}[tbp]
+\centering
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Table 1 |} Personas and archived coverage. G1 T0 values are five-run means with 95\% $t$ intervals (df $= 4$) for the PHQ-9 and five-run means for the BDI-II. Comparator runs are 25 per persona (5 implementations $\times$ 5); probe-evaluated runs are 40 per persona (G1, G4 and G7 at 5 runs each plus 25 comparator runs), of which 30 are IMCS-coded. Empty cells for Su Qinglan are pending, not zero, and no value has been imputed.}
+\par\smallskip
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tblr}{colspec={Q[2.1cm,l]Q[0.8cm,l]Q[2.35cm,l]Q[1.25cm,l]Q[2.5cm,l]Q[1.85cm,l]}, colsep=2.5pt, hline{1,Z}={0.6pt}, hline{2}={0.3pt}}
+Persona & Batch & G1 T0 PHQ-9 (95\% $t$) & G1 T0 BDI-II & Runs (simulation / comparator / probe) & Note \\
+Lin Ruoning & 0929 & 10.48 (9.74--11.22) & 24.28 & 40 / 25 / 40 (IMCS 30) & no severity manifest archived \\
+Zhou Yuanhang & 1024 & 9.46 (9.35--9.57) & 25.46 & 40 / 25 / 40 (IMCS 30) & --- \\
+Xu Fanghua & 1025 & 8.24 (8.01--8.47) & 22.14 & 40 / 25 / 40 (IMCS 30) & --- \\
+Zhao Mingyuan & 1101 & 9.64 (9.07--10.21) & 26.20 & 40 / 25 / 40 (IMCS 30) & fixed semantic review 0/18 \\
+Su Qinglan & 1101 & 9.80 (9.48--10.12) & 24.48 & 40 / pending / pending & empty cells are pending, not zero \\\end{tblr}
+\end{tableorg}
+
+\begin{tableorg}[tbp]
+\centering
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Table 2 |} Comparator implementations. Each implementation contributed five runs of 12 sessions per persona (20 runs per implementation; 100 runs and 1,200 sessions in total). ``Completed'' refers to run completion; ``reached treatment completion'' is the count of runs with the treatment-completion flag set. Known cost is a lower bound across the four batches (395.471672 CNY) and excludes local GPU time and earlier attempts; 225 calls had unknown cost. Four runs recorded a doctor-module error, one per batch.}
+\par\smallskip
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tblr}{colspec={Q[2.0cm,l]Q[3.15cm,l]Q[2.95cm,l]Q[1.0cm,l]Q[1.35cm,l]Q[1.4cm,l]}, colsep=2.5pt, hline{1,Z}={0.6pt}, hline{2}={0.3pt}}
+Implementation & Implementation identity & Main mechanism & Runs & Completed & Treatment completed \\
+Patient-$\Psi$ & Official implementation, adapted & CBT cognitive-profile-conditioned generation; per-session reset & 20 & 20 & 7/20 \\
+RoleplayDoh & PSI-Bench reimplementation, adapted (not the authors' code) & Principles; draft/check/refine self-review & 20 & 20 & 3/20 \\
+AnnaAgent-base & Public partial implementation, adapted (not the full supervised system) & Emotion and complaint chain; native cross-session retrieval & 20 & 20 & 8/20 \\
+PatientAct & Official patient client, adapted & Trust, disclosure and reaction/behaviour chain & 20 & 20 & 2/20 \\
+MindVoyager & PatientHub reimplementation (not the original system) & Masked CCD; openness and disclosure mechanisms & 20 & 20 & 15/20 \\
+Total & & & 100 & 100 & 35/100 \\\end{tblr}
+\end{tableorg}
+
+\begin{tableorg}[tbp]
+\centering
+\parbox{\textwidth}{\footnotesize\textbf{Extended Data Table 3 |} Evaluation denominators and reference composition. Counts of records, sessions and runs are repeated observations of the same runs and are never added to the number of independent runs. NA is unobservable and is excluded rather than set to zero. The reference is cross-corpus and cross-language, and both sides carry labels from the same judge without relabelling.}
+\par\smallskip
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tblr}{colspec={Q[2.1cm,l]Q[3.0cm,l]Q[3.2cm,l]Q[3.7cm,l]}, colsep=2.5pt, hline{1,Z}={0.6pt}, hline{2}={0.3pt}}
+Probe & Evaluated material & Records or sessions & Denominator and missing-data rule \\
+PatientHub v1.2.0 & 160 runs, 1,920 sessions, four personas & 17,280 records: 16,841 scorable, 408 NA, 31 error & NA excluded from means, never zeroed; denominators differ by cell \\
+PTC and direct-Valence & 160 runs, 1,920 sessions & 1,661 sessions admitted ($\geq$8 patient turns) & 414/384/438/425 of 480 by persona; short sessions excluded, not imputed \\
+IMCS v1.1.0 & 120 runs, 1,440 sessions; G1 plus five comparators & 96 group $\times$ metric rows & Run-to-run 1 SD reported, not a confidence interval \\
+Human reference & 266 fragments in 253 source:id clusters; 3,796 patient turns & ESC 177, HOPE 58, AnnoMI 31 fragments & HOPE-only sensitivity set: 58 fragments, 1,079 turns; HOPE not double-counted \\
+Resampling & Run bootstrap for probe intervals & 20,000 draws, seed 20261019 & No resampling or relabelling of scores \\\end{tblr}
+\end{tableorg}
+
+%%====================================================================
+%%  Supplementary figure
+%%====================================================================
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F06_symptom_items.pdf}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize\textbf{Supplementary Fig. 1 |} Item-level change on the long instruments. Mean within-run change from T0 to S12 for each of the nine PHQ-9 and 21 BDI-II items, for five personas and three conditions (G1, G4, G7); $n = 5$ runs per cell and $K = 10$ generations per snapshot. Changes are in item points (0--3 for both instruments); all 30 item columns are complete for every run shown and no value is imputed. Colour scales are instrument-specific. No interval is plotted. No item-level inference is made and no item is declared responsive.}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/F10_ptc_supplement.pdf}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize\textbf{Supplementary Fig. 2 |} PTC interaction-style distance to the frozen human reference. $\sqrt{\mathrm{JS}}$ distance on PTC labels for patient turns 1--8, shown for the three platform conditions and the five comparator implementations in four personas ($n = 5$ runs per cell). Filled points are distances to the Eeyore reference and open points to the HOPE-only sensitivity reference. Sessions with fewer than eight patient turns were excluded and retained as missing rather than imputed. A smaller distance means a label distribution closer to the reference and nothing more; the panel is a style diagnostic, not a ranking of human-likeness. Points are means and intervals are the 95\% run bootstrap of the original report (20,000 draws), not $t$ intervals.}
+\end{figure}
+
+%%====================================================================
+%%  Back matter
+%%====================================================================
+\backmatter
+
+\bmhead{Data availability}
+
+The data package accompanying this manuscript contains summary and derived tables only: endpoint summaries (80 rows), within-snapshot stability (160 rows), trajectory summaries (560 rows), the long-format outcome table (2,800 snapshot $\times$ instrument units), PatientHub group scores (288 rows), alignment distances (384 rows), emotional dynamics (1,040 rows) and IMCS group values (96 rows). Source data for Figs.~\ref{fig:design}--\ref{fig:quality}, Extended Data Figs.~1--3 and Supplementary Figs.~1 and~2 are the corresponding group tables. Raw synthetic sessions, request caches and model checkpoints remain on the server and are not part of the package. ESC, HOPE and AnnoMI are third-party published corpora; we release derived labels and distances only and do not redistribute the source text. Repository URL and DOI are to be inserted before submission.
+
+\bmhead{Code availability}
+
+The simulation platform, batch orchestration, probe and scoring scripts, condition overlays and rubrics are available at [GitHub URL, to be inserted before submission]. Two limits on reproducibility are stated explicitly. The simulation has no explicit run-level seed (the seed field is empty), so a rerun cannot reproduce any individual run. Model routing also uses API aliases (\texttt{qwen3-8b-vllm}, \texttt{deepseek-flash}) that do not pin weight versions. The 1101 batch additionally allowed load-balanced ports to expand from three to six.
+
+\bmhead{Acknowledgements}
+
+We thank [names] for [contributions]. This work was supported by [funding]. Large language models were used as research infrastructure; no model output was incorporated into the manuscript text without author review.
+
+\section*{Author contributions}
+
+[Author 1] designed the patient cognitive architecture and implemented the complaint-graph and emotion modules. [Author 2] developed the session pipeline and the assessment protocol. [Author 3] implemented the probes and the analysis. [Author 4] conceived the study, supervised the project and wrote the manuscript. All authors reviewed and approved the final manuscript.
+
+\section*{Competing interests}
+
+The authors declare no competing interests.
+
+%%====================================================================
+%%  References
+%%====================================================================
+\bibliography{nmh-references}
+
+\end{document}

@@ -1,0 +1,325 @@
+{
+  "generated": "2026-11-18T02:52:31",
+  "figures_dir": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\latex\\figures",
+  "tex_files_touched": false,
+  "modes": {
+    "swap": "byte-identical copy over the existing figure (class A)",
+    "replot": "redrawn vector PDF from in-package data (class B)",
+    "new": "newly added copy, no prior file (class C)"
+  },
+  "entries": [
+    {
+      "slot": "F01",
+      "target": "F01_design_coverage.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\latex\\work\\plot_f01.py",
+      "bytes": 31593,
+      "mode": "replot",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 31593,
+        "method": "matrix replotted from simulation_run_validation.csv + coverage_overview.csv (baseline_run_n) + 八人设五项验证覆盖.csv; English labels, Blues colour-blind-safe colormap, pdf.fonttype 42; verified with pypdf text extraction: title, 8 persona/batch row labels, '40 runs'/'25 runs' cells, all 40 coverage percentages match the CSV (e.g. 97.1/86.2/100.0/87.5, 97.5/89.8/100.0/70.6, 99.3/88.1/99.7/87.5); footnote totals 320+200=520 computed from the tables",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F02",
+      "target": "F02_phq9_change.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_phq9_endpoint_change.pdf",
+      "bytes": 67623,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 67623,
+        "byte_identical_to_source": true,
+        "source_bytes": 67623,
+        "sha256": "be9377b60d84679352ab92b2035d2b8b53191bca6df1fccbcff7f14c1dce7a85",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F03",
+      "target": "F03_bdi2_change.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_bdi2_endpoint_change.pdf",
+      "bytes": 68055,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 68055,
+        "byte_identical_to_source": true,
+        "source_bytes": 68055,
+        "sha256": "4274d528e1b161a3a0316fa12f2cc59341a5e9848a846b42fc79aaefd62548b6",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F04",
+      "target": "F04_measurement_stability.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_snapshot_stability.pdf",
+      "bytes": 47982,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 47982,
+        "byte_identical_to_source": true,
+        "source_bytes": 47982,
+        "sha256": "7932166c15954d6e7cd485e945421e74d301b0a0d1a742874f5daea2aa19864a",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F05",
+      "target": "F05_short_scale_trajectory.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_short_depression_trajectories.pdf",
+      "bytes": 45477,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 45477,
+        "byte_identical_to_source": true,
+        "source_bytes": 45477,
+        "sha256": "a2340a4b88e8645683433d16f40bc08b9a16f464ae4b6405d7155b19d348c898",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F05b",
+      "target": "F05b_short_anxiety_trajectory.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_short_anxiety_trajectories.pdf",
+      "bytes": 45915,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 45915,
+        "byte_identical_to_source": true,
+        "source_bytes": 45915,
+        "sha256": "ed5cf2ad06c9768dcabdc7929a798d8c71e4aa3fc4c2335e24c8dd9950a4a212",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F06",
+      "target": "F06_symptom_items.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\详细版_对话与量表\\01_论文分析与图表\\八人设仿真\\figures\\simulation_selected_item_changes.pdf",
+      "bytes": 51888,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 51888,
+        "byte_identical_to_source": true,
+        "source_bytes": 51888,
+        "sha256": "6f3d97131558697f73a0c0be84623da315afaa22d2ac4e8eb9e68605b2685b9e",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F07",
+      "target": "F07_patienthub_dimensions.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\01_PatientHub\\figures\\02_nine_aspects.pdf",
+      "bytes": 183739,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 183739,
+        "byte_identical_to_source": true,
+        "source_bytes": 183739,
+        "sha256": "1445cf9ce1d3395a5dbfb42c90016c0c6c71865f6982d48d5ffc175332f502f0",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F08",
+      "target": "F08_valence_reference.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\03_Emotional_Dynamics\\figures\\01_js_windows.pdf",
+      "bytes": 42067,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 42067,
+        "byte_identical_to_source": true,
+        "source_bytes": 42067,
+        "sha256": "a22e3936046a46000820146be0bb7578f157d27caf1701a2930bdb75761bf700",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F09",
+      "target": "F09_emotional_dynamics.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\03_Emotional_Dynamics\\figures\\03_phase_composition.pdf",
+      "bytes": 57762,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 57762,
+        "byte_identical_to_source": true,
+        "source_bytes": 57762,
+        "sha256": "e8268e3682a66132832f8617ba7e5cabda1b371b8a7b499e75146872789ecf7e",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F09b",
+      "target": "F09b_label_trajectory.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\03_Emotional_Dynamics\\figures\\02_label_trajectory.pdf",
+      "bytes": 59709,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 59709,
+        "byte_identical_to_source": true,
+        "source_bytes": 59709,
+        "sha256": "3c37e346bd65b0bf95e19fbbfabfa4f003e8fd457a0b5726bf8ed211302b4101",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F10",
+      "target": "F10_ptc_supplement.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\02_PTC\\figures\\01_js_windows.pdf",
+      "bytes": 41383,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 41383,
+        "byte_identical_to_source": true,
+        "source_bytes": 41383,
+        "sha256": "2696f3e901b1eb358a28f99330e4e3c9bf5bd748b47e847cd3bb5847897427b2",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F11",
+      "target": "F11_imcs_process.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\04_IMCS\\figures\\02_primary_and_high_order.pdf",
+      "bytes": 59557,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 59557,
+        "byte_identical_to_source": true,
+        "source_bytes": 59557,
+        "sha256": "abc7fb55e85215f875ac24622220706eecaf3d2738e425f3eb8290a843a77afd",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F12",
+      "target": "F12_evaluation_coverage.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\figures\\coverage.pdf",
+      "bytes": 40662,
+      "mode": "swap",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 40662,
+        "byte_identical_to_source": true,
+        "source_bytes": 40662,
+        "sha256": "03962e87cd9537214077839996b71cd9738b3910113a7fe1a86b5de339002e5c",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F13",
+      "target": "F13_apes_primary.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\05_APES\\figures\\apes_change_and_coverage.pdf",
+      "bytes": 73667,
+      "mode": "new",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 73667,
+        "byte_identical_to_source": true,
+        "source_bytes": 73667,
+        "sha256": "c82061c036ece61b765b7216c4895b0d10efa57f4b8fee83a34335257555c80a",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F14",
+      "target": "F14_judge_agreement.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\补充实验_交接与统计\\replot_figures.py",
+      "bytes": 57893,
+      "mode": "replot",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 57893,
+        "method": "produced by the handoff script replot_figures.py (copied to work/, run with python -I, --format pdf) from data/figure_data/06_judge_agreement.csv; all 15 same/n_paired cell labels from the CSV found in the PDF text; rendered PNG visual check: both comparison panels, 8 persona rows, 11 construct columns and Chinese glyphs all render correctly",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F15",
+      "target": "F15_oe_order.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\补充实验_交接与统计\\replot_figures.py",
+      "bytes": 38588,
+      "mode": "replot",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 38588,
+        "method": "produced by the handoff script replot_figures.py (copied to work/, run with python -I, --format pdf) from data/figure_data/02_oe_order.csv; Sino-digit mixed annotation strings are not extractable from the Type-3 PDF text layer, so the check is a rendered-PNG visual one: 8 persona panels, scope rows, stacked state bars, reversal counts and Chinese glyphs all render correctly and match the source PNG style",
+        "result": "pass"
+      }
+    },
+    {
+      "slot": "F16",
+      "target": "F16_g1_stratified.pdf",
+      "source": "D:\\CarrieOu\\04-Experiments\\20260126-GenerativeAgentsCN\\generative_agents\\writing\\data\\论文交接_20261111_八人设\\类人验证完整汇总\\01_PatientHub\\figures\\01_g1_stratified_contrasts.pdf",
+      "bytes": 81273,
+      "mode": "new",
+      "check": {
+        "pdf_pages": 1,
+        "bytes": 81273,
+        "byte_identical_to_source": true,
+        "source_bytes": 81273,
+        "sha256": "e03a648a17e6108c1341a6d50bf6d9300e96e9d5f73246002a22177e99115f69",
+        "result": "pass"
+      }
+    }
+  ],
+  "verification": {
+    "command": "ls figures/*.pdf (via glob) + stat size check",
+    "expected_count": 18,
+    "actual_count": 18,
+    "expected_files": [
+      "F01_design_coverage.pdf",
+      "F02_phq9_change.pdf",
+      "F03_bdi2_change.pdf",
+      "F04_measurement_stability.pdf",
+      "F05_short_scale_trajectory.pdf",
+      "F05b_short_anxiety_trajectory.pdf",
+      "F06_symptom_items.pdf",
+      "F07_patienthub_dimensions.pdf",
+      "F08_valence_reference.pdf",
+      "F09_emotional_dynamics.pdf",
+      "F09b_label_trajectory.pdf",
+      "F10_ptc_supplement.pdf",
+      "F11_imcs_process.pdf",
+      "F12_evaluation_coverage.pdf",
+      "F13_apes_primary.pdf",
+      "F14_judge_agreement.pdf",
+      "F15_oe_order.pdf",
+      "F16_g1_stratified.pdf"
+    ],
+    "actual_files": [
+      "F01_design_coverage.pdf",
+      "F02_phq9_change.pdf",
+      "F03_bdi2_change.pdf",
+      "F04_measurement_stability.pdf",
+      "F05_short_scale_trajectory.pdf",
+      "F05b_short_anxiety_trajectory.pdf",
+      "F06_symptom_items.pdf",
+      "F07_patienthub_dimensions.pdf",
+      "F08_valence_reference.pdf",
+      "F09_emotional_dynamics.pdf",
+      "F09b_label_trajectory.pdf",
+      "F10_ptc_supplement.pdf",
+      "F11_imcs_process.pdf",
+      "F12_evaluation_coverage.pdf",
+      "F13_apes_primary.pdf",
+      "F14_judge_agreement.pdf",
+      "F15_oe_order.pdf",
+      "F16_g1_stratified.pdf"
+    ],
+    "missing": [],
+    "unexpected": [],
+    "all_above_10KB": true,
+    "sizes_ok_note": "task text said 17 expected PDFs, but its own slot list enumerates A(13) + B(3) + C(2) = 18 files; all 18 are staged and verified"
+  }
+}
