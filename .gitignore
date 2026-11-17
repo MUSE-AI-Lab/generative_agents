@@ -73,3 +73,8 @@ results/*
 
 customization/expert_checkpoint_chat/sessions
 customization/expert_checkpoint_chat/records
+
+# 2026-11-17 八人设数据包（体积过大不入库；README 与导读文档除外）
+writing/data/论文交接_20261111_八人设/详细版_对话与量表/
+writing/data/论文交接_20261111_八人设/类人验证完整汇总/
+writing/data/论文交接_20261111_八人设/补充实验_交接与统计/
