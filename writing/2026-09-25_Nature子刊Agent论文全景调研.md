@@ -3,7 +3,7 @@
 > **日期**: 2026-09-25
 > **任务**: 按前一份 NMH 调研的同一方法（全库枚举 + Crossref 逐条核实 + nature.com 全文架构抄录 + 甄别排除），覆盖 venue 地图上的全部 6 本子刊
 > **调研规模**: 4 个并行 agent，枚举 npj MHR 全刊 241 篇 / npj Digit Med 全刊 3,222 篇 / NMI 与 Nat Med 28 组关键词 / NHB 与 HSSC 78 组查询；筛出核心论文约 100 篇，全部元数据经 Crossref 或 nature.com 页面核实
-> **证据目录**: `D:\CarrieOu\04-Experiments\tmp_npjmhr\`、`tmp_npjdm\`、`tmp_nmi_nmagent\`、`tmp_nhb_hssc\`（含全文 HTML 快照与解析脚本，可复查）
+> **证据目录**: `D:\CarrieOu\04-Experiments\文献调研证据_Nature系期刊Agent论文_2026-09.zip` 内的 `tmp_npjmhr/`、`tmp_npjdm/`、`tmp_nmi_nmagent/`、`tmp_nhb_hssc/`（含全文 HTML 快照与解析脚本，可复查；`D:\CarrieOu\04-Experiments\` 下的四个同名原目录已于 2026-12-07 归档至此并删除）
 > **配套**: 前一份报告 `2026-09-24_NMH智能体论文调研与章节架构修改建议.md`（本报告 §7 有对它的勘误）
 
 ---
@@ -199,4 +199,4 @@
 
 ---
 
-*报告结束。四份 agent 原始调研记录见会话历史；证据快照在四个 tmp 目录中可复查。*
+*报告结束。四份 agent 原始调研记录见会话历史；证据快照在上述压缩包内的四个 tmp 目录中可复查。*

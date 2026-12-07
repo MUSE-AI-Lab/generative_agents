@@ -54,9 +54,6 @@ writing/latex/**/*.fls
 writing/latex/**/*.log
 writing/latex/**/*.out
 writing/latex/**/*.xdv
-nul
-kambeitz_tmp.html
-yosef_tmp.html
 tests/
 
 # Experiment outputs and large artifacts
